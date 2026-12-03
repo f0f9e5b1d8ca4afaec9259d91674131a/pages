@@ -1,21 +1,21 @@
-## Resumo de Mercado - 2026-12-02
+## Resumo de Mercado - 2026-12-03
 
 ### 📈 Maiores Altas (Dia - Geral)
 
 | Ativo | Nome | Fechamento | Anterior | Variação | DeltaVolume |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| MEAL3.SA | International Meal Company Alimentação S.A. | R$ 0.78 | R$ 0.68 | **+14.71%** 🚀 | +241.62% ⬆️ |
-| AALR3.SA | Alliança Saúde e Participações S.A. | R$ 0.54 | R$ 0.49 | **+10.20%** 🚀 | -9.99% ⬇️ |
-| WIZC3.SA | Wiz Co Participações e Corretagem de Seguros S.A. | R$ 6.92 | R$ 6.40 | **+8.12%** 🚀 | +712.19% ⬆️ |
-| MAPT4.SA | Cemepe Investimentos S.A. | R$ 3.15 | R$ 2.95 | **+6.78%** 🚀 | -85.71% ⬇️ |
-| FHER3.SA | Fertilizantes Heringer S.A. | R$ 2.69 | R$ 2.57 | **+4.67%** 🚀 | -39.35% ⬇️ |
+| MAPT4.SA | Cemepe Investimentos S.A. | R$ 3.50 | R$ 2.93 | **+19.45%** 🚀 | -67.74% ⬇️ |
+| PDGR3.SA | PDG Realty S.A. Empreendimentos e Participações | R$ 0.16 | R$ 0.15 | **+6.67%** 🚀 | -71.04% ⬇️ |
+| MNPR3.SA | Minupar Participações S.A. | R$ 3.89 | R$ 3.65 | **+6.58%** 🚀 | +134.62% ⬆️ |
+| BRKM5.SA | Braskem S.A. | R$ 1.96 | R$ 1.85 | **+5.95%** 🚀 | -27.94% ⬇️ |
+| VVEO3.SA | CM Hospitalar S/A | R$ 0.57 | R$ 0.54 | **+5.56%** 🚀 | -79.27% ⬇️ |
 
 ### 📉 Maiores Baixas (Dia - Geral)
 
 | Ativo | Nome | Fechamento | Anterior | Variação | DeltaVolume |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| MWET4.SA | Wetzel S.A. | R$ 19.00 | R$ 22.00 | **-13.64%** 📉 | 0.00% — |
-| LJQQ3.SA | Lojas Quero-Quero S.A. | R$ 1.39 | R$ 1.54 | **-9.74%** 📉 | -39.76% ⬇️ |
-| AZEV3.SA | Azevedo & Travassos S.A. | R$ 10.55 | R$ 11.50 | **-8.26%** 📉 | -70.20% ⬇️ |
-| IGTI4.SA | Iguatemi S.A. | R$ 10.55 | R$ 11.50 | **-8.26%** 📉 | +503.64% ⬆️ |
-| CSNA3.SA | Companhia Siderúrgica Nacional | R$ 3.51 | R$ 3.81 | **-7.87%** 📉 | -40.78% ⬇️ |
+| TOKY3.SA | Grupo Toky S.A. | R$ 4.70 | R$ 6.05 | **-22.31%** 📉 | +187.31% ⬆️ |
+| LJQQ3.SA | Lojas Quero-Quero S.A. | R$ 1.20 | R$ 1.32 | **-9.09%** 📉 | +65.49% ⬆️ |
+| ENJU3.SA | Enjoei S.A. | R$ 6.14 | R$ 6.73 | **-8.77%** 📉 | -33.70% ⬇️ |
+| WEST3.SA | Westwing Comércio Varejista S.A. | R$ 3.76 | R$ 4.10 | **-8.29%** 📉 | -94.98% ⬇️ |
+| TPIS3.SA | Triunfo Participações e Investimentos S.A. | R$ 12.27 | R$ 13.27 | **-7.54%** 📉 | +55.92% ⬆️ |
