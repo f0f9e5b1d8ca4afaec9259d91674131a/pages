@@ -1,23 +1,11 @@
 {
-  "last_update": "2026-12-15T15:04:36.818695",
+  "last_update": "2026-12-16T09:20:38.570140",
   "market_last_date": "2026-12-15",
   "market_summary": "O mercado brasileiro segue atento ao cenário fiscal e movimentações de commodities.",
-  "ibov": {
-    "ticker": "^BVSP",
-    "name": "IBOVESPA",
-    "last_close": 164236.67,
-    "date": "2026-12-15",
-    "daily_delta": 0.0041985325588504985,
-    "monthly_delta": -0.20464577834814401,
-    "yearly_delta": 0.010799165446018666,
-    "delta_volume": 0,
-    "is_liquid": true,
-    "is_ibov": false,
-    "prev_close": 163550.0
-  },
+  "ibov": null,
   "assets": {
     "^BVSP": {
-      "summary": "Movimentações recentes: [Google News] Título: Ibovespa fecha no menor nível desde janeiro, pressionado pela Vale; dólar sobe e vai a R$ 5,77 - G1\nConteúdo da Matéria: Ibovespa fecha no menor nível desde janeiro, pressionado pela Vale; dólar sobe e vai a R$ 5,77\n\nO principal índice da bolsa de valores brasileira recuou 0,98%, aos 163; A moeda americana subiu 0,41%, cotada a R$ 5,7734.",
+      "summary": "Movimentações recentes: [Google News] Título: Fechamento (14/12) | Pressionado por blue chips, Ibovespa marca nova queda e fecha aos 163; 550 pontos - InvesTalk\n\n[Google News] Título: Ibovespa fecha no menor nível desde janeiro, pressionado pela Vale; dólar sobe e vai a R$ 5,77 - G1\nConteúdo da Matéria: Ibovespa fecha no menor nível desde janeiro, pressionado pela Vale; dólar sobe e vai a R$ 5,77\n\nO principal índice da bolsa de valores brasileira recuou 0,98%, aos 163.",
       "sentiment": {
         "score": 0.65,
         "label": "positivo"
@@ -29,23 +17,23 @@
         "current_status": "Mencionado nas análises de mercado (2 menções otimistas / 0 cautelosas)",
         "trend_summary": "O mercado monitora o desempenho de IBOVESPA nas principais carteiras e notícias financeiras nos últimos 15 dias."
       },
-      "period": "De 10/12/2026 a 14/12/2026",
+      "period": "De 13/12/2026 a 14/12/2026",
       "sources": [
+        "https://investalk.bb.com.br/noticias/mercado/mercado-agora-14-12-26",
         "https://g1.globo.com/economia/noticia/2026/12/14/dolar-ibovespa.ghtml",
         "https://www.moneytimes.com.br/ibovespa-tenta-reverter-mare-vermelha-de-olho-no-g20-ibovespa-em-dolar-sobe-nesta-segunda-feira-14-jcav/",
-        "https://finance.yahoo.com/markets/stocks/articles/why-cury-shares-fell-even-110716831.html",
-        "https://www.infomoney.com.br/mercados/jpmorgan-ve-ibovespa-a-200-mil-pontos-em-2027-e-coloca-bb-como-acao-para-evitar/"
+        "https://finance.yahoo.com/markets/stocks/articles/why-cury-shares-fell-even-110716831.html"
       ],
-      "updated_at": "2026-12-15T15:04:36.818695",
+      "updated_at": "2026-12-16T09:20:38.570140",
       "is_outdated": true,
-      "last_close": 164236.67,
-      "daily_delta": 0.0041985325588504985,
-      "monthly_delta": -0.20464577834814401,
-      "yearly_delta": 0.010799165446018666,
-      "price_date": "2026-12-15"
+      "last_close": null,
+      "daily_delta": null,
+      "monthly_delta": null,
+      "yearly_delta": null,
+      "price_date": null
     },
     "AZEV4.SA": {
-      "summary": "Movimentações recentes: [Google News] Título: Ações mais baratas da Bolsa: o que o preço baixo esconde (e o que revela) - Nord Investimentos\nConteúdo da Matéria: Quando alguém busca as ações mais baratas da bolsa, geralmente quer saber duas coisas: quais papéis custam menos por unidade e quais empresas estão sendo negociadas abaixo do que realmente valem; São perguntas diferentes, com respostas diferentes — e as duas têm valor.",
+      "summary": "Movimentações recentes: [Yahoo Finance] Título: Petro-Victory to transfer certain Potiguar Basin assets to ATE\nConteúdo da Matéria: The transaction covers an option to acquire a 50% interest in certain oil and gas properties subject to acquisition with Brava Energia; Credit: LiteHeavy/Shutterstock.",
       "sentiment": {
         "score": 0.65,
         "label": "positivo"
@@ -57,20 +45,69 @@
         "current_status": "Mencionado nas análises de mercado (1 menções otimistas / 0 cautelosas)",
         "trend_summary": "O mercado monitora o desempenho de AZEV4 nas principais carteiras e notícias financeiras nos últimos 15 dias."
       },
-      "period": "Em 14/12/2026",
+      "period": "De 27/03/2026 a 30/03/2026",
       "sources": [
-        "https://www.nordinvestimentos.com.br/blog/acoes-mais-baratas-da-bolsa/"
+        "https://www.offshore-technology.com/news/petro-victory-transfer-potiguar-basin-ate/",
+        "https://finance.yahoo.com/sectors/energy/articles/petro-victory-energy-contribute-certain-170828514.html"
       ],
-      "updated_at": "2026-12-15T15:04:36.818695",
+      "updated_at": "2026-12-16T09:20:38.570140",
       "is_outdated": true,
-      "last_close": 0.8,
-      "daily_delta": 0.12676056338028174,
-      "monthly_delta": -0.32773109243697474,
-      "yearly_delta": -0.8260869565217391,
+      "last_close": 0.87,
+      "daily_delta": 0.22535211267605648,
+      "monthly_delta": -0.26890756302521,
+      "yearly_delta": -0.8108695652173913,
+      "price_date": "2026-12-15"
+    },
+    "NORD3.SA": {
+      "summary": "Movimentações recentes: [Google News] Título: LG K51S vs OnePlus Nord 3 - TudoCelular.",
+      "sentiment": {
+        "score": 0.0,
+        "label": "neutro"
+      },
+      "recommendation_trend_15d": {
+        "inclusions_count": 0,
+        "exclusions_count": 0,
+        "previous_status": "Sob acompanhamento do mercado",
+        "current_status": "Mencionado nas análises de mercado (0 menções otimistas / 0 cautelosas)",
+        "trend_summary": "O mercado monitora o desempenho de NORD3 nas principais carteiras e notícias financeiras nos últimos 15 dias."
+      },
+      "period": "Em 15/12/2026",
+      "sources": [
+        "https://www.tudocelular.com/compare/6136-8498.html"
+      ],
+      "updated_at": "2026-12-16T09:20:38.570140",
+      "is_outdated": false,
+      "last_close": 1.26,
+      "daily_delta": 0.10526315789473695,
+      "monthly_delta": 0.032786885245901676,
+      "yearly_delta": -0.703529411764706,
+      "price_date": "2026-12-15"
+    },
+    "FESA3.SA": {
+      "summary": "Sem notícias recentes de impacto encontradas nos principais canais financeiros para FESA3.",
+      "sentiment": {
+        "score": 0.0,
+        "label": "neutro"
+      },
+      "recommendation_trend_15d": {
+        "inclusions_count": 0,
+        "exclusions_count": 0,
+        "previous_status": "Sem menções recentes em recomendações",
+        "current_status": "Sem menções recentes em recomendações",
+        "trend_summary": "Não foram identificadas alterações relevantes nas carteiras recomendadas para FESA3 nos últimos 15 dias."
+      },
+      "period": "",
+      "sources": [],
+      "updated_at": "2026-12-16T09:20:38.570140",
+      "is_outdated": false,
+      "last_close": 8.89,
+      "daily_delta": 0.09617755856966714,
+      "monthly_delta": -0.20554066130473625,
+      "yearly_delta": -0.2677100494233937,
       "price_date": "2026-12-15"
     },
     "PMAM3.SA": {
-      "summary": "Movimentações recentes: [Google News] Título: PMAM3 cai 15,4% e BHIA3 sobe 5% em dia de Ibovespa em baixa na B3 - Visno Invest\n\n[Google News (Recomendações)] Título: AZEV3 avança 12,7% e PMAM3 cai 13,3% na bolsa nesta quarta - Visno Invest\n\n[Google News] Título: Paranapanema (PMAM3) aprova grupamento de ações na proporção de 10 para 1 - Money Times\nConteúdo da Matéria: Paranapanema (Imagem: Paranapanema/Divulgação)\n\nA Paranapanema (PMAM3), em recuperação judicial, aprovou o grupamento da totalidade de suas ações ordinárias na proporção de 10 para 1; A decisão foi tomada em Assembleia Geral Extraordinária (AGE) realizada em 7 de dezembro de 2026, conforme comunicado divulgado pela companhia nesta terça-feira (8).",
+      "summary": "Movimentações recentes: [Google News] Título: PMAM3 cai 15,4% e BHIA3 sobe 5% em dia de Ibovespa em baixa na B3 - Visno Invest\n\n[Google News (Recomendações)] Título: PMAM3 cai 7,7% e Ibovespa recua 0,65% na bolsa nesta segunda - Visno Invest\n\n[Google News (Recomendações)] Título: AZEV3 avança 12,7% e PMAM3 cai 13,3% na bolsa nesta quarta - Visno Invest\n\n[Google News] Título: Paranapanema (PMAM3) aprova grupamento de ações na proporção de 10 para 1 - Money Times\nConteúdo da Matéria: Paranapanema (Imagem: Paranapanema/Divulgação)\n\nA Paranapanema (PMAM3), em recuperação judicial, aprovou o grupamento da totalidade de suas ações ordinárias na proporção de 10 para 1; A decisão foi tomada em Assembleia Geral Extraordinária (AGE) realizada em 7 de dezembro de 2026, conforme comunicado divulgado pela companhia nesta terça-feira (8).",
       "sentiment": {
         "score": -0.55,
         "label": "negativo"
@@ -84,12 +121,12 @@
       },
       "period": "De 09/12/2026 a 14/12/2026",
       "sources": [
-        "https://visnoinvest.com.br/news/17102/pmam3-cai-154-e-bhia3-sobe-5-em-dia-de-ibovespa-em-baixa-na-b3",
+        "https://news.google.com/rss/articles/CBMiogFBVV95cUxQY0hlX2NsMUVnVVBBaFlRUlhJNldycXUwanoxX19RcW93elNvaVAtamxTSTdXaDljcUl3LTNZeGJyd193NnZHdUg4X2o0ZjNOZEZIcERrbWtodWJ1dUxod3gwM1l3eWFMTmpFNGRWV3IyeTZwak93YzR4cFhLbTdJcXpvZ1htYWJ4NlJScGdEWEpfcGlRTG1TcnNqdHZWbmZib3c?oc=5",
+        "https://visnoinvest.com.br/news/17095/pmam3-cai-77-e-ibovespa-recua-065-na-bolsa-nesta-segunda",
         "https://visnoinvest.com.br/news/17000/azev3-avanca-127-e-pmam3-cai-133-na-bolsa-nesta-quarta",
-        "https://www.moneytimes.com.br/paranapanema-pmam3-aprova-grupamento-de-acoes-na-proporcao-de-10-para-1-bdap/",
-        "https://www.ativovirtual.com.br/avnews/artigos/fato-relevante-paranapanema-pmam3-o-que-muda-com-o-grupamento-de-acoes"
+        "https://www.moneytimes.com.br/paranapanema-pmam3-aprova-grupamento-de-acoes-na-proporcao-de-10-para-1-bdap/"
       ],
-      "updated_at": "2026-12-15T15:04:36.818695",
+      "updated_at": "2026-12-16T09:20:38.570140",
       "is_outdated": true,
       "last_close": 0.12,
       "daily_delta": 0.09090909090909083,
@@ -98,30 +135,7 @@
       "price_date": "2026-12-15"
     },
     "HOOT4.SA": {
-      "summary": "Sem notícias recentes de impacto encontradas nos principais canais financeiros para HOOT4.",
-      "sentiment": {
-        "score": 0.0,
-        "label": "neutro"
-      },
-      "recommendation_trend_15d": {
-        "inclusions_count": 0,
-        "exclusions_count": 0,
-        "previous_status": "Sem menções recentes em recomendações",
-        "current_status": "Sem menções recentes em recomendações",
-        "trend_summary": "Não foram identificadas alterações relevantes nas carteiras recomendadas para HOOT4 nos últimos 15 dias."
-      },
-      "period": "",
-      "sources": [],
-      "updated_at": "2026-12-15T15:04:36.818695",
-      "is_outdated": false,
-      "last_close": 8.0,
-      "daily_delta": 0.08254397834912042,
-      "monthly_delta": -0.04761904761904767,
-      "yearly_delta": 0.3289036544850499,
-      "price_date": "2026-12-15"
-    },
-    "AZTE3.SA": {
-      "summary": "Movimentações recentes: [Google News] Título: AZT Energia abre prazo para subscrição de sobras após exercício parcial de preferência - UOL Economia\n\n[Google News] Título: Fato relevante AZT Energia (AZTE3): o que muda para quem ficou de fora - ativovirtual; br\nConteúdo da Matéria: Documento oficial · CVM Fato relevante arquivado na CVM Abrir na CVM\n\nAumento de capital: preferência encerrada, sobras abertas\n\nA AZT Energia (B3: AZTE3) comunicou, em fato relevante divulgado em 15 de dezembro de 2026, que encerrou em 08 de dezembro de 2026 o prazo de exercício do direito de preferência do seu aumento de capital e que abriu, de 16 a 22 de dezembro de 2026, o período para subscrição das sobras — as ações que não foram subscritas na primeira etapa.",
+      "summary": "Movimentações recentes: [Google News] Título: Hoteis Othon (HOOT4) - trademap.",
       "sentiment": {
         "score": 0.0,
         "label": "neutro"
@@ -131,53 +145,22 @@
         "exclusions_count": 0,
         "previous_status": "Sob acompanhamento do mercado",
         "current_status": "Mencionado nas análises de mercado (0 menções otimistas / 0 cautelosas)",
-        "trend_summary": "O mercado monitora o desempenho de AZTE3 nas principais carteiras e notícias financeiras nos últimos 15 dias."
+        "trend_summary": "O mercado monitora o desempenho de HOOT4 nas principais carteiras e notícias financeiras nos últimos 15 dias."
       },
-      "period": "De 09/12/2026 a 15/12/2026",
+      "period": "Em 14/12/2026",
       "sources": [
-        "https://economia.uol.com.br/noticias/redacao/2026/12/15/azt-energia-abre-prazo-para-subscricao-de-sobras-apos-exercicio-parcial-de-preferencia.ghtm",
-        "https://www.ativovirtual.com.br/avnews/artigos/fato-relevante-azt-energia-azte3-o-que-muda-para-quem-ficou-de-fora",
-        "https://visnoinvest.com.br/news/17125/azevedo-travassos-azte3-abre-prazo-para-subscricao-de-sobras-a-r-079",
-        "https://www.ativovirtual.com.br/avnews/artigos/fato-relevante-azt-energia-o-que-muda-com-a-liquidacao-dos-bonus"
+        "https://trademap.com.br/recuperar-cache?returnTo=%2Fativos%2FHOOT4%3FdocTypes%3DMATERIAL_FACT%26_portalCacheRecovered%3D1"
       ],
-      "updated_at": "2026-12-15T15:04:36.818695",
-      "is_outdated": false,
-      "last_close": 0.66,
-      "daily_delta": 0.06451612903225823,
-      "monthly_delta": -0.4677419354838709,
-      "yearly_delta": -0.8307692307692307,
-      "price_date": "2026-12-15"
-    },
-    "TOKY3.SA": {
-      "summary": "Movimentações recentes: [Google News (Recomendações)] Título: Ações mais baratas da Bolsa: o que o preço baixo esconde (e o que revela) - Nord Investimentos\nConteúdo da Matéria: Quando alguém busca as ações mais baratas da bolsa, geralmente quer saber duas coisas: quais papéis custam menos por unidade e quais empresas estão sendo negociadas abaixo do que realmente valem; São perguntas diferentes, com respostas diferentes — e as duas têm valor.",
-      "sentiment": {
-        "score": 0.65,
-        "label": "positivo"
-      },
-      "recommendation_trend_15d": {
-        "inclusions_count": 1,
-        "exclusions_count": 0,
-        "previous_status": "Sob acompanhamento do mercado",
-        "current_status": "Mencionado nas análises de mercado (1 menções otimistas / 0 cautelosas)",
-        "trend_summary": "O mercado monitora o desempenho de TOKY3 nas principais carteiras e notícias financeiras nos últimos 15 dias."
-      },
-      "period": "De 10/12/2026 a 14/12/2026",
-      "sources": [
-        "https://www.nordinvestimentos.com.br/blog/acoes-mais-baratas-da-bolsa/",
-        "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9UZUJ5cElZMHVuY1pvSGtsSTBNMWU2QnZENC11VUJDR0JxMy1mZlBtSGtydVg4YWNPUzNzaUwyb0w0TjhGdnVTWXkzWHoyUGt6QjhDellNY1o?oc=5",
-        "https://acionista.com.br/bbse3-e-cxse3-enfrentam-um-curto-prazo-dificil-e-consenso-sugere-cautela/",
-        "https://br.advfn.com/noticias/PAPERBR/2026/artigo/99881597"
-      ],
-      "updated_at": "2026-12-15T15:04:36.818695",
+      "updated_at": "2026-12-16T09:20:38.570140",
       "is_outdated": true,
-      "last_close": 5.2,
-      "daily_delta": 0.061224489795918435,
-      "monthly_delta": -0.4616977225672878,
-      "yearly_delta": -0.9392523364485981,
+      "last_close": 7.99,
+      "daily_delta": 0.08119079837618415,
+      "monthly_delta": -0.04880952380952386,
+      "yearly_delta": 0.3272425249169437,
       "price_date": "2026-12-15"
     },
     "PDGR3.SA": {
-      "summary": "Movimentações recentes: [Google News] Título: PMAM3 sobe 9,1% e PDGR3 cai 7,1%; Ibovespa recua 0,3% hoje - Visno Invest\n\n[Google News] Título: HAPV3 cai 7,4% e Ibovespa recua 0,85% na B3 nesta sessão - Visno Invest\n\n[Google News] Título: Ibovespa recua 0,25% hoje; RCSL4 sobe 13,0% e ONCO3 cai 9,1% - Visno Invest\n\n[Google News] Título: CSAN3 recua 8,5% e Ibovespa cai 1,6% na bolsa nesta sessão - Visno Invest.",
+      "summary": "Movimentações recentes: [Google News] Título: PDGR3 cai 14,3% e PMAM3 sobe 9,1%; Ibovespa fecha em queda (15/12) - Visno Invest\n\n[Google News] Título: Ibovespa cai 0,4% hoje; MOVI3 sobe 7,65% e PDGR3 recua 7,14% - Visno Invest\n\n[Google News] Título: MOVI3 sobe 7,8% e PDGR3 cai 7,1% na B3; Ibovespa recua 0,3% hoje - Visno Invest\n\n[Google News] Título: Ibovespa cai 0,02% hoje; MGLU3 sobe 5,8% e PDGR3 recua 7,1% - Visno Invest.",
       "sentiment": {
         "score": 0.0,
         "label": "neutro"
@@ -189,51 +172,51 @@
         "current_status": "Mencionado nas análises de mercado (0 menções otimistas / 0 cautelosas)",
         "trend_summary": "O mercado monitora o desempenho de PDGR3 nas principais carteiras e notícias financeiras nos últimos 15 dias."
       },
-      "period": "De 10/12/2026 a 15/12/2026",
+      "period": "Em 15/12/2026",
       "sources": [
-        "https://visnoinvest.com.br/news/17131/pmam3-sobe-91-e-pdgr3-cai-71-ibovespa-recua-03-hoje",
-        "https://visnoinvest.com.br/news/17099/hapv3-cai-74-e-ibovespa-recua-085-na-b3-nesta-sessao",
-        "https://visnoinvest.com.br/news/17059/ibovespa-recua-025-hoje-rcsl4-sobe-130-e-onco3-cai-91",
-        "https://visnoinvest.com.br/news/17022/csan3-recua-85-e-ibovespa-cai-16-na-bolsa-nesta-sessao"
+        "https://visnoinvest.com.br/news/17149/pdgr3-cai-143-e-pmam3-sobe-91-ibovespa-fecha-em-queda-15-12",
+        "https://visnoinvest.com.br/news/17139/ibovespa-cai-04-hoje-movi3-sobe-765-e-pdgr3-recua-714",
+        "https://visnoinvest.com.br/news/17138/movi3-sobe-78-e-pdgr3-cai-71-na-b3-ibovespa-recua-03-hoje",
+        "https://visnoinvest.com.br/news/17134/ibovespa-cai-002-hoje-mglu3-sobe-58-e-pdgr3-recua-71"
       ],
-      "updated_at": "2026-12-15T15:04:36.818695",
+      "updated_at": "2026-12-16T09:20:38.570140",
       "is_outdated": false,
-      "last_close": 0.13,
-      "daily_delta": -0.07142857142857151,
-      "monthly_delta": -0.5,
-      "yearly_delta": -0.9139072847682119,
+      "last_close": 0.12,
+      "daily_delta": -0.14285714285714302,
+      "monthly_delta": -0.5384615384615385,
+      "yearly_delta": -0.9205298013245033,
       "price_date": "2026-12-15"
     },
-    "RAPT3.SA": {
-      "summary": "Movimentações recentes: [Google News] Título: RAPT3 e FRAS3: abrir posição agora vai ficar mais difícil? - Acionista; br\n\n[Google News] Título: JPMorgan mantém cautela com autopeças e corta Marcopolo (POMO4) para venda - InfoMoney\nConteúdo da Matéria: Setor continua pressionado pelo cenário macroeconômico desafiador do Brasil, marcado por juros elevados por mais tempo e baixo crescimento do PIB\n\nPublicidade\n\nO JPMorgan reiterou sua postura cautelosa em relação ao setor de autopeças, especialmente com empresas mais expostas ao mercado doméstico, como Randoncorp (RAPT3 e RAPT4), Marcopolo (POMO3 e POMO4), Frasle Mobility (FRAS3) e Mahle Metal Leve (LEVE3).",
+    "RAIZ4.SA": {
+      "summary": "Movimentações recentes: [Google News] Título: Raízen (RAIZ4), Vivo (VIVT3), Assaí (ASAI3) e outros destaques desta terça-feira (15) - Money Times\nConteúdo da Matéria: Raízen tem semana decisiva para maior reestruturação em curso no país (Raízen/Divulgação)\n\nReestruturação da Raízen (RAIZ4), juros sobre capital próprio (JCP) da Vivo (VIVT3) e do Assaí (ASAI3) são alguns dos destaques corporativos desta terça-feira (15); Confira detalhes\n\nRaízen (RAIZ4) tem semana decisiva para maior reestruturação em curso no país\n\nCONTINUA DEPOIS DA PUBLICIDADE\n\nCONTINUA DEPOIS DA PUBLICIDADE\n\nA Raízen (RAIZ4) começa uma semana decisiva na maior recuperação extrajudicial do país, que renegocia R$ 65 bilhões em dívidas.",
       "sentiment": {
         "score": -0.55,
         "label": "negativo"
       },
       "recommendation_trend_15d": {
-        "inclusions_count": 1,
-        "exclusions_count": 3,
+        "inclusions_count": 0,
+        "exclusions_count": 1,
         "previous_status": "Sob acompanhamento do mercado",
-        "current_status": "Mencionado nas análises de mercado (1 menções otimistas / 3 cautelosas)",
-        "trend_summary": "O mercado monitora o desempenho de RAPT3 nas principais carteiras e notícias financeiras nos últimos 15 dias."
+        "current_status": "Mencionado nas análises de mercado (0 menções otimistas / 1 cautelosas)",
+        "trend_summary": "O mercado monitora o desempenho de RAIZ4 nas principais carteiras e notícias financeiras nos últimos 15 dias."
       },
-      "period": "De 04/12/2026 a 11/12/2026",
+      "period": "Em 15/12/2026",
       "sources": [
-        "https://acionista.com.br/rapt3-e-fras3-abrir-posicao-agora-vai-ficar-mais-dificil/",
-        "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWktjd1c5OXpYQ2xvNnlLbUZkWkJDb3RfV3FIeDFEQmRXZXJ1QzBNdENWVFByS0tjMjN4M2hBVEliUkFsRnVkVlctUmZLb2ZHcGdsUUdVVmYtR0RSalNvVW5pa1pFR0paZW5nR1NqRnByVkNKZ1NOT1d3VE9lMjhvX2owVTF1UUUzS3RPZml6eWc0N2EtTHd1LVF1bTlUOVcxT1VBaFU2ZlRxSXBXOEpzSNIBtgFBVV95cUxNd0w3RHJaNzNVUTZZRllCQmVtTVZxc0RxU2VKVEI3VFlJVVlscDNUY01NSXVxQmJ1bVdERXYycElzMzFSY19wQlJKc1p1QnRRbzBSYUUxdkd5NHMteTJqbEhuZmlWdHhVcWY2ZFcxdnF3MVBzSHktU0JJbXAwaGVoSHozc2JrV0g2c2YwTEZjTzZGYXF3TERjVnUwOHpScWh1a2Z2RHl3YmNCWWQzc0pnLUpkM0JUQQ?oc=5",
-        "https://acionista.com.br/randoncorp-rapt3-goldman-sachs-informa-derivativos-equivalentes-a-477/",
-        "https://financenews.com.br/2026/12/previ-zera-participacao-em-acoes-ordinarias-da-randoncorp/"
+        "https://www.moneytimes.com.br/raizen-raiz4-vivo-vivt3-assai-asai3-e-outros-destaques-desta-terca-feira-mlem/",
+        "https://kinvo.com.br/noticia/raizen-raiz4-vivo-vivt3-assai-asai3-e-outros-destaques-desta-terca-feira-15-",
+        "https://www.ativovirtual.com.br/avnews/artigos/raiz4-reestruturacao-adiantada-e-semana-decisiva",
+        "https://www.moneytimes.com.br/raizen-inicia-semana-decisiva-para-maior-reestruturacao-em-curso-no-pais-ffgo/"
       ],
-      "updated_at": "2026-12-15T15:04:36.818695",
-      "is_outdated": true,
-      "last_close": 5.5,
-      "daily_delta": -0.07094594594594594,
-      "monthly_delta": -0.4930875576036866,
-      "yearly_delta": -0.11003236245954684,
+      "updated_at": "2026-12-16T09:20:38.570140",
+      "is_outdated": false,
+      "last_close": 14.4,
+      "daily_delta": -0.1272727272727272,
+      "monthly_delta": 33.285714285714285,
+      "yearly_delta": 15.74418604651163,
       "price_date": "2026-12-15"
     },
-    "WEST3.SA": {
-      "summary": "Movimentações recentes: [Google News] Título: Histórico de preços de WEST3 - trademap; br\n\n[Google News] Título: Westwing Comercio Varejista S.",
+    "COCE3.SA": {
+      "summary": "Sem notícias recentes de impacto encontradas nos principais canais financeiros para COCE3.",
       "sentiment": {
         "score": 0.0,
         "label": "neutro"
@@ -241,22 +224,18 @@
       "recommendation_trend_15d": {
         "inclusions_count": 0,
         "exclusions_count": 0,
-        "previous_status": "Sob acompanhamento do mercado",
-        "current_status": "Mencionado nas análises de mercado (0 menções otimistas / 0 cautelosas)",
-        "trend_summary": "O mercado monitora o desempenho de WEST3 nas principais carteiras e notícias financeiras nos últimos 15 dias."
+        "previous_status": "Sem menções recentes em recomendações",
+        "current_status": "Sem menções recentes em recomendações",
+        "trend_summary": "Não foram identificadas alterações relevantes nas carteiras recomendadas para COCE3 nos últimos 15 dias."
       },
-      "period": "De 07/12/2026 a 14/12/2026",
-      "sources": [
-        "https://trademap.com.br/recuperar-cache?returnTo=%2Fativos%2FWEST3%3Frange%3D1m%26docTypes%3DCOMMUNICATION%26_portalCacheRecovered%3D1",
-        "https://br.advfn.com/bolsa-de-valores/bovespa/westwing-comercio-vareji-on-WEST3/propriedade",
-        "https://br.advfn.com/noticias/BOV/2026/artigo/99867380"
-      ],
-      "updated_at": "2026-12-15T15:04:36.818695",
-      "is_outdated": true,
-      "last_close": 3.3,
-      "daily_delta": -0.05714285714285716,
-      "monthly_delta": -0.22352941176470598,
-      "yearly_delta": 0.41025641025641035,
+      "period": "",
+      "sources": [],
+      "updated_at": "2026-12-16T09:20:38.570140",
+      "is_outdated": false,
+      "last_close": 28.0,
+      "daily_delta": -0.125,
+      "monthly_delta": -0.1788856304985338,
+      "yearly_delta": -0.13312693498452,
       "price_date": "2026-12-15"
     },
     "HAGA4.SA": {
@@ -276,16 +255,16 @@
       "sources": [
         "https://br.advfn.com/bolsa-de-valores/fx/USDBRL/share-news/99888131/dolar-cai-a-r-5-75-nesta-sexta-mas-fecha-semana-em-alta-de-0-74"
       ],
-      "updated_at": "2026-12-15T15:04:36.818695",
+      "updated_at": "2026-12-16T09:20:38.570140",
       "is_outdated": true,
-      "last_close": 1.67,
-      "daily_delta": -0.04571428571428571,
-      "monthly_delta": -0.1893203883495146,
-      "yearly_delta": 0.3801652892561984,
+      "last_close": 1.61,
+      "daily_delta": -0.07999999999999996,
+      "monthly_delta": -0.2184466019417476,
+      "yearly_delta": 0.3305785123966942,
       "price_date": "2026-12-15"
     },
-    "LAND3.SA": {
-      "summary": "Movimentações recentes: [Google News] Título: PMAM3 sobe 9,1% e PDGR3 cai 7,1%; Ibovespa recua 0,3% hoje - Visno Invest\n\n[Google News] Título: VVEO3 sobe 2,0% e ROMI3 cai 2,0% na abertura da bolsa hoje - Visno Invest.",
+    "CRPG5.SA": {
+      "summary": "Sem notícias recentes de impacto encontradas nos principais canais financeiros para CRPG5.",
       "sentiment": {
         "score": 0.0,
         "label": "neutro"
@@ -293,77 +272,18 @@
       "recommendation_trend_15d": {
         "inclusions_count": 0,
         "exclusions_count": 0,
-        "previous_status": "Sob acompanhamento do mercado",
-        "current_status": "Mencionado nas análises de mercado (0 menções otimistas / 0 cautelosas)",
-        "trend_summary": "O mercado monitora o desempenho de LAND3 nas principais carteiras e notícias financeiras nos últimos 15 dias."
+        "previous_status": "Sem menções recentes em recomendações",
+        "current_status": "Sem menções recentes em recomendações",
+        "trend_summary": "Não foram identificadas alterações relevantes nas carteiras recomendadas para CRPG5 nos últimos 15 dias."
       },
-      "period": "Em 15/12/2026",
-      "sources": [
-        "https://visnoinvest.com.br/news/17131/pmam3-sobe-91-e-pdgr3-cai-71-ibovespa-recua-03-hoje",
-        "https://visnoinvest.com.br/news/17130/vveo3-sobe-20-e-romi3-cai-20-na-abertura-da-bolsa-hoje"
-      ],
-      "updated_at": "2026-12-15T15:04:36.818695",
+      "period": "",
+      "sources": [],
+      "updated_at": "2026-12-16T09:20:38.570140",
       "is_outdated": false,
-      "last_close": 8.16,
-      "daily_delta": -0.040000000000000036,
-      "monthly_delta": -0.22800378429517498,
-      "yearly_delta": -0.1187904967602591,
-      "price_date": "2026-12-15"
-    },
-    "BBAS3.SA": {
-      "summary": "Movimentações recentes: [Google News] Título: Lucro do Banco do Brasil (BBAS3) despenca -40% no 4T25 - Nord Investimentos\nConteúdo da Matéria: O Banco do Brasil (BBAS3) apresentou um resultado ruim no 4T25, mas acima das expectativas do mercado; Seguindo dinâmica semelhante à dos trimestres anteriores, o banco registrou forte queda em seu lucro líquido.",
-      "sentiment": {
-        "score": -0.55,
-        "label": "exclusao_carteira"
-      },
-      "recommendation_trend_15d": {
-        "inclusions_count": 1,
-        "exclusions_count": 5,
-        "previous_status": "Sob acompanhamento do mercado",
-        "current_status": "Mencionado nas análises de mercado (1 menções otimistas / 5 cautelosas)",
-        "trend_summary": "O mercado monitora o desempenho de BBAS3 nas principais carteiras e notícias financeiras nos últimos 15 dias."
-      },
-      "period": "De 10/12/2026 a 14/12/2026",
-      "sources": [
-        "https://www.nordinvestimentos.com.br/blog/banco-do-brasil-bbas3-resultados-4t25/",
-        "https://www.suno.com.br/noticias/bbas3-fazenda-nega-informacoes-presidente-bb/",
-        "https://www.infomoney.com.br/mercados/banco-do-brasil-bbas3-alivio-de-capital-anima-mas-melhora-so-deve-ganhar-forca-em-2028/",
-        "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/banco-do-brasil-coloca-r-10-bilhoes-em-carteira-de-credito-a-venda-e-reve-estrategia/"
-      ],
-      "updated_at": "2026-12-15T15:04:36.818695",
-      "is_outdated": true,
-      "last_close": 15.13,
-      "daily_delta": 0.003981420039814276,
-      "monthly_delta": -0.37219917012448134,
-      "yearly_delta": -0.296606229660623,
-      "price_date": "2026-12-15"
-    },
-    "MGLU3.SA": {
-      "summary": "Movimentações recentes: [Google News] Título: Ação MGLU3 recua 12,6% após projeto da CIDE-Digital - Acia Araçatuba\nConteúdo da Matéria: As ações do Magazine Luiza (MGLU3) fecharam o pregão de 7 de dezembro em queda de 12,6%, em meio ao anúncio do novo pacote de ajuste fiscal pelo governo; O recuo ocorreu depois da divulgação do projeto de lei que institui uma Contribuição de Intervenção no Domínio Econômico (CIDE-Digital), com alíquota de 5% sobre a receita bruta de grandes empresas que exploram serviços digitais no Brasil.",
-      "sentiment": {
-        "score": 0.0,
-        "label": "neutro"
-      },
-      "recommendation_trend_15d": {
-        "inclusions_count": 1,
-        "exclusions_count": 1,
-        "previous_status": "Sob acompanhamento do mercado",
-        "current_status": "Mencionado nas análises de mercado (1 menções otimistas / 1 cautelosas)",
-        "trend_summary": "O mercado monitora o desempenho de MGLU3 nas principais carteiras e notícias financeiras nos últimos 15 dias."
-      },
-      "period": "De 03/12/2026 a 08/12/2026",
-      "sources": [
-        "https://aciara.com.br/acao-mglu3-recua-apos-projeto-da-cide-digital/",
-        "https://visnoinvest.com.br/news/16963/alaska-reduz-para-4-a-fatia-na-magazine-luiza-mglu3",
-        "https://www.suno.com.br/noticias/magazine-luiza-mglu3-poison-pill-estatuto-opa/",
-        "https://www.infomoney.com.br/mercados/magazine-luiza-sobe-40-tenda-cai-43-desde-2-de-outubro-que-esperar-das-acoes/"
-      ],
-      "updated_at": "2026-12-15T15:04:36.818695",
-      "is_outdated": true,
-      "last_close": 8.94,
-      "daily_delta": 0.054245283018867774,
-      "monthly_delta": -0.3144171779141104,
-      "yearly_delta": -0.03663793103448276,
+      "last_close": 6.9,
+      "daily_delta": -0.07754010695187163,
+      "monthly_delta": -0.3727272727272727,
+      "yearly_delta": -0.6629213483146067,
       "price_date": "2026-12-15"
     },
     "VALE3.SA": {
@@ -386,40 +306,180 @@
         "https://analisa.genialinvestimentos.com.br/acoes/VALE3/Vale-VALE3--Tematica-Cobre-Menor-Plano-Mais-Lento-Caixa-Adiado",
         "https://www.intellinews.com/brazil-to-issue-latin-americas-first-sovereign-panda-bond/"
       ],
-      "updated_at": "2026-12-15T15:04:36.818695",
+      "updated_at": "2026-12-16T09:20:38.570140",
       "is_outdated": true,
-      "last_close": 55.74,
-      "daily_delta": 0.00468637346791656,
-      "monthly_delta": -0.12947056067468377,
-      "yearly_delta": -0.1699180938198065,
+      "last_close": 55.2,
+      "daily_delta": -0.005046863734679108,
+      "monthly_delta": -0.137904107449633,
+      "yearly_delta": -0.1779597915115414,
       "price_date": "2026-12-15"
     },
-    "ABEV3.SA": {
-      "summary": "Movimentações recentes: [Google News (Recomendações)] Título: ABEV3 - Ambev - Resultados, Dividendos, Cotação e Indicadores - Investidor10\nConteúdo da Matéria: A Ambev S; é uma companhia brasileira do setor de consumo não cíclico, especificamente no subsetor de bebidas, integrando o maior grupo cervejeiro do mundo, o Anheuser-Busch InBev.",
+    "WEGE3.SA": {
+      "summary": "Movimentações recentes: [Google News (Recomendações)] Título: WEG (WEGE3) pagará R$ 367,5 milhões em JCP; veja datas - Investidor10\nConteúdo da Matéria: 💰 A WEG (WEGE3) aprovou nesta terça-feira (15) a distribuição de R$ 367,45 milhões em juros sobre capital próprio (JCP) aos acionistas; A decisão foi tomada pelo conselho de administração e ainda será ratificada pela Assembleia Geral de Acionistas.",
       "sentiment": {
         "score": 0.65,
-        "label": "inclusao_carteira"
+        "label": "positivo"
       },
       "recommendation_trend_15d": {
-        "inclusions_count": 5,
+        "inclusions_count": 6,
         "exclusions_count": 0,
         "previous_status": "Sob acompanhamento do mercado",
-        "current_status": "Mencionado nas análises de mercado (5 menções otimistas / 0 cautelosas)",
-        "trend_summary": "O mercado monitora o desempenho de ABEV3 nas principais carteiras e notícias financeiras nos últimos 15 dias."
+        "current_status": "Mencionado nas análises de mercado (6 menções otimistas / 0 cautelosas)",
+        "trend_summary": "O mercado monitora o desempenho de WEGE3 nas principais carteiras e notícias financeiras nos últimos 15 dias."
       },
       "period": "De 11/12/2026 a 15/12/2026",
       "sources": [
-        "https://investidor10.com.br/acoes/abev3/",
-        "https://www.suno.com.br/noticias/dividendos-semana-ambev-empresas-data-com/",
-        "https://investidor10.com.br/amp/noticias/dividendos-ambev-abev3-e-mais-10-empresas-tem-data-com-na-semana-124458/",
-        "https://trademap.com.br/ativos/ABEV3?range=1y"
+        "https://investidor10.com.br/noticias/weg-wege3-pagara-r-367-5-milhoes-em-jcp-veja-datas-124502/",
+        "https://visnoinvest.com.br/news/17157/weg-wege3-redefine-grupo-de-controle-que-passa-a-deter-501-das-acoes",
+        "https://www.moneytimes.com.br/por-que-comprar-weg-wege3-se-ela-passou-ilesa-pela-queda-das-acoes-de-ia-itau-bba-responde-mazv/",
+        "https://finance.yahoo.com/markets/stocks/articles/cts-wegzy-better-value-stock-154002217.html"
       ],
-      "updated_at": "2026-12-15T15:04:36.818695",
+      "updated_at": "2026-12-16T09:20:38.570140",
       "is_outdated": false,
-      "last_close": 15.61,
-      "daily_delta": 0.0045045045045044585,
-      "monthly_delta": -0.06470940683043747,
-      "yearly_delta": 0.16232315711094558,
+      "last_close": 46.54,
+      "daily_delta": -0.018143459915611837,
+      "monthly_delta": 0.029418270294182758,
+      "yearly_delta": -0.03303552877623106,
+      "price_date": "2026-12-15"
+    },
+    "BBDC4.SA": {
+      "summary": "Movimentações recentes: [Google News] Título: Banco do Brasil (BBAS3) e Bradesco (BBDC4) podem receber 'presente inesperado' de projeto que eleva imposto para bancos - Seu Dinheiro\nConteúdo da Matéria: O Banco do Brasil (BBAS3) e o Bradesco (BBDC4) podem receber um novo alívio de capital no horizonte; A oportunidade está em um projeto de lei que altera a forma como os bancos aproveitam determinadas perdas com operações de crédito do ponto de vista tributário — e pode liberar espaço em seus balanços para sustentar os negócios.",
+      "sentiment": {
+        "score": 0.0,
+        "label": "neutro"
+      },
+      "recommendation_trend_15d": {
+        "inclusions_count": 3,
+        "exclusions_count": 1,
+        "previous_status": "Sob acompanhamento do mercado",
+        "current_status": "Mencionado nas análises de mercado (3 menções otimistas / 1 cautelosas)",
+        "trend_summary": "O mercado monitora o desempenho de BBDC4 nas principais carteiras e notícias financeiras nos últimos 15 dias."
+      },
+      "period": "De 08/12/2026 a 15/12/2026",
+      "sources": [
+        "https://www.seudinheiro.com/2026/empresas/esta-nas-maos-de-lula-projeto-que-eleva-imposto-dos-bancos-pode-render-presente-inesperado-a-banco-do-brasil-bbas3-e-bradesco-bbdc4-miql/",
+        "https://finance.yahoo.com/markets/stocks/articles/banco-bradesco-investors-missed-fall-091004211.html",
+        "https://investalk.bb.com.br/noticias/onde-investir/20261210BBDC4V",
+        "https://www.suno.com.br/noticias/bradesco-bbdc4-analistas-xp-recuperacao-riscos/"
+      ],
+      "updated_at": "2026-12-16T09:20:38.570140",
+      "is_outdated": false,
+      "last_close": 13.49,
+      "daily_delta": -0.00881704628949298,
+      "monthly_delta": -0.346731234866828,
+      "yearly_delta": -0.22560275545350184,
+      "price_date": "2026-12-15"
+    },
+    "PETR4.SA": {
+      "summary": "Movimentações recentes: [Yahoo Finance] Título: Petrobras Revives Albacora to Unlock More Oil From Mature Assets\nConteúdo da Matéria: Headquartered in Rio de Janeiro, Petrobras is the largest integrated energy firm in Brazil and one of the largest in Latin America; Currently, PBR has a Zacks Rank #3 (Hold).",
+      "sentiment": {
+        "score": 0.0,
+        "label": "neutro"
+      },
+      "recommendation_trend_15d": {
+        "inclusions_count": 0,
+        "exclusions_count": 0,
+        "previous_status": "Sob acompanhamento do mercado",
+        "current_status": "Mencionado nas análises de mercado (0 menções otimistas / 0 cautelosas)",
+        "trend_summary": "O mercado monitora o desempenho de PETR4 nas principais carteiras e notícias financeiras nos últimos 15 dias."
+      },
+      "period": "De 14/12/2026 a 15/12/2026",
+      "sources": [
+        "https://finance.yahoo.com/energy/articles/petrobras-revives-albacora-unlock-more-153600582.html",
+        "https://www.offshore-technology.com/news/petrobras-restarts-albacora-production-campos-basin/",
+        "https://finance.yahoo.com/markets/stocks/articles/weatherford-wfrd-stock-looks-reasonable-012001916.html",
+        "https://finance.yahoo.com/energy/articles/petrobras-revives-albacora-boost-brazil-161800732.html"
+      ],
+      "updated_at": "2026-12-16T09:20:38.570140",
+      "is_outdated": false,
+      "last_close": 39.04,
+      "daily_delta": -0.012895069532237624,
+      "monthly_delta": -0.32398268398268404,
+      "yearly_delta": 0.35133264105226725,
+      "price_date": "2026-12-15"
+    },
+    "TAEE11.SA": {
+      "summary": "Movimentações recentes: [Google News] Título: Taesa (TAEE11) pagará R$ 363,8 milhões em dividendos: quanto o investidor pode receber em 2027? - O Petróleo\nConteúdo da Matéria: A Taesa (TAEE3, TAEE4 e TAEE11), uma das maiores transmissoras de energia elétrica do Brasil, apresenta perspectivas de crescimento operacional para os próximos anos, impulsionadas pela entrada de novos empreendimentos em operação; A previsibilidade das receitas e o histórico de distribuição de dividendos colocam a companhia entre as empresas acompanhadas por investidores que buscam renda […]\n\nA Taesa (TAEE3, TAEE4 e TAEE11), uma das maiores transmissoras de energia elétrica do Brasil, apresenta perspectivas de crescimento operacional para os próximos anos, impulsionadas pela entrada de novos empreendimentos em operação.",
+      "sentiment": {
+        "score": 0.0,
+        "label": "neutro"
+      },
+      "recommendation_trend_15d": {
+        "inclusions_count": 2,
+        "exclusions_count": 1,
+        "previous_status": "Sob acompanhamento do mercado",
+        "current_status": "Mencionado nas análises de mercado (2 menções otimistas / 1 cautelosas)",
+        "trend_summary": "O mercado monitora o desempenho de TAEE11 nas principais carteiras e notícias financeiras nos últimos 15 dias."
+      },
+      "period": "De 03/12/2026 a 14/12/2026",
+      "sources": [
+        "https://opetroleo.com.br/taesa-taee11-pagara-r-3638-milhoes-em-dividendos-quanto-o-investidor-pode-receber-em-2027/",
+        "https://www.ativovirtual.com.br/avnews/artigos/taee11-vale-a-pena-lucro-12-5-r-363-8-mi-em-dividendos-e-divida-a-4-7x",
+        "https://www.suno.com.br/noticias/taesa-taee11-jpc-dividendos-11226/",
+        "https://www.moneytimes.com.br/adeus-taesa-taee11-e-caixa-seguridade-cxse3-safra-tira-dupla-da-carteira-de-dividendos-veja-quais-entraram-rnda/"
+      ],
+      "updated_at": "2026-12-16T09:20:38.570140",
+      "is_outdated": true,
+      "last_close": 38.34,
+      "daily_delta": -0.007250129466597421,
+      "monthly_delta": -0.15251989389920417,
+      "yearly_delta": -0.05052005943536397,
+      "price_date": "2026-12-15"
+    },
+    "ABEV3.SA": {
+      "summary": "Movimentações recentes: [Google News (Recomendações)] Título: Dividendos: Ambev (ABEV3) e mais 10 empresas têm data-com nesta semana - Suno - Investimentos Inteligentes\nConteúdo da Matéria: Dividendos: Ambev (ABEV3) e mais 10 empresas têm data-com nesta semana\n\nO Natal ainda não chegou, mas algumas empresas da Bolsa brasileira já estão preparando o presente dos acionistas; Pelo menos 11 companhias têm data-com para o recebimento de dividendos e juros sobre capital próprio (JCP) nesta semana, entre os dias 14 e 18 de dezembro.",
+      "sentiment": {
+        "score": -0.55,
+        "label": "exclusao_carteira"
+      },
+      "recommendation_trend_15d": {
+        "inclusions_count": 5,
+        "exclusions_count": 8,
+        "previous_status": "Sob acompanhamento do mercado",
+        "current_status": "Mencionado nas análises de mercado (5 menções otimistas / 8 cautelosas)",
+        "trend_summary": "O mercado monitora o desempenho de ABEV3 nas principais carteiras e notícias financeiras nos últimos 15 dias."
+      },
+      "period": "De 10/12/2026 a 14/12/2026",
+      "sources": [
+        "https://www.suno.com.br/noticias/dividendos-semana-ambev-empresas-data-com/",
+        "https://investidor10.com.br/acoes/abev3/",
+        "https://investidor10.com.br/noticias/sem-gatilho-apos-subir-20-ambev-abev3-e-rebaixada-para-venda-pela-genial-124397/",
+        "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVllTdnI5WGcybnAzMGpnZU03aXd4MXhCMEd4U3BOYTQyWUFxQkI0Q0w5VE9HQVg1UW16anVzY0IzVndIY1NoVm1OTDkyZVhvd1NlVkxtLUxsTmY3SU82OXh3NVJSU01oVlZsSEFjamh0TW1zWVZYOEE4STVWTFM2ZkNZbFVha0hYb1lBOHVjM3QxNWQzMkNFNS11LWFkWGNjMEFOM9IBqgFBVV95cUxQSEhKek9GeFZldkZxMFRLZk85RENrQU13dUlfaEp5aGZDcVRZR2VQUDFyT2YxOWUxN1BFcnQ5QmMtTnBuOW1UN21tOTJYMnVpc205ZlZvT1dha09OeTBWVWZDa3lsNThIMXVvNUdGZG4xak55YUZ4d1JaTHI3UGJEVmNIblB3YjB3XzNSTldENTNyeVR2elczVlNYVmxTbGFOU0YwQzNHSFdHdw?oc=5"
+      ],
+      "updated_at": "2026-12-16T09:20:38.570140",
+      "is_outdated": true,
+      "last_close": 15.57,
+      "daily_delta": 0.0019305019305020377,
+      "monthly_delta": -0.06710605152786109,
+      "yearly_delta": 0.15934475055845132,
+      "price_date": "2026-12-15"
+    },
+    "BBAS3.SA": {
+      "summary": "Movimentações recentes: [Google News] Título: BBAS3: Fazenda diz não ter informações sobre novo presidente do BB - Suno - Investimentos Inteligentes\nConteúdo da Matéria: BBAS3: Fazenda diz não ter informações sobre novo presidente do BB\n\nO Banco do Brasil (BBAS3) informou, em comunicado ao mercado divulgado em 11 de dezembro de 2026, que o Ministério da Fazenda declarou não ter conhecimento de informações que devam ser divulgadas ao mercado sobre a indicação de novo presidente do Banco; O comunicado complementa outro documento divulgado pela instituição em 10 de dezembro de 2026.",
+      "sentiment": {
+        "score": -0.55,
+        "label": "exclusao_carteira"
+      },
+      "recommendation_trend_15d": {
+        "inclusions_count": 2,
+        "exclusions_count": 4,
+        "previous_status": "Sob acompanhamento do mercado",
+        "current_status": "Mencionado nas análises de mercado (2 menções otimistas / 4 cautelosas)",
+        "trend_summary": "O mercado monitora o desempenho de BBAS3 nas principais carteiras e notícias financeiras nos últimos 15 dias."
+      },
+      "period": "De 09/12/2026 a 14/12/2026",
+      "sources": [
+        "https://www.suno.com.br/noticias/bbas3-fazenda-nega-informacoes-presidente-bb/",
+        "https://www.infomoney.com.br/mercados/bbas3-itub4-petr4-vale3-acoes-suportes-copiar/",
+        "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/banco-do-brasil-coloca-r-10-bilhoes-em-carteira-de-credito-a-venda-e-reve-estrategia/",
+        "https://www.seudinheiro.com/2026/empresas/de-venda-de-carteira-do-bb-bbsa3-a-apoio-do-governo-o-reforco-do-capital-que-estatal-pode-ganhar-rnda/"
+      ],
+      "updated_at": "2026-12-16T09:20:38.570140",
+      "is_outdated": true,
+      "last_close": 14.93,
+      "daily_delta": -0.00928998009289983,
+      "monthly_delta": -0.3804979253112034,
+      "yearly_delta": -0.30590423059042315,
       "price_date": "2026-12-15"
     },
     "ITUB4.SA": {
@@ -442,137 +502,53 @@
         "https://www.tikr.com/blog/paying-28-times-for-a-bank-is-paying-tesla-prices-for-a-toyota-nubank-bulls-have-an-answer?ref=yahoofinance&tlnk=yf-261212-886h9mqh",
         "https://www.seudinheiro.com/2026/bolsa-dolar/tem-acoes-da-petrobras-petr4-vale-vale3-ou-itau-itub4-veja-como-turbinar-os-dividendos-da-sua-carteira-lbrdbb120/"
       ],
-      "updated_at": "2026-12-15T15:04:36.818695",
+      "updated_at": "2026-12-16T09:20:38.570140",
       "is_outdated": true,
-      "last_close": 38.21,
-      "daily_delta": -0.003390714658320304,
-      "monthly_delta": -0.21860940695296516,
-      "yearly_delta": -0.003650586701434144,
+      "last_close": 37.61,
+      "daily_delta": -0.019040166927490998,
+      "monthly_delta": -0.23087934560327195,
+      "yearly_delta": -0.019295958279009207,
       "price_date": "2026-12-15"
     },
-    "BBDC4.SA": {
-      "summary": "Movimentações recentes: [Yahoo Finance] Título: What Banco Bradesco Investors Missed Before The Fall\nConteúdo da Matéria: Banco Bradesco just offered investors a puzzling picture; Recent quarterly numbers showed higher revenue, higher profit, and a fatter net margin, yet the share chart told a very different story.",
+    "MGLU3.SA": {
+      "summary": "Movimentações recentes: [Google News] Título: BB-BI atualiza preço-alvo para Magazine Luiza (MGLU3) - InvesTalk\n\n[Google News (Recomendações)] Título: Alaska reduz para 4% a fatia na Magazine Luiza (MGLU3) - Visno Invest\n\n[Google News] Título: Magazine Luiza (MGLU3): Morgan Stanley dobra preço-alvo para R$ 8, mas mantém recomendação de venda - Guia do Investidor\nConteúdo da Matéria: Magazine Luiza (MGLU3): Morgan Stanley dobra preço-alvo para R$ 8, mas mantém recomendação de venda Magazine Luiza (MGLU3): Morgan Stanley dobra preço-alvo para R$ 8, mas mantém recomendação de venda Magazine Luiza (MGLU3): Morgan Stanley dobra preço-alvo para R$ 8, mas mantém recomendação de venda Magazine Luiza (MGLU3): Morgan Stanley dobra preço-alvo para R$ 8, mas mantém recomendação de venda\n\nA instituição vê possíveis benefícios com o fechamento de lojas da Casas Bahia e com a estratégia mais agressiva de marketplace; Entretanto, considera que a valorização recente dos papéis já antecipou boa parte das melhorias esperadas.",
       "sentiment": {
-        "score": 0.0,
-        "label": "neutro"
-      },
-      "recommendation_trend_15d": {
-        "inclusions_count": 3,
-        "exclusions_count": 1,
-        "previous_status": "Sob acompanhamento do mercado",
-        "current_status": "Mencionado nas análises de mercado (3 menções otimistas / 1 cautelosas)",
-        "trend_summary": "O mercado monitora o desempenho de BBDC4 nas principais carteiras e notícias financeiras nos últimos 15 dias."
-      },
-      "period": "De 08/12/2026 a 12/12/2026",
-      "sources": [
-        "https://finance.yahoo.com/markets/stocks/articles/banco-bradesco-investors-missed-fall-091004211.html",
-        "https://www.ativovirtual.com.br/avnews/artigos/bbdc4-barato-a-08x-o-patrimonio-mas-sem-gatilho",
-        "https://www.suno.com.br/noticias/bradesco-bbdc4-analistas-xp-recuperacao-riscos/",
-        "https://www.moneytimes.com.br/xp-corta-preco-alvo-do-bradesco-bbdc4-e-diz-que-caminho-da-recuperacao-ficou-mais-longo-mazv/"
-      ],
-      "updated_at": "2026-12-15T15:04:36.818695",
-      "is_outdated": true,
-      "last_close": 13.76,
-      "daily_delta": 0.011021307861866392,
-      "monthly_delta": -0.3336561743341404,
-      "yearly_delta": -0.21010332950631472,
-      "price_date": "2026-12-15"
-    },
-    "PETR4.SA": {
-      "summary": "Movimentações recentes: [Yahoo Finance] Título: Petrobras restarts Albacora production in Brazil’s Campos Basin\n\n[Yahoo Finance] Título: Weatherford (WFRD) Stock Looks Reasonable On Its InflowControl Deal\nConteúdo da Matéria: Weatherford International has delivered a very large 227; 7% gain over the past 5 years, yet the recent pullback leaves investors asking how firmly that performance is anchored to its earnings power.",
-      "sentiment": {
-        "score": 0.0,
-        "label": "neutro"
+        "score": -0.55,
+        "label": "negativo"
       },
       "recommendation_trend_15d": {
         "inclusions_count": 0,
-        "exclusions_count": 0,
+        "exclusions_count": 7,
         "previous_status": "Sob acompanhamento do mercado",
-        "current_status": "Mencionado nas análises de mercado (0 menções otimistas / 0 cautelosas)",
-        "trend_summary": "O mercado monitora o desempenho de PETR4 nas principais carteiras e notícias financeiras nos últimos 15 dias."
+        "current_status": "Mencionado nas análises de mercado (0 menções otimistas / 7 cautelosas)",
+        "trend_summary": "O mercado monitora o desempenho de MGLU3 nas principais carteiras e notícias financeiras nos últimos 15 dias."
       },
-      "period": "De 14/12/2026 a 15/12/2026",
+      "period": "De 03/12/2026 a 15/12/2026",
       "sources": [
-        "https://www.offshore-technology.com/news/petrobras-restarts-albacora-production-campos-basin/",
-        "https://finance.yahoo.com/markets/stocks/articles/weatherford-wfrd-stock-looks-reasonable-012001916.html",
-        "https://finance.yahoo.com/energy/articles/petrobras-revives-albacora-boost-brazil-161800732.html",
-        "https://finance.yahoo.com/energy/articles/petrobras-p-80-sets-stage-150200433.html"
+        "https://investalk.bb.com.br/noticias/mercado/magazine-luiza-mglu3-revisao-preco-2027",
+        "https://visnoinvest.com.br/news/16963/alaska-reduz-para-4-a-fatia-na-magazine-luiza-mglu3",
+        "https://guiadoinvestidor.com.br/mercado/magazine-luiza-mglu3-morgan-stanley-dobra-preco-alvo-para-r-8-mas-mantem-recomendacao-de-venda/",
+        "https://www.suno.com.br/noticias/magazine-luiza-mglu3-poison-pill-estatuto-opa/"
       ],
-      "updated_at": "2026-12-15T15:04:36.818695",
+      "updated_at": "2026-12-16T09:20:38.570140",
       "is_outdated": false,
-      "last_close": 39.29,
-      "daily_delta": -0.006573957016434817,
-      "monthly_delta": -0.31965367965367963,
-      "yearly_delta": 0.35998615437867776,
-      "price_date": "2026-12-15"
-    },
-    "TAEE11.SA": {
-      "summary": "Movimentações recentes: [Google News (Recomendações)] Título: 5 ações descontadas na Bolsa que podem pagar bons dividendos em 2027 - O Petróleo\nConteúdo da Matéria: Bancos e fabricante de ônibus estão no radar dos investidores que buscam ações descontadas e oportunidades de renda passiva em 2027; A desvalorização de algumas empresas na Bolsa brasileira colocou cinco companhias no radar dos investidores interessados em construir uma carteira de dividendos em 2027.",
-      "sentiment": {
-        "score": 0.0,
-        "label": "neutro"
-      },
-      "recommendation_trend_15d": {
-        "inclusions_count": 0,
-        "exclusions_count": 0,
-        "previous_status": "Sob acompanhamento do mercado",
-        "current_status": "Mencionado nas análises de mercado (0 menções otimistas / 0 cautelosas)",
-        "trend_summary": "O mercado monitora o desempenho de TAEE11 nas principais carteiras e notícias financeiras nos últimos 15 dias."
-      },
-      "period": "De 07/12/2026 a 15/12/2026",
-      "sources": [
-        "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUzdJSl8xWVlwc2o3NUZMZFpsOGpZdDZ4SDZGR2w4dGdCT2FlQmIyMTBpQWJybnFJSl93UHQ0b1hLNkhMT194cmowWEZodmNnMTM5a2E1cWFzendNaXZuOE92cTBuLXpVYjRwMmwxOVFUWThBNW5rVU1oTm90M0RoX2NqbFpfbVdxZXJFeHZEc1hDdUZDTXZYczVB?oc=5",
-        "https://opetroleo.com.br/taesa-taee11-pagara-r-3638-milhoes-em-dividendos-quanto-o-investidor-pode-receber-em-2027/",
-        "https://www.ativovirtual.com.br/avnews/artigos/taee11-r-106-por-unit-em-janeiro-sem-data-fixa",
-        "https://www.suno.com.br/noticias/taesa-taee11-jpc-dividendos-11226/"
-      ],
-      "updated_at": "2026-12-15T15:04:36.818695",
-      "is_outdated": false,
-      "last_close": 38.56,
-      "daily_delta": -0.0015535991714136221,
-      "monthly_delta": -0.14765694076038904,
-      "yearly_delta": -0.04507181773155022,
-      "price_date": "2026-12-15"
-    },
-    "WEGE3.SA": {
-      "summary": "Movimentações recentes: [Google News (Recomendações)] Título: Por que comprar WEG (WEGE3) se ela passou ilesa pela queda das ações de IA? Itaú BBA responde - Money Times\nConteúdo da Matéria: Banco manteve a recomendação de compra e o preço-alvo de R$ 56 para a ação; (Imagem: Divulgação WEG)\n\nA WEG (WEGE3) continua como a principal aposta (top pick) do Itaú BBA em bens de capital.",
-      "sentiment": {
-        "score": 0.0,
-        "label": "neutro"
-      },
-      "recommendation_trend_15d": {
-        "inclusions_count": 8,
-        "exclusions_count": 1,
-        "previous_status": "Sob acompanhamento do mercado",
-        "current_status": "Mencionado nas análises de mercado (8 menções otimistas / 1 cautelosas)",
-        "trend_summary": "O mercado monitora o desempenho de WEGE3 nas principais carteiras e notícias financeiras nos últimos 15 dias."
-      },
-      "period": "De 09/12/2026 a 14/12/2026",
-      "sources": [
-        "https://www.moneytimes.com.br/por-que-comprar-weg-wege3-se-ela-passou-ilesa-pela-queda-das-acoes-de-ia-itau-bba-responde-mazv/",
-        "https://finance.yahoo.com/markets/stocks/articles/cts-wegzy-better-value-stock-154002217.html",
-        "https://guiadoinvestidor.com.br/mercado/weg-wege3-e-embraer-embj3-seguem-entre-favoritas-da-xp-veja-o-que-sustenta-as-acoes/",
-        "https://www.suno.com.br/noticias/wege3-weg-compra-vj-pamensky-canada/"
-      ],
-      "updated_at": "2026-12-15T15:04:36.818695",
-      "is_outdated": true,
-      "last_close": 47.38,
-      "daily_delta": -0.00042194092826997043,
-      "monthly_delta": 0.04799823047998242,
-      "yearly_delta": -0.015582796592561787,
+      "last_close": 8.81,
+      "daily_delta": 0.03891509433962259,
+      "monthly_delta": -0.3243865030674846,
+      "yearly_delta": -0.05064655172413779,
       "price_date": "2026-12-15"
     }
   },
   "market_movers": [
     "AZEV4.SA",
+    "NORD3.SA",
+    "FESA3.SA",
     "PMAM3.SA",
     "HOOT4.SA",
-    "AZTE3.SA",
-    "TOKY3.SA",
     "PDGR3.SA",
-    "RAPT3.SA",
-    "WEST3.SA",
+    "RAIZ4.SA",
+    "COCE3.SA",
     "HAGA4.SA",
-    "LAND3.SA"
+    "CRPG5.SA"
   ]
 }
