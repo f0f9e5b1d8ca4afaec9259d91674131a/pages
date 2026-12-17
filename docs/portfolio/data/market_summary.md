@@ -1,21 +1,21 @@
-## Resumo de Mercado - 2026-12-15
+## Resumo de Mercado - 2026-12-16
 
 ### 📈 Maiores Altas (Dia - Geral)
 
 | Ativo | Nome | Fechamento | Anterior | Variação | DeltaVolume |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| AZEV4.SA | Azevedo & Travassos S.A. | R$ 0.87 | R$ 0.71 | **+22.54%** 🚀 | +93.44% ⬆️ |
-| NORD3.SA | Nordon Indústrias Metalúrgicas S/A | R$ 1.26 | R$ 1.14 | **+10.53%** 🚀 | +120.83% ⬆️ |
-| FESA3.SA | Cia de Ferro Ligas da Bahia S.A. - FERBASA | R$ 8.89 | R$ 8.11 | **+9.62%** 🚀 | -87.69% ⬇️ |
-| PMAM3.SA | Paranapanema S.A. | R$ 0.12 | R$ 0.11 | **+9.09%** 🚀 | -10.80% ⬇️ |
-| HOOT4.SA | Hotéis Othon S.A. | R$ 7.99 | R$ 7.39 | **+8.12%** 🚀 | -92.95% ⬇️ |
+| ONCO3.SA | Oncoclínicas do Brasil Serviços Médicos S.A. | R$ 0.44 | R$ 0.35 | **+25.71%** 🚀 | +139.03% ⬆️ |
+| DTCY3.SA | DTCOM - Direct to Company S.A. | R$ 2.00 | R$ 1.75 | **+14.29%** 🚀 | +127.27% ⬆️ |
+| AMER3.SA | Americanas S.A. | R$ 3.91 | R$ 3.47 | **+12.68%** 🚀 | +64.65% ⬆️ |
+| TEND3.SA | Construtora Tenda S.A. | R$ 16.42 | R$ 14.67 | **+11.93%** 🚀 | +40.88% ⬆️ |
+| IGTI4.SA | Iguatemi S.A. | R$ 10.50 | R$ 9.51 | **+10.41%** 🚀 | +522.90% ⬆️ |
 
 ### 📉 Maiores Baixas (Dia - Geral)
 
 | Ativo | Nome | Fechamento | Anterior | Variação | DeltaVolume |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| PDGR3.SA | PDG Realty S.A. Empreendimentos e Participações | R$ 0.12 | R$ 0.14 | **-14.29%** 📉 | -43.18% ⬇️ |
-| RAIZ4.SA | Raizen SA | R$ 14.40 | R$ 16.50 | **-12.73%** 📉 | +54.65% ⬆️ |
-| COCE3.SA | Companhia Energética do Ceará - COELCE | R$ 28.00 | R$ 32.00 | **-12.50%** 📉 | -78.95% ⬇️ |
-| HAGA4.SA | HAGA S/A Indústria e Comércio | R$ 1.61 | R$ 1.75 | **-8.00%** 📉 | -88.06% ⬇️ |
-| CRPG5.SA | Tronox Pigmentos do Brasil S.A. | R$ 6.90 | R$ 7.48 | **-7.75%** 📉 | -57.64% ⬇️ |
+| RAPT3.SA | Randoncorp S.A. | R$ 4.50 | R$ 5.58 | **-19.35%** 📉 | -52.92% ⬇️ |
+| AZEV4.SA | Azevedo & Travassos S.A. | R$ 0.72 | R$ 0.87 | **-17.24%** 📉 | +86.59% ⬆️ |
+| PATI4.SA | Panatlântica S.A. | R$ 31.47 | R$ 35.45 | **-11.23%** 📉 | -33.33% ⬇️ |
+| AVLL3.SA | Alphaville S.A. | R$ 4.19 | R$ 4.64 | **-9.70%** 📉 | +3.94% ⬆️ |
+| PMAM3.SA | Paranapanema S.A. | R$ 0.11 | R$ 0.12 | **-8.33%** 📉 | -70.44% ⬇️ |
