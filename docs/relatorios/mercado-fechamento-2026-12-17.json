@@ -1,0 +1,223 @@
+{
+  "schema_version": "1.0",
+  "report_date": "2026-12-17",
+  "generated_at": "2026-12-17T19:06:51-03:00",
+  "timezone": "America/Sao_Paulo",
+  "language": "pt-BR",
+  "headline": "Rali global de chips: Nasdaq salta 4,14% e Ibovespa sobe 0,87%",
+  "sentiment": "risk_on",
+  "summary": "Dia de forte apetite por risco: semicondutores lideraram o segundo rali seguido em Nova York, com Nvidia em alta de dois dígitos, e o movimento se espalhou por Ásia, Europa e Brasil. O Ibovespa subiu 0,87% com Petrobras, Vale e bancos, e o dólar caiu 1,72%, mesmo com o Banco Central piorando projeções de inflação e crescimento.",
+  "indices": [
+    {
+      "id": "ibovespa",
+      "name": "Ibovespa",
+      "region": "brazil",
+      "status": "closed_session",
+      "close": 165026.19,
+      "change_pct": 0.87,
+      "unit": "points"
+    },
+    {
+      "id": "usd_brl",
+      "name": "Dólar comercial",
+      "region": "fx",
+      "status": "closed_session",
+      "close": 5.6771,
+      "change_pct": -1.72,
+      "unit": "BRL"
+    },
+    {
+      "id": "sp500",
+      "name": "S&P 500",
+      "region": "usa",
+      "status": "closed_session",
+      "close": 7196.6,
+      "change_pct": 3.19,
+      "unit": "points"
+    },
+    {
+      "id": "nasdaq_composite",
+      "name": "Nasdaq Composite",
+      "region": "usa",
+      "status": "closed_session",
+      "close": 24420.18,
+      "change_pct": 4.14,
+      "unit": "points"
+    },
+    {
+      "id": "dow_jones",
+      "name": "Dow Jones",
+      "region": "usa",
+      "status": "closed_session",
+      "close": 48973.79,
+      "change_pct": 2.21,
+      "unit": "points"
+    },
+    {
+      "id": "stoxx600",
+      "name": "Stoxx 600",
+      "region": "europe",
+      "status": "closed_session",
+      "close": 636.55,
+      "change_pct": 1.2,
+      "unit": "points"
+    },
+    {
+      "id": "nikkei225",
+      "name": "Nikkei 225",
+      "region": "asia",
+      "status": "closed_session",
+      "close": 59765.96,
+      "change_pct": 2.99,
+      "unit": "points"
+    },
+    {
+      "id": "hang_seng",
+      "name": "Hang Seng",
+      "region": "asia",
+      "status": "closed_session",
+      "close": 21872.67,
+      "change_pct": -0.38,
+      "unit": "points"
+    },
+    {
+      "id": "kospi",
+      "name": "Kospi",
+      "region": "asia",
+      "status": "closed_session",
+      "close": 5153.66,
+      "change_pct": 2.26,
+      "unit": "points"
+    },
+    {
+      "id": "taiex",
+      "name": "Taiex",
+      "region": "asia",
+      "status": "closed_session",
+      "close": 38267.23,
+      "change_pct": 3.8,
+      "unit": "points"
+    },
+    {
+      "id": "shanghai_composite",
+      "name": "Xangai Composto",
+      "region": "asia",
+      "status": "closed_session",
+      "close": 3616.04,
+      "change_pct": -0.17,
+      "unit": "points"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "Nvidia",
+      "ticker": "NVDA",
+      "change_pct": 11.75,
+      "detail": "Liderou o rali de semicondutores em Nova York."
+    },
+    {
+      "title": "Direcional",
+      "ticker": "DIRR3",
+      "change_pct": 6.44,
+      "detail": "Maior alta citada do Ibovespa, com queda dos juros futuros; Tenda subiu 3,90%."
+    },
+    {
+      "title": "Petrobras PN",
+      "ticker": "PETR4",
+      "change_pct": 3.03,
+      "detail": "Acompanhou o salto do Brent, que fechou a US$ 89,66 (+4,04%)."
+    },
+    {
+      "title": "Vivara",
+      "ticker": "VIVA3",
+      "change_pct": -3.6,
+      "detail": "Liderou as quedas do Ibovespa no dia."
+    }
+  ],
+  "sections": {
+    "brazil": {
+      "title": "Brasil",
+      "paragraphs": [
+        "O Ibovespa fechou em alta de 0,87%, aos 165.026,19 pontos, no segundo ganho seguido, impulsionado pelo apetite por risco no exterior e pelo desempenho de Petrobras, Vale e grandes bancos. O dólar comercial caiu 1,72%, a R$ 5,6771.",
+        "Entre as altas, Direcional subiu 6,44% e Tenda 3,90%, beneficiadas pela queda dos juros futuros; Petrobras PN avançou 3,03% com o petróleo. Na ponta negativa, Vivara liderou as quedas, com -3,60%.",
+        "O avanço ocorreu mesmo após o Relatório de Política Monetária do Banco Central piorar o quadro: a projeção de crescimento de 2027 caiu de 1,4% para 0,7% e as estimativas de inflação foram elevadas, com a Selic mantida em 13,75% ao ano na reunião encerrada em 9 de dezembro."
+      ]
+    },
+    "world": {
+      "title": "Mundo",
+      "paragraphs": [
+        "Em Nova York, o Nasdaq Composite saltou 4,14%, aos 24.420,18 pontos, o S&P 500 subiu 3,19%, aos 7.196,60 pontos — maior alta diária desde 23 de novembro — e o Dow Jones avançou 2,21% (+1.057,37 pontos), aos 48.973,79 pontos, voltando ao azul em 2026.",
+        "Na Europa, o Stoxx 600 subiu 1,20%, aos 636,55 pontos, encerrando sequência de quedas, com tecnologia, energia e bancos na frente; DAX +1,38% e FTSE 100 +0,89% também fecharam em alta.",
+        "Na Ásia, o rali de chips levou o Taiex a +3,80%, o Nikkei 225 a +2,99% (59.765,96 pontos) e o Kospi a +2,26%; na contramão, Hang Seng (-0,38%) e Xangai (-0,17%) fecharam em queda."
+      ]
+    },
+    "companies": {
+      "title": "Empresas em destaque",
+      "paragraphs": [
+        "Semicondutores comandaram o pregão global pelo segundo dia: Nvidia subiu 11,75% em Nova York, em meio a sinais de abertura para venda de chips de IA menos avançados à China e expectativas em torno de resultados do setor, como os da Micron.",
+        "Na Europa, o setor de tecnologia do Stoxx 600 avançou cerca de 3,9%, com Soitec, ASML, STMicroelectronics e BE Semiconductor entre as altas. No Brasil, além de Petrobras e construtoras, bancos como Bradesco, Itaú, Banco do Brasil e Santander fecharam em terreno positivo."
+      ]
+    },
+    "macro": {
+      "title": "Macro e ativos de referência",
+      "paragraphs": [
+        "O Brent fechou a US$ 89,66 o barril, alta de 4,04%, estendendo os ganhos com ataques a navios-tanque no Oriente Médio e queda inesperada dos estoques nos EUA. O Treasury de 10 anos rondava 4,94% e o DXY recuava para a casa de 106,1, enquanto o ouro se recuperava após a queda da véspera.",
+        "Nos bancos centrais, o BCE elevou a taxa de depósito em 25 pontos-base, para 2,75% — terceira alta do ano —, enquanto o Banco da Inglaterra surpreendeu ao manter a taxa em 4,00%, por 5 votos a 4, contra a alta precificada pelo mercado. Nos EUA, os pedidos semanais de seguro-desemprego caíram para 181 mil."
+      ]
+    }
+  },
+  "outlook": {
+    "summary": "Sexta-feira concentra a decisão do Banco do Japão, com alta esperada de 1,25% para 1,50% — maior nível desde 1995 — e a coletiva do presidente Ueda como principal sinal para 2027; no Brasil, saem as estatísticas do setor externo de novembro. O vencimento triplo de opções nos EUA pode elevar a volatilidade no fechamento.",
+    "agenda": [
+      {
+        "date": "2026-12-18",
+        "time_brt": null,
+        "event": "Decisão de juros do Banco do Japão (alta esperada para 1,50%) e coletiva de Ueda",
+        "region": "asia"
+      },
+      {
+        "date": "2026-12-18",
+        "time_brt": null,
+        "event": "Estatísticas do setor externo de novembro (Banco Central)",
+        "region": "brazil"
+      },
+      {
+        "date": "2026-12-18",
+        "time_brt": null,
+        "event": "Vencimento triplo de opções nos EUA (triple witching)",
+        "region": "usa"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Money Times via Otterpie — Ibovespa",
+      "url": "https://otterpie.com/story/3431061"
+    },
+    {
+      "name": "g1 via Blink News — dólar",
+      "url": "https://blinknews.org/pt/news/dolar-cai-e-fecha-a-r-5-67-de-olho-em-relatorio-do-bc-petroleo-e-cenario-fiscal"
+    },
+    {
+      "name": "Fechamento nos EUA",
+      "url": "https://portfolio-terminal.com/markets/stock-market-close/december-17-2026"
+    },
+    {
+      "name": "Reuters via Euronext — Europa e bancos centrais",
+      "url": "https://live.euronext.com/en/financial-news/tech-rally-lifts-shares-europes-central-banks-diverge"
+    },
+    {
+      "name": "Stoxx 600",
+      "url": "https://pulso-economico.com/en/blog/stoxx-600-rebote-tecnologia-energia-bce-17-diciembre-2026"
+    },
+    {
+      "name": "Ásia e Europa (CNBC)",
+      "url": "http://briefsroom.com/2026/12/17/"
+    },
+    {
+      "name": "Agenda e Banco do Japão",
+      "url": "https://www.goldwiki.org/news/day-ahead-december-18-boj-december-17.html"
+    }
+  ],
+  "disclaimer": "Resumo informativo, não recomendação de investimento."
+}
