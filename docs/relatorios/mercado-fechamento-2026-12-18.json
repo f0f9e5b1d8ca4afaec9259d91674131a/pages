@@ -1,0 +1,222 @@
+{
+  "schema_version": "1.0",
+  "report_date": "2026-12-18",
+  "generated_at": "2026-12-18T19:06:51-03:00",
+  "timezone": "America/Sao_Paulo",
+  "language": "pt-BR",
+  "headline": "Wall Street sobe pelo 3º dia e Ibovespa fecha estável nos 165 mil",
+  "sentiment": "risk_on",
+  "summary": "O apetite por risco seguiu firme no exterior: Nasdaq +1,92%, S&P 500 +1,46% e Stoxx 600 +1,13%, mesmo com o Banco do Japão elevando os juros a 1,50%. No Brasil, o Ibovespa fechou praticamente estável (+0,02%, 165.061,41 pontos), segurado por Petrobras, enquanto construtoras caíram forte; o dólar recuou 0,33%, a R$ 5,6593.",
+  "indices": [
+    {
+      "id": "ibovespa",
+      "name": "Ibovespa",
+      "region": "brazil",
+      "status": "closed_session",
+      "close": 165061.41,
+      "change_pct": 0.02,
+      "unit": "points"
+    },
+    {
+      "id": "usd_brl",
+      "name": "Dólar comercial",
+      "region": "fx",
+      "status": "closed_session",
+      "close": 5.6593,
+      "change_pct": -0.33,
+      "unit": "BRL"
+    },
+    {
+      "id": "sp500",
+      "name": "S&P 500",
+      "region": "usa",
+      "status": "closed_session",
+      "close": 7301.33,
+      "change_pct": 1.46,
+      "unit": "points"
+    },
+    {
+      "id": "nasdaq_composite",
+      "name": "Nasdaq Composite",
+      "region": "usa",
+      "status": "closed_session",
+      "close": 24888.18,
+      "change_pct": 1.92,
+      "unit": "points"
+    },
+    {
+      "id": "dow_jones",
+      "name": "Dow Jones",
+      "region": "usa",
+      "status": "closed_session",
+      "close": 49574.63,
+      "change_pct": 1.23,
+      "unit": "points"
+    },
+    {
+      "id": "stoxx600",
+      "name": "Stoxx 600",
+      "region": "europe",
+      "status": "closed_session",
+      "close": 643.73,
+      "change_pct": 1.13,
+      "unit": "points"
+    },
+    {
+      "id": "nikkei225",
+      "name": "Nikkei 225",
+      "region": "asia",
+      "status": "closed_session",
+      "close": 60482.35,
+      "change_pct": 1.2,
+      "unit": "points"
+    },
+    {
+      "id": "hang_seng",
+      "name": "Hang Seng",
+      "region": "asia",
+      "status": "closed_session",
+      "close": 22006.64,
+      "change_pct": 0.61,
+      "unit": "points"
+    },
+    {
+      "id": "kospi",
+      "name": "Kospi",
+      "region": "asia",
+      "status": "closed_session",
+      "close": 5150.48,
+      "change_pct": -0.06,
+      "unit": "points"
+    },
+    {
+      "id": "shanghai_composite",
+      "name": "Xangai Composto",
+      "region": "asia",
+      "status": "closed_session",
+      "close": 3619.74,
+      "change_pct": 0.1,
+      "unit": "points"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "Paranapanema",
+      "ticker": "PMAM3",
+      "change_pct": 18.18,
+      "detail": "Maior alta da B3 (fora do Ibovespa), a R$ 0,13; papel de preço baixo, oscila forte em percentual."
+    },
+    {
+      "title": "Assaí",
+      "ticker": "ASAI3",
+      "change_pct": 6.33,
+      "detail": "Entre as maiores altas do pregão, a R$ 11,01."
+    },
+    {
+      "title": "MRV",
+      "ticker": "MRVE3",
+      "change_pct": -7.03,
+      "detail": "Liderou as quedas, a R$ 4,76; Tenda caiu 6,80% e construtoras devolveram altas da semana."
+    },
+    {
+      "title": "Micron",
+      "ticker": "MU",
+      "change_pct": -6.22,
+      "detail": "Caiu após resultado acima do esperado, mas com comentários sobre NAND pesando; semicondutores tiveram semana forte."
+    }
+  ],
+  "sections": {
+    "brazil": {
+      "title": "Brasil",
+      "paragraphs": [
+        "O Ibovespa fechou praticamente estável nesta sexta-feira (18), em alta de 0,02%, aos 165.061,41 pontos, após oscilar entre 163.721,63 e 165.255,08 pontos, com volume financeiro de R$ 27,2 bilhões. O índice não acompanhou o terceiro dia de alta das bolsas americanas e encerrou a semana no negativo. O dólar comercial caiu 0,33%, a R$ 5,6593, acumulando queda de cerca de 1,6% na semana, na contramão da valorização da moeda americana no exterior.",
+        "Petrobras ajudou a sustentar o índice no fim da tarde, com o Brent acima de US$ 90. Na outra ponta, construtoras e educação apanharam: MRV caiu 7,03% (R$ 4,76), Cruzeiro do Sul Educacional 7,02% e Tenda 6,80%, devolvendo parte das fortes altas recentes, em meio à leitura do mercado sobre o Orçamento de 2027 aprovado na véspera. Entre as altas, Assaí subiu 6,33%, a R$ 11,01; fora do Ibovespa, Paranapanema saltou 18,18%, a R$ 0,13.",
+        "Nas contas externas, o Banco Central informou déficit em transações correntes de US$ 4,4 bilhões em novembro, acima dos US$ 3,4 bilhões de um ano antes, apesar de superávit comercial de US$ 6,9 bilhões; os investimentos diretos no país somaram US$ 11,3 bilhões no mês."
+      ]
+    },
+    "world": {
+      "title": "Mundo",
+      "paragraphs": [
+        "Em Nova York, as bolsas subiram pelo terceiro dia seguido, mesmo com o vencimento triplo de opções: Nasdaq Composite +1,92%, aos 24.888,18 pontos, S&P 500 +1,46%, aos 7.301,33 pontos, e Dow Jones +1,23% (+600,84 pontos), aos 49.574,63 pontos. Na semana, Nasdaq +5,51%, S&P 500 +3,33% e Dow +1,19%. O VIX recuou para a casa de 17,4.",
+        "Na Europa, o Stoxx 600 subiu 1,13%, aos 643,73 pontos, com DAX +1,15% (25.464,88), CAC 40 +0,99% (8.154,31) e FTSE 100 +0,84% (10.684,84), digerindo a alta de juros do BCE da véspera e acompanhando a recuperação americana.",
+        "Na Ásia, o Nikkei 225 subiu 1,20%, aos 60.482,35 pontos, mesmo com o Banco do Japão elevando a taxa básica em 25 pontos-base, para 1,50% — maior nível desde 1995, por 7 votos a 2. Hang Seng avançou 0,61% (22.006,64) e Xangai 0,10% (3.619,74); o Kospi ficou praticamente estável, -0,06% (5.150,48)."
+      ]
+    },
+    "companies": {
+      "title": "Empresas em destaque",
+      "paragraphs": [
+        "Nos EUA, a Micron caiu 6,22% após divulgar resultado acima do esperado, mas com comentários sobre memória NAND pesando sobre o papel; ainda assim, semicondutores fecharam uma semana excepcional após o rali de quarta e quinta. Cisco liderou o Dow, com alta superior a 4% e máxima histórica, e ações de cibersegurança subiram com notícias de ataques ligados a IA.",
+        "No Brasil, além de Petrobras e Assaí, o pregão foi marcado pela realização em construtoras (MRV, Tenda, Plano & Plano) e pela venda de ativos da Resia pela MRV, de US$ 16,3 milhões, anunciada no dia."
+      ]
+    },
+    "macro": {
+      "title": "Macro e ativos de referência",
+      "paragraphs": [
+        "O Brent para fevereiro fechou a US$ 90,02 o barril, alta de 0,40% no dia e de cerca de 6% na semana, com tensões e ataques a navios no Oriente Médio; o WTI recuou para US$ 81,25. O ouro caiu 1,52%, a US$ 3.677,90 a onça, na segunda queda semanal seguida, com dólar mais forte e sinais hawkish de bancos centrais.",
+        "O Treasury de 10 anos rondava 4,98% e o DXY operava em alta no exterior, enquanto o real se valorizou. Na semana, BCE e Banco do Japão elevaram juros e o Banco da Inglaterra manteve a taxa, mantendo o pano de fundo de aperto monetário global mesmo com o rali das bolsas."
+      ]
+    }
+  },
+  "outlook": {
+    "summary": "Segunda-feira (21) abre a semana curta de Natal — no Brasil, pregões de segunda a quarta. O Boletim Focus mostra como as projeções de inflação e juros reagiram à ata do Copom e ao Relatório de Política Monetária; também saem a balança comercial parcial de dezembro e, nos EUA, inspeções de exportação. Na quarta (23), o IPCA-15 de dezembro é o dado doméstico mais relevante da semana. Riscos: juros longos perto de 5% nos EUA, petróleo acima de US$ 90 e liquidez reduzida no fim do ano.",
+    "agenda": [
+      {
+        "date": "2026-12-21",
+        "time_brt": "08:25",
+        "event": "Boletim Focus (Banco Central)",
+        "region": "brazil"
+      },
+      {
+        "date": "2026-12-21",
+        "time_brt": "15:00",
+        "event": "Balança comercial parcial de dezembro (MDIC/Secex)",
+        "region": "brazil"
+      },
+      {
+        "date": "2026-12-23",
+        "time_brt": null,
+        "event": "IPCA-15 de dezembro (IBGE)",
+        "region": "brazil"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Times Brasil/CNBC — Ibovespa",
+      "url": "https://timesbrasil.com.br/investimentos/bolsa/ibovespa-fecha-estavel-e-sustenta-os-165-mil-pontos-mas-encerra-semana-no-negativo/"
+    },
+    {
+      "name": "Fechamento de 18/12 — Ibovespa e dólar",
+      "url": "https://roboinvestidor.com.br/2026/12/18/fechamento-de-18-12-ibovespa-fecha-estavel-e-dolar-cai"
+    },
+    {
+      "name": "Altas e baixas da B3",
+      "url": "https://visnoinvest.com/news/17257/ibovespa-closes-flat-at-165-061-pts-12-18-pmam3-jumps-18-2-on-b3"
+    },
+    {
+      "name": "Fechamento nos EUA",
+      "url": "https://portfolio-terminal.com/markets/stock-market-close/december-18-2026"
+    },
+    {
+      "name": "Europa (Stoxx 600, DAX, FTSE, CAC)",
+      "url": "https://www.adrbny.com/market-analysis/daily-dr-market-summary/adrnews.2026-12-18-streetaccount-summary-eu-market-recap-ftse-100-084-to-1068484-dax-115-to-2546488-cac40-099-to-815431-stoxx-600-113-to-64373.html"
+    },
+    {
+      "name": "Ásia e Banco do Japão",
+      "url": "https://www.adrbny.com/market-analysis/daily-dr-market-summary/adrnews.2026-12-18-streetaccount-summary-asian-market-recap-nikkei-120-hang-seng-061-shanghai-composite-010-as-of-0310-et.html"
+    },
+    {
+      "name": "Commodities e Treasuries",
+      "url": "https://investrade.com/market-review-december-18-2026/"
+    },
+    {
+      "name": "Contas externas de novembro (BC)",
+      "url": "https://www.acessa.com/economia/2026/12/346540-contas-externas-tem-deficit-de-uss-44-bilhoes-em-novembro.html"
+    },
+    {
+      "name": "Agenda de 21 a 25/12",
+      "url": "https://safras.com.br/de-21-a-25-de-dezembro-confira-a-agenda-de-indicadores-do-agro/"
+    }
+  ],
+  "disclaimer": "Resumo informativo, não recomendação de investimento."
+}

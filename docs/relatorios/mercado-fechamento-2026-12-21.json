@@ -1,0 +1,239 @@
+{
+  "schema_version": "1.0",
+  "report_date": "2026-12-21",
+  "generated_at": "2026-12-21T19:06:51-03:00",
+  "timezone": "America/Sao_Paulo",
+  "language": "pt-BR",
+  "headline": "Ibovespa salta 1,41% aos 167 mil e Wall Street sobe pelo 4º dia",
+  "sentiment": "risk_on",
+  "summary": "Risk-on global na abertura da semana do Natal: Ibovespa +1,41% (167.388,40 pontos), S&P 500 +0,66%, Nasdaq +0,52%, Stoxx 600 +0,52% e Nikkei +1,58%, com Taiex +2,82% e Kospi +2,72% liderando a Ásia. O dólar recuou 0,07%, a R$ 5,6565. O contraponto foi o Treasury de 10 anos acima de 5% e o petróleo Brent a US$ 90,61, antes do IPCA-15 e do PCE de quarta-feira (23).",
+  "indices": [
+    {
+      "id": "ibovespa",
+      "name": "Ibovespa",
+      "region": "brazil",
+      "status": "closed_session",
+      "close": 167388.4,
+      "change_pct": 1.41,
+      "unit": "points"
+    },
+    {
+      "id": "usd_brl",
+      "name": "Dólar comercial",
+      "region": "fx",
+      "status": "closed_session",
+      "close": 5.6565,
+      "change_pct": -0.07,
+      "unit": "BRL"
+    },
+    {
+      "id": "sp500",
+      "name": "S&P 500",
+      "region": "usa",
+      "status": "closed_session",
+      "close": 7349.16,
+      "change_pct": 0.66,
+      "unit": "points"
+    },
+    {
+      "id": "nasdaq_composite",
+      "name": "Nasdaq Composite",
+      "region": "usa",
+      "status": "closed_session",
+      "close": 25017.28,
+      "change_pct": 0.52,
+      "unit": "points"
+    },
+    {
+      "id": "dow_jones",
+      "name": "Dow Jones",
+      "region": "usa",
+      "status": "closed_session",
+      "close": 49799.83,
+      "change_pct": 0.45,
+      "unit": "points"
+    },
+    {
+      "id": "stoxx600",
+      "name": "Stoxx 600",
+      "region": "europe",
+      "status": "closed_session",
+      "close": 647.1,
+      "change_pct": 0.52,
+      "unit": "points"
+    },
+    {
+      "id": "nikkei225",
+      "name": "Nikkei 225",
+      "region": "asia",
+      "status": "closed_session",
+      "close": 61438.76,
+      "change_pct": 1.58,
+      "unit": "points"
+    },
+    {
+      "id": "hang_seng",
+      "name": "Hang Seng",
+      "region": "asia",
+      "status": "closed_session",
+      "close": 22214.8,
+      "change_pct": 0.95,
+      "unit": "points"
+    },
+    {
+      "id": "kospi",
+      "name": "Kospi",
+      "region": "asia",
+      "status": "closed_session",
+      "close": 5290.34,
+      "change_pct": 2.72,
+      "unit": "points"
+    },
+    {
+      "id": "taiex",
+      "name": "Taiex",
+      "region": "asia",
+      "status": "closed_session",
+      "close": 39520.69,
+      "change_pct": 2.82,
+      "unit": "points"
+    },
+    {
+      "id": "shanghai_composite",
+      "name": "Xangai Composto",
+      "region": "asia",
+      "status": "closed_session",
+      "close": 3624.26,
+      "change_pct": 0.12,
+      "unit": "points"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "CSN",
+      "ticker": "CSNA3",
+      "change_pct": 10.47,
+      "detail": "Liderou as altas do Ibovespa, a R$ 3,06, em meio ao avanço da reestruturação da dívida."
+    },
+    {
+      "title": "Assaí",
+      "ticker": "ASAI3",
+      "change_pct": -5.73,
+      "detail": "Maior queda do Ibovespa, a R$ 10,36, realizando os ganhos recentes após +6,33% na sexta."
+    },
+    {
+      "title": "Azevedo & Travassos",
+      "ticker": "AZEV3",
+      "change_pct": 31.7,
+      "detail": "Maior alta da B3 fora do índice; papel volátil de menor liquidez."
+    },
+    {
+      "title": "Alphabet",
+      "ticker": "GOOGL",
+      "change_pct": 2.72,
+      "detail": "Ajudou o S&P 500 com a recepção ao modelo Gemini Helium, mais barato."
+    },
+    {
+      "title": "Anthropic",
+      "ticker": "ANT",
+      "change_pct": -4.24,
+      "detail": "Caiu no fechamento da estreia no Nasdaq-100, após tombo intradiário maior; fechou a US$ 148,50."
+    }
+  ],
+  "sections": {
+    "brazil": {
+      "title": "Brasil",
+      "paragraphs": [
+        "O Ibovespa subiu 1,41% nesta segunda-feira (21), aos 167.388,40 pontos, retomando os 167 mil no primeiro pregão da semana do Natal, com mínima de 165.210,65 e máxima de 167.786,26 pontos. O dólar à vista caiu 0,07%, a R$ 5,6565, terceira baixa seguida, com o DXY em leve recuo no exterior. O movimento acompanhou o apetite global por risco e, segundo relatos do pregão, o adiamento da implementação da reforma tributária.",
+        "CSN liderou as altas do índice, +10,47% (R$ 3,06), com o avanço da reestruturação da dívida; Smart Fit subiu 4,97% (R$ 20,05). Petrobras avançou (PETR3 +2,05%, a R$ 46,80; PETR4 +1,26%, a R$ 41,57) com o Brent acima de US$ 90, e Vale subiu 1,33% (R$ 55,75) apesar da queda do minério na China. Na outra ponta, Assaí caiu 5,73% (R$ 10,36), realizando ganhos, e Casas Bahia recuou após prejuízo de R$ 4,48 bilhões no 3º trimestre. Fora do Ibovespa, Azevedo & Travassos saltou cerca de 31,7% e Paranapanema caiu 15,38%, a R$ 0,11.",
+        "O Boletim Focus piorou as projeções: IPCA de 2027 de 5,32% para 5,38%, PIB de 2027 de 0,70% para 0,60% e dólar no fim de 2026 de R$ 5,60 para R$ 5,68; em compensação, a Selic esperada para o fim de 2027 caiu de 13% para 12,75% (hoje em 13,75%). O IPCA de 2026 ficou em 5,20%."
+      ]
+    },
+    "world": {
+      "title": "Mundo",
+      "paragraphs": [
+        "Em Nova York, as bolsas subiram pelo quarto dia seguido, na semana curta do Natal: S&P 500 +0,66%, aos 7.349,16 pontos, Nasdaq Composite +0,52%, aos 25.017,28 pontos (de volta acima dos 25 mil), e Dow Jones +0,45% (+225,20 pontos), aos 49.799,83 pontos. O VIX recuou para cerca de 17,0.",
+        "Na Europa, o Stoxx 600 subiu 0,52%, aos 647,10 pontos, com DAX +1,26% (25.786,97), CAC 40 +0,82% (8.221,56) e FTSE 100 +0,64% (10.753,45), com otimismo renovado com IA, defesa e bancos; Imperial Brands caiu forte após rejeitar proposta.",
+        "Na Ásia, o Taiex liderou com +2,82% (39.520,69), seguido pelo Kospi, +2,72% (5.290,34), com exportações coreanas de chips disparando nos primeiros 20 dias de dezembro, e pelo Nikkei 225, +1,58% (61.438,76), terceiro dia de alta. Hang Seng subiu 0,95% (22.214,80) e Xangai 0,12% (3.624,26), com a China mantendo as taxas LPR em 3,00% (1 ano) e 3,50% (5 anos)."
+      ]
+    },
+    "companies": {
+      "title": "Empresas em destaque",
+      "paragraphs": [
+        "Nos EUA, a Alphabet subiu 2,72% com a boa recepção ao Gemini Helium, modelo mais barato, e a GM saltou 7,44% na estreia no Nasdaq-100. A Anthropic, também estreante no índice, caiu 4,24% no fechamento, a US$ 148,50, após queda intradiária bem maior, devolvendo parte da alta de sexta ligada à entrada no índice.",
+        "Na Ásia, Samsung Electronics subiu 4,21%, SK Hynix 1,8% e Hyundai Motor 15,23% em Seul; TSMC avançou 3,29% em Taiwan. No Brasil, além de CSN, Petrobras e Vale, o destaque negativo foi Assaí, em realização após a forte alta da sexta-feira."
+      ]
+    },
+    "macro": {
+      "title": "Macro e ativos de referência",
+      "paragraphs": [
+        "O Brent fechou a US$ 90,61 o barril, alta de 0,66%, e o WTI a US$ 81,67 (+1,21%), com novos ataques a navios no Estreito de Ormuz mantendo o prêmio de risco. O ouro caiu cerca de 1,1%, para a casa de US$ 3.636 a onça.",
+        "O Treasury de 10 anos subiu cerca de 3 pontos-base e fechou acima de 5%, a 5,01%, antes do PCE de novembro de quarta-feira; o DXY recuou 0,09%, a 106,20, ainda perto de máximas de 21 meses. É o pano de fundo que limita o rali: bolsas sobem, mas com juros longos americanos no nível mais alto em duas semanas."
+      ]
+    }
+  },
+  "outlook": {
+    "summary": "Terça-feira (22) é o dia mais leve da semana curta: confiança do consumidor da FGV (8h) e do Conference Board nos EUA (12h), além da ata do Banco do Japão à noite. O dia decisivo é quarta-feira (23), com IPCA-15 de dezembro (9h) e, nos EUA, PCE de novembro e PIB do 3º trimestre (10h30). B3 não tem pregão na quinta (24) e sexta (25); Nova York fecha mais cedo na quinta e fecha na sexta. Riscos: Treasury acima de 5%, Brent acima de US$ 90 e liquidez reduzida.",
+    "agenda": [
+      {
+        "date": "2026-12-22",
+        "time_brt": "08:00",
+        "event": "Confiança do Consumidor FGV de dezembro",
+        "region": "brazil"
+      },
+      {
+        "date": "2026-12-22",
+        "time_brt": "12:00",
+        "event": "Confiança do Consumidor dos EUA (Conference Board)",
+        "region": "usa"
+      },
+      {
+        "date": "2026-12-23",
+        "time_brt": "09:00",
+        "event": "IPCA-15 de dezembro (IBGE)",
+        "region": "brazil"
+      },
+      {
+        "date": "2026-12-23",
+        "time_brt": "10:30",
+        "event": "PCE de novembro e PIB do 3º trimestre dos EUA",
+        "region": "usa"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Times Brasil/CNBC — Ibovespa e dólar",
+      "url": "https://timesbrasil.com.br/investimentos/bolsa/ibovespa-sobe-141-e-retoma-os-167-mil-pontos-dolar-cai-a-r-566-com-maior-apetite-por-risco-global/"
+    },
+    {
+      "name": "ADVFN — Ibovespa, CSN, Petrobras, Vale e Assaí",
+      "url": "https://br.advfn.com/jornal/2026/12/ibovespa-sobe-com-otimismo-externo-e-adiamento-da-implementacao-da-reforma-tributaria/"
+    },
+    {
+      "name": "Boletim Focus de 21/12",
+      "url": "https://safras.com.br/focus-reduz-projecao-do-pib-em-2026-e-2027"
+    },
+    {
+      "name": "Fechamento nos EUA",
+      "url": "https://portfolio-terminal.com/markets/stock-market-close/december-21-2026"
+    },
+    {
+      "name": "Europa (Stoxx 600, DAX, FTSE, CAC)",
+      "url": "https://www.adrbny.com/market-analysis/daily-dr-market-summary/adrnews.2026-12-21-streetaccount-summary-european-market-recap-ftse-100-064-to-1075345-dax-126-to-2578697-cac-082-to-822156-stoxx-600-052-to-64710.html"
+    },
+    {
+      "name": "Ásia (Nikkei, Kospi, Taiex, Hang Seng, Xangai)",
+      "url": "https://www.tradingview.com/news/binance_news:6cc088196094b:0-asia-market-close-taiwan-jumps-2-8-kospi-up-2-7-nikkei-extends-gains-to-third-day/"
+    },
+    {
+      "name": "Commodities, Treasuries e DXY",
+      "url": "https://www.eregal.com/market-review-december-21-2026/"
+    },
+    {
+      "name": "Agenda da semana do Natal",
+      "url": "https://investidor10.com.br/noticias/ipca-15-e-inflacao-nos-eua-sao-destaques-veja-a-agenda-da-semana-124598/"
+    }
+  ],
+  "disclaimer": "Resumo informativo, não recomendação de investimento."
+}
