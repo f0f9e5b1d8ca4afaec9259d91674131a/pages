@@ -1,0 +1,242 @@
+{
+  "disclaimer": "Resumo informativo, não recomendação de investimento.",
+  "generated_at": "2026-12-22T19:06:51-03:00",
+  "headline": "Chips derrubam Nasdaq e Ibovespa cai 0,86%; petróleo salta 3,6%",
+  "highlights": [
+    {
+      "change_pct": -8.84,
+      "detail": "Maior queda da B3 no dia, a R$ 5,36.",
+      "ticker": "HAPV3",
+      "title": "Hapvida"
+    },
+    {
+      "change_pct": 4.74,
+      "detail": "Liderou as altas do Ibovespa, a R$ 2,87, num pregão com poucos papéis no positivo.",
+      "ticker": "VAMO3",
+      "title": "Vamos"
+    },
+    {
+      "change_pct": -4.6,
+      "detail": "Caiu com o pacote americano que restringe chips avançados para a China; AMD e Intel caíram ainda mais.",
+      "ticker": "NVDA",
+      "title": "Nvidia"
+    },
+    {
+      "change_pct": 3.63,
+      "detail": "Fechou a US$ 93,90 com ataques a navios e alvos de energia no Golfo; sustentou a Petrobras.",
+      "ticker": "BRENT",
+      "title": "Petróleo Brent"
+    },
+    {
+      "change_pct": -2.21,
+      "detail": "Pior bolsa da Ásia, com Samsung e SK Hynix pressionadas pelas restrições a chips.",
+      "ticker": "KOSPI",
+      "title": "Kospi (Coreia do Sul)"
+    }
+  ],
+  "indices": [
+    {
+      "change_pct": -0.86,
+      "close": 165944.87,
+      "id": "ibovespa",
+      "name": "Ibovespa",
+      "region": "brazil",
+      "status": "closed_session",
+      "unit": "points"
+    },
+    {
+      "change_pct": -0.02,
+      "close": 5.6547,
+      "id": "usd_brl",
+      "name": "Dólar comercial",
+      "region": "fx",
+      "status": "closed_session",
+      "unit": "BRL"
+    },
+    {
+      "change_pct": -0.42,
+      "close": 7318.07,
+      "id": "sp500",
+      "name": "S&P 500",
+      "region": "usa",
+      "status": "closed_session",
+      "unit": "points"
+    },
+    {
+      "change_pct": -1.08,
+      "close": 24745.98,
+      "id": "nasdaq_composite",
+      "name": "Nasdaq Composite",
+      "region": "usa",
+      "status": "closed_session",
+      "unit": "points"
+    },
+    {
+      "change_pct": -0.04,
+      "close": 49781.23,
+      "id": "dow_jones",
+      "name": "Dow Jones",
+      "region": "usa",
+      "status": "closed_session",
+      "unit": "points"
+    },
+    {
+      "change_pct": 0.53,
+      "close": 650.54,
+      "id": "stoxx600",
+      "name": "Stoxx 600",
+      "region": "europe",
+      "status": "closed_session",
+      "unit": "points"
+    },
+    {
+      "change_pct": -0.69,
+      "close": 61013.6,
+      "id": "nikkei225",
+      "name": "Nikkei 225",
+      "region": "asia",
+      "status": "closed_session",
+      "unit": "points"
+    },
+    {
+      "change_pct": 0.07,
+      "close": 22230.68,
+      "id": "hang_seng",
+      "name": "Hang Seng",
+      "region": "asia",
+      "status": "closed_session",
+      "unit": "points"
+    },
+    {
+      "change_pct": -2.21,
+      "close": 5173.41,
+      "id": "kospi",
+      "name": "Kospi",
+      "region": "asia",
+      "status": "closed_session",
+      "unit": "points"
+    },
+    {
+      "change_pct": -2.16,
+      "close": 38667.49,
+      "id": "taiex",
+      "name": "Taiex",
+      "region": "asia",
+      "status": "closed_session",
+      "unit": "points"
+    },
+    {
+      "change_pct": -0.59,
+      "close": 3603.06,
+      "id": "shanghai_composite",
+      "name": "Xangai Composto",
+      "region": "asia",
+      "status": "closed_session",
+      "unit": "points"
+    }
+  ],
+  "language": "pt-BR",
+  "outlook": {
+    "agenda": [
+      {
+        "date": "2026-12-23",
+        "event": "INCC-M e Sondagem da Construção FGV de dezembro",
+        "region": "brazil",
+        "time_brt": "08:00"
+      },
+      {
+        "date": "2026-12-23",
+        "event": "IPCA-15 de dezembro (IBGE)",
+        "region": "brazil",
+        "time_brt": "09:00"
+      },
+      {
+        "date": "2026-12-23",
+        "event": "PCE de novembro e PIB do 3º trimestre dos EUA (3ª estimativa)",
+        "region": "usa",
+        "time_brt": "10:30"
+      },
+      {
+        "date": "2026-12-23",
+        "event": "Fluxo cambial semanal (Banco Central)",
+        "region": "brazil",
+        "time_brt": "14:30"
+      }
+    ],
+    "summary": "Quarta-feira (23) é o dia decisivo da semana curta: IPCA-15 de dezembro às 9h no Brasil e, às 10h30, PCE de novembro e a terceira estimativa do PIB do 3º trimestre nos EUA. Depois, a B3 fecha na quinta (24) e sexta (25); Nova York abre na quinta com fechamento antecipado (13h ET, 15h em Brasília) e fecha na sexta. Riscos: Brent acima de US$ 93, Treasury de 10 anos acima de 5%, desdobramentos das restrições a chips e liquidez reduzida, que amplia oscilações."
+  },
+  "report_date": "2026-12-22",
+  "schema_version": "1.0",
+  "sections": {
+    "brazil": {
+      "paragraphs": [
+        "O Ibovespa caiu 0,86% nesta terça-feira (22), aos 165.944,87 pontos, devolvendo parte da alta de 1,41% da véspera e encerrando a sequência de quatro altas, em pregão de liquidez reduzida na semana do Natal. O dólar comercial ficou quase estável, -0,02%, a R$ 5,6547, após oscilar entre R$ 5,64 e R$ 5,68. Pesaram o exterior negativo (chips), a queda do minério de ferro e as incertezas fiscais em torno do adiamento da reforma tributária, homologado na segunda pelo ministro Dias Toffoli, do STF, com início da cobrança empurrado para 1º de março de 2027.",
+        "Hapvida liderou as quedas da B3, -8,84% (R$ 5,36), seguida por Espaçolaser (-7,04%) e Dasa (-6,33%). Vale recuou com o minério na China e os grandes bancos caíram (Banco do Brasil e Itaú entre os destaques negativos), enquanto o Santander Brasil subiu. Na contramão, Vamos liderou as altas do índice, +4,74% (R$ 2,87), e a Petrobras avançou acompanhando o petróleo (PETR3 e PETR4 no positivo). Fora do Ibovespa, PDG Realty saltou 8,33%, a R$ 0,13, papel de baixa liquidez."
+      ],
+      "title": "Brasil"
+    },
+    "companies": {
+      "paragraphs": [
+        "O setor de semicondutores foi o centro do dia: Nvidia caiu cerca de 4,6%, AMD e Intel recuaram ainda mais (na casa de 5% a 7% ao longo do pregão), e na Ásia Samsung Electronics e SK Hynix puxaram o Kospi para baixo. Na Europa, Reckitt e BKW caíram forte em meio à alta do índice.",
+        "No Brasil, o contraste foi entre Hapvida (-8,84%) e o bloco ligado a commodities: Petrobras subiu com o Brent a US$ 93,90, enquanto Vale caiu com o minério de ferro. Vamos (+4,74%) foi a maior alta do Ibovespa."
+      ],
+      "title": "Empresas em destaque"
+    },
+    "macro": {
+      "paragraphs": [
+        "O petróleo Brent fechou a US$ 93,90 o barril, alta de 3,63%, e o WTI a US$ 84,34 (+3,27%), após ataques atribuídos aos houthis a alvos de energia sauditas e novos incidentes com navios na região do Golfo/Estreito de Ormuz. É o principal risco inflacionário do momento, com o Treasury de 10 anos ainda acima de 5% (cerca de 5,02%) e o DXY perto de 106,1, próximo de máximas de 21 meses; o ouro recuou para a casa de US$ 3.590 a onça.",
+        "Nos EUA, a confiança do consumidor do Conference Board desabou 10,2 pontos em dezembro, para 92,2, bem abaixo do esperado (cerca de 101,5), com o índice de expectativas em 73,8, abaixo dos 80 associados a risco de recessão. O dado reforça a cautela antes do PCE de amanhã."
+      ],
+      "title": "Macro e ativos de referência"
+    },
+    "world": {
+      "paragraphs": [
+        "Em Nova York, a sequência de quatro altas acabou: Nasdaq Composite -1,08%, aos 24.745,98 pontos, S&P 500 -0,42%, aos 7.318,07 pontos, e Dow Jones praticamente estável, -0,04%, aos 49.781,23 pontos. O vetor foi o pacote aprovado pelo Congresso americano (Câmara por 331 a 0) que restringe a venda de chips avançados de IA à China e aperta o controle sobre equipamentos, aguardando a sanção presidencial.",
+        "Na Europa, o tom foi oposto: Stoxx 600 +0,53%, aos 650,54 pontos, quarto dia de alta e maior nível em cerca de duas semanas, com DAX +0,59% (25.939,93), CAC 40 +0,55% (8.267,09) e FTSE 100 +0,45% (10.802,32); autos, seguros e bancos puxaram, e tecnologia caiu 1,6% com o tema dos chips.",
+        "Na Ásia, as restrições a chips bateram mais forte onde o setor pesa: Kospi -2,21% (5.173,41) e Taiex -2,16% (38.667,49) lideraram as quedas, Nikkei 225 -0,69% (61.013,60) e Xangai -0,59% (3.603,06); o Hang Seng escapou, +0,07% (22.230,68)."
+      ],
+      "title": "Mundo"
+    }
+  },
+  "sentiment": "mixed",
+  "sources": [
+    {
+      "name": "Ibovespa e maiores altas/baixas de 22/12",
+      "url": "https://visnoinvest.com/news/17329/ibovespa-closes-down-0-8-12-22-hapv3-falls-8-8-pdgr3-rises-8-3"
+    },
+    {
+      "name": "Ibovespa, Vale, bancos e Brent",
+      "url": "https://targetw.com/noticia/economia/ibovespa-hoje-bolsa-de-valores-22-12-2026/"
+    },
+    {
+      "name": "Dólar a R$ 5,6547 e reforma tributária (g1)",
+      "url": "https://cgsnegocios.com.br/2026/12/22/dolar-fecha-em-queda-com-adiamento-da-reforma-tributaria-no-radar-ibovespa-recua-mais-de-1/"
+    },
+    {
+      "name": "Fechamento nos EUA (Nasdaq, S&P 500, Dow)",
+      "url": "https://firstfeednews.com/2026/12/22/market-closing-bell-dec-22-2026/"
+    },
+    {
+      "name": "Chips e restrições à China (Dow Jones/Morningstar)",
+      "url": "https://www.morningstar.com/news/dow-jones/202612223963/semiconductor-stocks-come-under-pressure-after-export-controls-bill-passes-update"
+    },
+    {
+      "name": "Europa (Stoxx 600, DAX, CAC, FTSE) — Reuters",
+      "url": "https://www.lse.co.uk/news/european-shares-extend-winning-streak-to-four-sessions-as-autos-offset-tech-drag-06gog67mpdorwce.html"
+    },
+    {
+      "name": "Ásia (Kospi, Nikkei, Hang Seng, Xangai)",
+      "url": "https://www.themarketdeskasia.com/articles/asia-close-2026-12-22"
+    },
+    {
+      "name": "Petróleo, Treasury, ouro e confiança do consumidor",
+      "url": "https://www.theboombust.com/post/end-of-day-briefing-tuesday-december-22-2026"
+    },
+    {
+      "name": "Agenda da semana do Natal",
+      "url": "https://investidor10.com.br/noticias/ipca-15-e-inflacao-nos-eua-sao-destaques-veja-a-agenda-da-semana-124598/"
+    }
+  ],
+  "summary": "Dia misto, com viés de cautela: Ibovespa -0,86% (165.944,87 pontos), Nasdaq -1,08% e S&P 500 -0,42% após o Congresso dos EUA apertar o cerco a chips para a China, enquanto a Europa subiu pelo 4º dia (Stoxx 600 +0,53%). O dólar ficou quase estável, -0,02%, a R$ 5,6547. O Brent saltou 3,63%, a US$ 93,90, com ataques no Golfo, e a confiança do consumidor americano desabou para 92,2. Amanhã (23) saem IPCA-15 e PCE.",
+  "timezone": "America/Sao_Paulo"
+}
