@@ -164,24 +164,7 @@
         <div class="stat-card stat-card--compact"><div class="stat-label">Índice Sharpe</div><div class="stat-value accent" id="statSharpe">0.00</div></div>
       </div>
 
-      <!-- Fechamento de mercado (relatorios/mercado-fechamento-AAAA-MM-DD.json) -->
-      <section class="card market-close" id="marketCloseCard" tabindex="-1" aria-labelledby="marketCloseTitle">
-        <div class="card-head mc-head">
-          <div class="mc-title-wrap">
-            <h2 class="card-title" id="marketCloseTitle">Fechamento de mercado</h2>
-            <span class="card-hint" id="marketCloseDate">Último pregão</span>
-          </div>
-          <div class="mc-actions">
-            <small class="mc-status" id="marketCloseStatus" aria-live="polite"></small>
-            <button type="button" class="btn-icon btn-icon--sm" id="btnMarketClosePrev" title="Relatório anterior" aria-label="Relatório anterior" disabled><svg class="btn-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
-            <button type="button" class="btn-icon btn-icon--sm" id="btnMarketCloseNext" title="Próximo relatório" aria-label="Próximo relatório" disabled><svg class="btn-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></button>
-            <button type="button" class="btn-icon btn-icon--sm" id="btnMarketCloseRefresh" title="Verificar novo relatório" aria-label="Verificar novo relatório"><svg class="btn-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.6-6.4"/><path d="M21 3v6h-6"/></svg></button>
-          </div>
-        </div>
-        <div class="mc-body" id="marketCloseBody" aria-live="polite" aria-busy="true">
-          <div class="mc-skeleton" aria-hidden="true"><span></span><span></span><span></span></div>
-        </div>
-      </section>
+
 
       <div class="dash-grid">
         <div class="card" id="dashHighlightsCard">
@@ -958,10 +941,33 @@
     <!-- RESUMO DE MERCADO -->
     <!-- ============================================================ -->
     <section class="page" data-page="summary" id="page-summary">
-      <div class="page-header">
+      <!--<div class="page-header">
         <h1>Resumo do Mercado</h1>
         <p class="subtitle" id="summaryDateFull">Visão dos ativos que mais se movimentaram</p>
-      </div>
+      </div>-->
+
+
+
+      <!-- Fechamento de mercado (relatorios/mercado-fechamento-AAAA-MM-DD.json) -->
+      <section class="card market-close" id="marketCloseCard" tabindex="-1" aria-labelledby="marketCloseTitle">
+        <div class="card-head mc-head">
+          <div class="mc-title-wrap">
+            <h2 class="card-title" id="marketCloseTitle">Fechamento de mercado</h2>
+            <span class="card-hint" id="marketCloseDate">Último pregão</span>
+          </div>
+          <div class="mc-actions">
+            <small class="mc-status" id="marketCloseStatus" aria-live="polite"></small>
+            <button type="button" class="btn-icon btn-icon--sm" id="btnMarketClosePrev" title="Relatório anterior" aria-label="Relatório anterior" disabled><svg class="btn-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
+            <button type="button" class="btn-icon btn-icon--sm" id="btnMarketCloseNext" title="Próximo relatório" aria-label="Próximo relatório" disabled><svg class="btn-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></button>
+            <button type="button" class="btn-icon btn-icon--sm" id="btnMarketCloseRefresh" title="Verificar novo relatório" aria-label="Verificar novo relatório"><svg class="btn-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.6-6.4"/><path d="M21 3v6h-6"/></svg></button>
+          </div>
+        </div>
+        <div class="mc-body" id="marketCloseBody" aria-live="polite" aria-busy="true">
+          <div class="mc-skeleton" aria-hidden="true"><span></span><span></span><span></span></div>
+        </div>
+      </section>
+
+
 
       <div class="toolbar" style="justify-content: center; margin-bottom: 2rem; flex-wrap: wrap; gap: 1rem;">
         <div class="btn-group glass" style="display: flex; padding: 4px; border-radius: 12px; gap: 4px;">
