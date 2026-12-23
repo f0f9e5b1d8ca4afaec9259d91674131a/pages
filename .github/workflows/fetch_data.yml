@@ -39,7 +39,7 @@ jobs:
         run: python docs/scripts/market_summary.py
 
       - name: Generate AI News and Insights
-        run: python docs/scripts/news_fetcher3.py
+        run: python docs/scripts/news_fetcher.py
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GAS_URL: ${{ secrets.GAS_URL }}
