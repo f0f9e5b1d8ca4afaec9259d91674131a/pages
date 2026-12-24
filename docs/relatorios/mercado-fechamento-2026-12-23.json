@@ -1,0 +1,241 @@
+{
+  "disclaimer": "Resumo informativo, não recomendação de investimento.",
+  "generated_at": "2026-12-23T19:06:51-03:00",
+  "headline": "Rali pré-Natal: Ibovespa +0,63%, Nasdaq retoma os 25 mil e petróleo cai 3,5%",
+  "highlights": [
+    {
+      "change_pct": 3.84,
+      "detail": "Maior alta do Ibovespa no último pregão antes do Natal.",
+      "ticker": "KLBN11",
+      "title": "Klabin"
+    },
+    {
+      "change_pct": -4.39,
+      "detail": "Maior queda da B3, mesmo após reajuste tarifário médio de 7,74% aprovado para 2027.",
+      "ticker": "CSMG3",
+      "title": "Copasa"
+    },
+    {
+      "change_pct": 4.36,
+      "detail": "Recuperou boa parte da queda da véspera e puxou o Nasdaq de volta aos 25 mil pontos.",
+      "ticker": "NVDA",
+      "title": "Nvidia"
+    },
+    {
+      "change_pct": -3.46,
+      "detail": "Fechou a US$ 90,65 após Trump dizer que não há plano imediato de ação contra o Irã.",
+      "ticker": "BRENT",
+      "title": "Petróleo Brent"
+    },
+    {
+      "change_pct": -3.41,
+      "detail": "Pior bolsa da Ásia, ainda sob pressão das restrições americanas a chips.",
+      "ticker": "TAIEX",
+      "title": "Taiex (Taiwan)"
+    }
+  ],
+  "indices": [
+    {
+      "change_pct": 0.63,
+      "close": 166987.43,
+      "id": "ibovespa",
+      "name": "Ibovespa",
+      "region": "brazil",
+      "status": "closed_session",
+      "unit": "points"
+    },
+    {
+      "change_pct": -0.1,
+      "close": 5.6476,
+      "id": "usd_brl",
+      "name": "Dólar comercial",
+      "region": "fx",
+      "status": "closed_session",
+      "unit": "BRL"
+    },
+    {
+      "change_pct": 0.82,
+      "close": 7378.44,
+      "id": "sp500",
+      "name": "S&P 500",
+      "region": "usa",
+      "status": "closed_session",
+      "unit": "points"
+    },
+    {
+      "change_pct": 1.14,
+      "close": 25028.96,
+      "id": "nasdaq_composite",
+      "name": "Nasdaq Composite",
+      "region": "usa",
+      "status": "closed_session",
+      "unit": "points"
+    },
+    {
+      "change_pct": 0.65,
+      "close": 50106.46,
+      "id": "dow_jones",
+      "name": "Dow Jones",
+      "region": "usa",
+      "status": "closed_session",
+      "unit": "points"
+    },
+    {
+      "change_pct": 1.0,
+      "close": 657.07,
+      "id": "stoxx600",
+      "name": "Stoxx 600",
+      "region": "europe",
+      "status": "closed_session",
+      "unit": "points"
+    },
+    {
+      "change_pct": -1.34,
+      "close": 60196.63,
+      "id": "nikkei225",
+      "name": "Nikkei 225",
+      "region": "asia",
+      "status": "closed_session",
+      "unit": "points"
+    },
+    {
+      "change_pct": 1.63,
+      "close": 22593.49,
+      "id": "hang_seng",
+      "name": "Hang Seng",
+      "region": "asia",
+      "status": "closed_session",
+      "unit": "points"
+    },
+    {
+      "change_pct": 0.97,
+      "close": 5223.44,
+      "id": "kospi",
+      "name": "Kospi",
+      "region": "asia",
+      "status": "closed_session",
+      "unit": "points"
+    },
+    {
+      "change_pct": -3.41,
+      "close": 37349.67,
+      "id": "taiex",
+      "name": "Taiex",
+      "region": "asia",
+      "status": "closed_session",
+      "unit": "points"
+    },
+    {
+      "change_pct": -0.68,
+      "close": 3578.63,
+      "id": "shanghai_composite",
+      "name": "Xangai Composto",
+      "region": "asia",
+      "status": "closed_session",
+      "unit": "points"
+    }
+  ],
+  "language": "pt-BR",
+  "outlook": {
+    "agenda": [
+      {
+        "date": "2026-12-24",
+        "event": "B3 sem pregão; Nova York com fechamento antecipado (13h ET)",
+        "region": "usa",
+        "time_brt": "15:00"
+      },
+      {
+        "date": "2026-12-25",
+        "event": "Feriado de Natal: B3 e Nova York fechadas",
+        "region": "brazil",
+        "time_brt": null
+      },
+      {
+        "date": "2026-12-28",
+        "event": "B3 retoma os pregões (negocia normalmente até 30/12)",
+        "region": "brazil",
+        "time_brt": null
+      }
+    ],
+    "summary": "Quinta-feira (24) a B3 não tem pregão e Nova York abre com fechamento antecipado, às 13h ET (15h em Brasília); sexta-feira (25), feriado de Natal, os dois mercados fecham. A B3 volta na segunda-feira (28) e negocia normalmente até 30/12, último pregão do ano. Com liquidez reduzida, oscilações tendem a ser amplificadas; os pontos de atenção são o petróleo após a queda de hoje, o Treasury de 10 anos acima de 5%, os desdobramentos do projeto americano de chips e, no Brasil, a inflação acima do teto da meta e a formação da nova equipe econômica."
+  },
+  "report_date": "2026-12-23",
+  "schema_version": "1.0",
+  "sections": {
+    "brazil": {
+      "paragraphs": [
+        "O Ibovespa subiu 0,63% nesta quarta-feira (23), aos 166.987,43 pontos, no último pregão antes do Natal, revertendo as perdas da manhã com o anúncio da nova equipe econômica de Luiz Carlos Trabuco, futuro ministro da Fazenda, e o tom positivo de Wall Street. O giro foi reduzido, cerca de R$ 14,75 bilhões, e a semana encurtada fechou com alta acumulada de 1,17%. O dólar à vista caiu 0,10%, a R$ 5,6476, após oscilar entre R$ 5,6392 e R$ 5,6728.",
+        "Klabin liderou as altas do índice (+3,84%), seguida por Marcopolo (+3,67%), Embraer (+3,42%, quarta alta seguida) e Magazine Luiza (+3,23%). Petrobras virou para o positivo (PETR4 +0,59%, PETR3 +0,22%) mesmo com o Brent em queda, Vale avançou 0,29% (R$ 55,10) e os bancos subiram (Bradesco +1,14%, Itaú +0,95%; Banco do Brasil -0,41%). Na ponta negativa, Copasa caiu 4,39%, Hapvida recuou 3,73% e C&A perdeu 2,75%.",
+        "O IPCA-15 subiu 0,67% em dezembro, acelerando dos 0,22% de novembro e praticamente em linha com a projeção média de 0,66%, e fechou 2026 com alta de 5,08%, acima do teto da meta de 4,5% — dado que mantém a cautela sobre os próximos passos da Selic."
+      ],
+      "title": "Brasil"
+    },
+    "companies": {
+      "paragraphs": [
+        "A Nvidia foi o nome do dia em Wall Street: +4,36%, recuperando boa parte dos 4,6% perdidos na terça com o projeto de restrições a chips para a China e o rebaixamento de crédito pela S&P Global. O movimento arrastou o setor de semicondutores e recolocou o Nasdaq acima dos 25 mil pontos.",
+        "No Brasil, Klabin (+3,84%), Marcopolo (+3,67%) e Embraer (+3,42%) lideraram as altas, enquanto Copasa (-4,39%) caiu mesmo após a reguladora mineira aprovar reajuste tarifário médio de 7,74% para 2027, e Hapvida seguiu em queda (-3,73%) depois do tombo de 8,84% da véspera."
+      ],
+      "title": "Empresas em destaque"
+    },
+    "macro": {
+      "paragraphs": [
+        "Nos EUA, o PCE de novembro subiu 0,1% no mês e 3,8% em 12 meses, um pouco acima do esperado (3,7%); o núcleo avançou 0,2% no mês e 3,4% em 12 meses, maior leitura anual em cerca de três anos. O PIB do 3º trimestre foi confirmado em 4,3% anualizados na terceira estimativa, e os pedidos iniciais de auxílio-desemprego ficaram em 181 mil, abaixo do consenso. O dado de inflação mantém no radar a possibilidade de novas altas de juros do Fed.",
+        "O petróleo devolveu a alta da véspera: Brent -3,46%, a US$ 90,65, e WTI -3,62%, a US$ 81,29, após Trump afirmar que não há plano imediato de ação militar contra o Irã. O DXY ficou perto de 106,3, próximo de máximas de 21 meses, o Treasury de 10 anos seguiu acima de 5% (cerca de 5,02%) e o ouro subiu cerca de 0,6%, para a casa de US$ 3.620 a onça."
+      ],
+      "title": "Macro e ativos de referência"
+    },
+    "world": {
+      "paragraphs": [
+        "Em Nova York, as bolsas se recuperaram da queda da véspera: Nasdaq Composite +1,14%, aos 25.028,96 pontos, S&P 500 +0,82%, aos 7.378,44 pontos, e Dow Jones +0,65%, aos 50.106,46 pontos, de volta acima dos 50 mil. Os chips lideraram a virada, com a Nvidia subindo 4,36%, mesmo com a inflação americana ainda pressionada.",
+        "Na Europa, o Stoxx 600 avançou 1,00%, aos 657,07 pontos, quinto dia seguido de alta e maior nível desde 9 de dezembro, com bancos e defesa na frente e o petróleo em queda ajudando o sentimento. O DAX liderou (+1,41%, 26.305,62), seguido por CAC 40 (+1,07%, 8.355,68) e FTSE 100 (+0,97%, 10.907,42).",
+        "A Ásia foi mista e ainda reagia às restrições americanas a chips: Taiex -3,41% (37.349,67) e Nikkei 225 -1,34% (60.196,63) lideraram as quedas, Xangai recuou 0,68% (3.578,63), enquanto Hang Seng subiu 1,63% (22.593,49) e Kospi ganhou 0,97% (5.223,44)."
+      ],
+      "title": "Mundo"
+    }
+  },
+  "sentiment": "risk_on",
+  "sources": [
+    {
+      "name": "Ibovespa, dólar, maiores altas/baixas e IPCA-15 (Investidor10)",
+      "url": "https://investidor10.com.br/noticias/papai-noel-passa-pela-b3-e-ibov-fecha-semana-de-natal-com-alta-de-1-17-124663/"
+    },
+    {
+      "name": "Ibovespa e dólar (Times Brasil/CNBC)",
+      "url": "https://timesbrasil.com.br/investimentos/bolsa/ibovespa-sobe-063-e-dolar-cai-a-r-565-apos-anuncio-da-equipe-economica-de-trabuco/"
+    },
+    {
+      "name": "Altas, baixas, Vale, Petrobras e bancos (Status Invest)",
+      "url": "https://statusinvest.com.br/noticias/ibovespa-fecha-alta-nova-equipe-economica/"
+    },
+    {
+      "name": "Fechamento nos EUA e PCE/PIB",
+      "url": "https://ndaq.com/market-close-wednesday-december-23-2026/"
+    },
+    {
+      "name": "Wall Street, Nvidia e PCE",
+      "url": "https://wisewallet.eu/news/wall-street-close-dec-23-2026-sp-500-up-0-8-percent-nvidia-rebounds"
+    },
+    {
+      "name": "Europa (Stoxx 600, DAX, CAC, FTSE)",
+      "url": "https://asymmetry.news/europe-close-december-23-2026/"
+    },
+    {
+      "name": "Ásia (Nikkei, Hang Seng, Kospi, Xangai)",
+      "url": "https://www.themarketdeskasia.com/articles/asia-close-2026-12-23"
+    },
+    {
+      "name": "Ásia e Taiex (Sharecast)",
+      "url": "https://www.lse.co.uk/news/asia-report-shares-mixed-as-us-chip-export-curbs-hammer-technology-stocks-fwvb82s09d5rrbh.html"
+    },
+    {
+      "name": "Petróleo, DXY, Treasury e ouro (Reuters)",
+      "url": "https://www.lse.co.uk/news/global-markets-wall-street-gains-oil-dips-after-us-inflation-report-7zmdf5liygq0p5e.html"
+    },
+    {
+      "name": "Calendário de fim de ano B3/NYSE",
+      "url": "https://arenadodinheiro.com.br/noticias/bolsa-semana-do-natal-calendario-b3-pix/"
+    }
+  ],
+  "summary": "Risk-on no último pregão completo antes do Natal: Ibovespa +0,63% (166.987,43 pontos), dólar -0,10% (R$ 5,6476), Nasdaq +1,14% (25.028,96), S&P 500 +0,82% e Stoxx 600 +1,00% no 5º dia de alta. Chips se recuperaram (Nvidia +4,36%) apesar do PCE núcleo de 3,4% em 12 meses nos EUA, e o Brent caiu 3,46%, a US$ 90,65. No Brasil, o IPCA-15 subiu 0,67% em dezembro e fechou 2026 em 5,08%. A Ásia foi a exceção, com Nikkei -1,34% e Taiex -3,41%.",
+  "timezone": "America/Sao_Paulo"
+}
