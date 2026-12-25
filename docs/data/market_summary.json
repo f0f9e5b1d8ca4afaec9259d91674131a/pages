@@ -1,8 +1,33 @@
 {
-  "last_update": "2026-12-24T00:30:46.292973",
+  "last_update": "2026-12-25T00:23:12.212829",
   "date": "2026-12-23",
-  "ibov": null,
+  "ibov": {
+    "ticker": "^BVSP",
+    "name": "IBOVESPA",
+    "last_close": 166987.0,
+    "date": "2026-12-23",
+    "daily_delta": 0.00627918888788459,
+    "monthly_delta": -0.19132666650524222,
+    "yearly_delta": 0.04070274717056388,
+    "delta_volume": -0.40372400886435134,
+    "is_liquid": true,
+    "is_ibov": false,
+    "prev_close": 165945.0
+  },
   "all_assets": [
+    {
+      "ticker": "^BVSP",
+      "name": "IBOVESPA",
+      "last_close": 166987.0,
+      "date": "2026-12-23",
+      "daily_delta": 0.00627918888788459,
+      "monthly_delta": -0.19132666650524222,
+      "yearly_delta": 0.04070274717056388,
+      "delta_volume": -0.40372400886435134,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 165945.0
+    },
     {
       "ticker": "AALR3.SA",
       "name": "Alliança Saúde e Participações S.A.",
@@ -95,6 +120,45 @@
       "prev_close": 0.14
     },
     {
+      "ticker": "AHEB3.SA",
+      "name": "São Paulo Turismo S.A.",
+      "last_close": 23.0,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": 0.0,
+      "yearly_delta": 0.0,
+      "delta_volume": 0,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 23.0
+    },
+    {
+      "ticker": "AHEB5.SA",
+      "name": "São Paulo Turismo S.A.",
+      "last_close": 58.0,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": 0.0,
+      "yearly_delta": 0.0,
+      "delta_volume": 0,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 58.0
+    },
+    {
+      "ticker": "AHEB6.SA",
+      "name": "São Paulo Turismo S.A.",
+      "last_close": 55.0,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": 0.0,
+      "yearly_delta": 0.0,
+      "delta_volume": 0,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 55.0
+    },
+    {
       "ticker": "ALLD3.SA",
       "name": "Allied Tecnologia S.A.",
       "last_close": 7.68,
@@ -115,7 +179,7 @@
       "daily_delta": 0.010007412898443313,
       "monthly_delta": -0.22716959727736807,
       "yearly_delta": 0.06279251170046796,
-      "delta_volume": -0.7047933900090532,
+      "delta_volume": -0.7047814465446363,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 26.98
@@ -154,7 +218,7 @@
       "daily_delta": 0.005221932114882533,
       "monthly_delta": -0.3173758865248226,
       "yearly_delta": -0.17910447761194037,
-      "delta_volume": -0.780411661992698,
+      "delta_volume": -0.7798825334673792,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 3.83
@@ -212,6 +276,19 @@
       "prev_close": 0.58
     },
     {
+      "ticker": "AMBP3.SA",
+      "name": "Ambipar Participações e Empreendimentos S.A.",
+      "last_close": 0.11,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": -0.2666666666666666,
+      "yearly_delta": -0.5925925925925926,
+      "delta_volume": 0,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 0.11
+    },
+    {
       "ticker": "AMER3.SA",
       "name": "Americanas S.A.",
       "last_close": 3.48,
@@ -219,7 +296,7 @@
       "daily_delta": -0.016949152542372947,
       "monthly_delta": -0.45625000000000004,
       "yearly_delta": -0.35074626865671643,
-      "delta_volume": -0.6795058722681379,
+      "delta_volume": -0.6790361691009685,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 3.54
@@ -271,7 +348,7 @@
       "daily_delta": -0.011033099297893756,
       "monthly_delta": -0.2875722543352601,
       "yearly_delta": 0.3848314606741572,
-      "delta_volume": 0.6029623965621884,
+      "delta_volume": 0.6034504653148065,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 9.97
@@ -297,7 +374,7 @@
       "daily_delta": 0.04264392324093791,
       "monthly_delta": -0.07909604519774005,
       "yearly_delta": 0.2734375,
-      "delta_volume": 1.345759708271487,
+      "delta_volume": 1.3482433610534716,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 4.69
@@ -316,6 +393,19 @@
       "prev_close": 12.02
     },
     {
+      "ticker": "AVLL3.SA",
+      "name": "Alphaville S.A.",
+      "last_close": 4.4,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": -0.21568627450980393,
+      "yearly_delta": -0.8147368421052632,
+      "delta_volume": 0,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 4.4
+    },
+    {
       "ticker": "AXIA3.SA",
       "name": "AXIA Energia SA",
       "last_close": 49.85,
@@ -323,7 +413,7 @@
       "daily_delta": 0.015274949083503131,
       "monthly_delta": -0.14902697166268342,
       "yearly_delta": -0.002002002002002068,
-      "delta_volume": -0.4917681585390047,
+      "delta_volume": -0.491754859030754,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 49.1
@@ -349,7 +439,7 @@
       "daily_delta": 0.1867677463818056,
       "monthly_delta": 0.031137724550898138,
       "yearly_delta": 2.743478260869565,
-      "delta_volume": 2.8306362069390936,
+      "delta_volume": 2.8564383832046163,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 14.51
@@ -362,7 +452,7 @@
       "daily_delta": 0.041095890410958846,
       "monthly_delta": -0.361344537815126,
       "yearly_delta": -0.8347826086956521,
-      "delta_volume": -0.2815162797671106,
+      "delta_volume": -0.281341362852645,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 0.73
@@ -405,6 +495,19 @@
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 15.31
+    },
+    {
+      "ticker": "BALM3.SA",
+      "name": "Baumer S.A.",
+      "last_close": 21.15,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": -0.03863636363636369,
+      "yearly_delta": -0.22013274336283195,
+      "delta_volume": 0,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 21.15
     },
     {
       "ticker": "BALM4.SA",
@@ -453,7 +556,7 @@
       "daily_delta": -0.004137931034482789,
       "monthly_delta": -0.4008298755186722,
       "yearly_delta": -0.3207902163687677,
-      "delta_volume": -0.48946042221011754,
+      "delta_volume": -0.48879010337141504,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 14.5
@@ -466,7 +569,7 @@
       "daily_delta": 0.01004636785162294,
       "monthly_delta": -0.2846195949644226,
       "yearly_delta": -0.10110041265474545,
-      "delta_volume": -0.7589447265511002,
+      "delta_volume": -0.7588832877149976,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 12.94
@@ -479,7 +582,7 @@
       "daily_delta": 0.011379800853485111,
       "monthly_delta": -0.31138014527845026,
       "yearly_delta": -0.16106194690265474,
-      "delta_volume": -0.3325275744902164,
+      "delta_volume": -0.33217801506468214,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 14.06
@@ -492,7 +595,7 @@
       "daily_delta": 0.012283640424343822,
       "monthly_delta": -0.14601978332548282,
       "yearly_delta": 0.151476659256907,
-      "delta_volume": -0.6633890294591422,
+      "delta_volume": -0.6633597015592911,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 35.82
@@ -531,7 +634,7 @@
       "daily_delta": 0.016000000000000014,
       "monthly_delta": -0.11188811188811187,
       "yearly_delta": -0.32685512367491165,
-      "delta_volume": -0.7431226268703948,
+      "delta_volume": -0.743028034907874,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 3.75
@@ -561,6 +664,19 @@
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 9.6
+    },
+    {
+      "ticker": "BGIP3.SA",
+      "name": "Banco do Estado de Sergipe S.A.",
+      "last_close": 49.01,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": -0.009098261221188841,
+      "yearly_delta": 0.4172932330827068,
+      "delta_volume": 0,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 49.01
     },
     {
       "ticker": "BGIP4.SA",
@@ -661,10 +777,23 @@
       "daily_delta": 0.008179959100204526,
       "monthly_delta": -0.3181189488243431,
       "yearly_delta": 0.07877461706783362,
-      "delta_volume": -0.336966902021126,
+      "delta_volume": -0.33643014177180086,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 4.89
+    },
+    {
+      "ticker": "BMIN3.SA",
+      "name": "Banco Mercantil de Investimentos S.A.",
+      "last_close": 19.5,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": 0.0,
+      "yearly_delta": -0.1317898486197685,
+      "delta_volume": 0,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 19.5
     },
     {
       "ticker": "BMIN4.SA",
@@ -771,6 +900,19 @@
       "prev_close": 54.25
     },
     {
+      "ticker": "BPAR3.SA",
+      "name": "Banco do Estado do Pará S.A",
+      "last_close": 180.0,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": 0.0,
+      "yearly_delta": 0.031223145230592886,
+      "delta_volume": 0,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 180.0
+    },
+    {
       "ticker": "BRAP3.SA",
       "name": "Bradespar S.A.",
       "last_close": 13.98,
@@ -849,6 +991,19 @@
       "prev_close": 1.82
     },
     {
+      "ticker": "BRKM6.SA",
+      "name": "Braskem S.A.",
+      "last_close": 3.5,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": -0.06166219839142095,
+      "yearly_delta": -0.6111111111111112,
+      "delta_volume": 0,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 3.5
+    },
+    {
       "ticker": "BRSR3.SA",
       "name": "Banco do Estado do Rio Grande do Sul S.A.",
       "last_close": 16.7,
@@ -862,6 +1017,19 @@
       "prev_close": 16.39
     },
     {
+      "ticker": "BRSR5.SA",
+      "name": "Banco do Estado do Rio Grande do Sul S.A.",
+      "last_close": 16.3,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": -0.09394107837687593,
+      "yearly_delta": 0.14627285513361454,
+      "delta_volume": 0,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 16.3
+    },
+    {
       "ticker": "BRSR6.SA",
       "name": "Banco do Estado do Rio Grande do Sul S.A.",
       "last_close": 12.09,
@@ -869,7 +1037,7 @@
       "daily_delta": 0.05774278215223094,
       "monthly_delta": -0.3331494760066188,
       "yearly_delta": -0.14255319148936174,
-      "delta_volume": 7.471300551722624,
+      "delta_volume": 7.471388300847876,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 11.43
@@ -886,6 +1054,45 @@
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 2.46
+    },
+    {
+      "ticker": "BSLI3.SA",
+      "name": "BRB - Banco de Brasília S.A.",
+      "last_close": 1.89,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": -0.21250000000000002,
+      "yearly_delta": -0.6951612903225807,
+      "delta_volume": 0,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 1.89
+    },
+    {
+      "ticker": "BSLI4.SA",
+      "name": "BRB - Banco de Brasília S.A.",
+      "last_close": 1.95,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": -0.1409691629955947,
+      "yearly_delta": -0.738255033557047,
+      "delta_volume": 0,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 1.95
+    },
+    {
+      "ticker": "CALI3.SA",
+      "name": "Construtora Adolpho Lindenberg S.A.",
+      "last_close": 27.24,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": -0.09169723241080363,
+      "yearly_delta": 0.5809634358676725,
+      "delta_volume": 0,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 27.24
     },
     {
       "ticker": "CAMB3.SA",
@@ -927,6 +1134,32 @@
       "prev_close": 3.45
     },
     {
+      "ticker": "CASN3.SA",
+      "name": "Companhia Catarinense de Águas e Saneamento - CASAN",
+      "last_close": 4.64,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": -0.5559808612440191,
+      "yearly_delta": -0.5559808612440191,
+      "delta_volume": 0,
+      "is_liquid": false,
+      "is_ibov": false,
+      "prev_close": 4.64
+    },
+    {
+      "ticker": "CASN4.SA",
+      "name": "Companhia Catarinense de Águas e Saneamento - CASAN",
+      "last_close": 5.01,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": 0.0,
+      "yearly_delta": 0.0,
+      "delta_volume": 0,
+      "is_liquid": false,
+      "is_ibov": false,
+      "prev_close": 5.01
+    },
+    {
       "ticker": "CBAV3.SA",
       "name": "Companhia Brasileira de Alumínio",
       "last_close": 11.48,
@@ -934,7 +1167,7 @@
       "daily_delta": -0.0026064291920069316,
       "monthly_delta": 0.02317290552584672,
       "yearly_delta": 0.6661828737300437,
-      "delta_volume": -0.36192697650933237,
+      "delta_volume": -0.3587320312255632,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 11.51
@@ -953,6 +1186,19 @@
       "prev_close": 7.44
     },
     {
+      "ticker": "CCTY3.SA",
+      "name": "RDVC City S.A.",
+      "last_close": 3.75,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": -0.23469387755102045,
+      "yearly_delta": -0.8076923076923077,
+      "delta_volume": 0,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 3.75
+    },
+    {
       "ticker": "CEAB3.SA",
       "name": "C&A Modas S.A.",
       "last_close": 7.0,
@@ -960,7 +1206,7 @@
       "daily_delta": -0.11392405063291144,
       "monthly_delta": -0.4945848375451264,
       "yearly_delta": -0.44620253164556967,
-      "delta_volume": 0.4084094465462855,
+      "delta_volume": 0.408624835900236,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 7.9
@@ -1005,6 +1251,32 @@
       "prev_close": 25.85
     },
     {
+      "ticker": "CEDO3.SA",
+      "name": "Companhia de Fiação e Tecidos Cedro e Cachoeira S.A.",
+      "last_close": 7.0,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": 0.0,
+      "yearly_delta": -0.5,
+      "delta_volume": 0,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 7.0
+    },
+    {
+      "ticker": "CEDO4.SA",
+      "name": "Companhia de Fiação e Tecidos Cedro e Cachoeira S.A.",
+      "last_close": 4.4,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": -0.19854280510018207,
+      "yearly_delta": -0.5724003887269193,
+      "delta_volume": 0,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 4.4
+    },
+    {
       "ticker": "CEEB3.SA",
       "name": "Companhia de Eletricidade do Estado da Bahia - COELBA",
       "last_close": 45.74,
@@ -1029,6 +1301,45 @@
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 36.1
+    },
+    {
+      "ticker": "CEED3.SA",
+      "name": "Companhia Estadual de Distribuição de Energia Elétrica",
+      "last_close": 9.0,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": -0.09999999999999998,
+      "yearly_delta": 0.005586592178770999,
+      "delta_volume": 0,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 9.0
+    },
+    {
+      "ticker": "CEED4.SA",
+      "name": "Companhia Estadual de Distribuição de Energia Elétrica",
+      "last_close": 20.0,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": 0.0,
+      "yearly_delta": 0.0,
+      "delta_volume": 0,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 20.0
+    },
+    {
+      "ticker": "CEGR3.SA",
+      "name": "Companhia Distribuidora de Gás do Rio de Janeiro - CEG",
+      "last_close": 95.5,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": 0.6754385964912282,
+      "yearly_delta": -0.003547579298831427,
+      "delta_volume": 0,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 95.5
     },
     {
       "ticker": "CGAS3.SA",
@@ -1129,7 +1440,7 @@
       "daily_delta": -0.005489478499542622,
       "monthly_delta": -0.07094017094017091,
       "yearly_delta": 0.06256109481915928,
-      "delta_volume": -0.6663219544929851,
+      "delta_volume": -0.6662885683260427,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 10.93
@@ -1194,7 +1505,7 @@
       "daily_delta": 0.01245210727969348,
       "monthly_delta": -0.14603110482730752,
       "yearly_delta": -0.11344097295030398,
-      "delta_volume": 0.09227908371399063,
+      "delta_volume": 0.09242417281078685,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 41.76
@@ -1207,10 +1518,23 @@
       "daily_delta": 0.009296148738379806,
       "monthly_delta": -0.12442396313364057,
       "yearly_delta": 0.27409891031014255,
-      "delta_volume": -0.7648989860077401,
+      "delta_volume": -0.7648875716748764,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 15.06
+    },
+    {
+      "ticker": "CRPG3.SA",
+      "name": "Tronox Pigmentos do Brasil S.A.",
+      "last_close": 17.0,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": 0.0,
+      "yearly_delta": 0.0,
+      "delta_volume": 0,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 17.0
     },
     {
       "ticker": "CRPG5.SA",
@@ -1224,6 +1548,19 @@
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 7.3
+    },
+    {
+      "ticker": "CRPG6.SA",
+      "name": "Tronox Pigmentos do Brasil S.A.",
+      "last_close": 7.94,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": -0.1498929336188436,
+      "yearly_delta": -0.5821052631578947,
+      "delta_volume": 0,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 7.94
     },
     {
       "ticker": "CSAN3.SA",
@@ -1259,7 +1596,7 @@
       "daily_delta": -0.04615384615384621,
       "monthly_delta": -0.08476190476190482,
       "yearly_delta": 0.3371985157699444,
-      "delta_volume": -0.3575386263579906,
+      "delta_volume": -0.35685310465604747,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 60.45
@@ -1272,7 +1609,7 @@
       "daily_delta": 0.0033783783783785104,
       "monthly_delta": -0.47985989492119085,
       "yearly_delta": -0.6775244299674268,
-      "delta_volume": -0.45016002786188036,
+      "delta_volume": -0.4500964743027539,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 2.96
@@ -1304,6 +1641,58 @@
       "prev_close": 1.01
     },
     {
+      "ticker": "CTKA3.SA",
+      "name": "Karsten S.A.",
+      "last_close": 34.16,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": 0.0,
+      "yearly_delta": -0.3168000000000001,
+      "delta_volume": 0,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 34.16
+    },
+    {
+      "ticker": "CTKA4.SA",
+      "name": "Karsten S.A.",
+      "last_close": 28.24,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": -0.2155555555555556,
+      "yearly_delta": -0.26649350649350656,
+      "delta_volume": 0,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 28.24
+    },
+    {
+      "ticker": "CTSA3.SA",
+      "name": "Companhia Tecidos Santanense Ltda.",
+      "last_close": 2.0,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": 0.0,
+      "yearly_delta": -0.24528301886792447,
+      "delta_volume": 0,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 2.0
+    },
+    {
+      "ticker": "CTSA4.SA",
+      "name": "Companhia Tecidos Santanense Ltda.",
+      "last_close": 1.29,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": 0.0,
+      "yearly_delta": -0.3798076923076923,
+      "delta_volume": 0,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 1.29
+    },
+    {
       "ticker": "CURY3.SA",
       "name": "Cury Construtora e Incorporadora S.A.",
       "last_close": 26.75,
@@ -1311,7 +1700,7 @@
       "daily_delta": 0.011342155009451904,
       "monthly_delta": -0.17336217552533995,
       "yearly_delta": -0.12667319621286321,
-      "delta_volume": -0.6527956678320759,
+      "delta_volume": -0.6527781428809267,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 26.45
@@ -1324,7 +1713,7 @@
       "daily_delta": -0.015873015873015928,
       "monthly_delta": -0.6149068322981367,
       "yearly_delta": -0.6945812807881773,
-      "delta_volume": -0.8535311077794885,
+      "delta_volume": -0.8532378885045435,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 0.63
@@ -1337,7 +1726,7 @@
       "daily_delta": 0.01074113856068748,
       "monthly_delta": -0.11973807296538819,
       "yearly_delta": 0.22605863192182407,
-      "delta_volume": -0.7177875061444159,
+      "delta_volume": -0.7177349897698102,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 18.62
@@ -1415,7 +1804,7 @@
       "daily_delta": 0.0030211480362536403,
       "monthly_delta": -0.16687578419071525,
       "yearly_delta": -0.1146666666666667,
-      "delta_volume": -0.5475409836065573,
+      "delta_volume": -0.5278688524590164,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 6.62
@@ -1445,6 +1834,19 @@
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 4.53
+    },
+    {
+      "ticker": "DOHL3.SA",
+      "name": "Döhler S.A.",
+      "last_close": 6.17,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": -0.04489164086687303,
+      "yearly_delta": -0.04783950617283961,
+      "delta_volume": 0,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 6.17
     },
     {
       "ticker": "DOHL4.SA",
@@ -1532,10 +1934,23 @@
       "daily_delta": 0.008823529411764675,
       "monthly_delta": -0.48537134283570893,
       "yearly_delta": -0.3167330677290836,
-      "delta_volume": -0.78001928807987,
+      "delta_volume": -0.7799999677995327,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 6.8
+    },
+    {
+      "ticker": "EGGY3.SA",
+      "name": "Granja Faria S.A.",
+      "last_close": 0.17,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": 0.0,
+      "yearly_delta": 0.0,
+      "delta_volume": 0,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 0.17
     },
     {
       "ticker": "EGIE3.SA",
@@ -1551,6 +1966,32 @@
       "prev_close": 25.99
     },
     {
+      "ticker": "EKTR3.SA",
+      "name": "Elektro Redes S.A.",
+      "last_close": 51.52,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": 0.0,
+      "yearly_delta": 0.29414719919618193,
+      "delta_volume": 0,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 51.52
+    },
+    {
+      "ticker": "EKTR4.SA",
+      "name": "Elektro Redes S.A.",
+      "last_close": 32.0,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": -0.16230366492146608,
+      "yearly_delta": -0.1567852437417655,
+      "delta_volume": 0,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 32.0
+    },
+    {
       "ticker": "EMBJ3.SA",
       "name": "Embraer S.A.",
       "last_close": 115.47,
@@ -1558,7 +1999,7 @@
       "daily_delta": 0.03421406180026865,
       "monthly_delta": 0.2574322116955243,
       "yearly_delta": 0.29204431017119825,
-      "delta_volume": -0.15631619524962415,
+      "delta_volume": -0.15611534022523577,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 111.65
@@ -1681,6 +2122,45 @@
       "prev_close": 4.44
     },
     {
+      "ticker": "EQPA5.SA",
+      "name": "Equatorial Pará Distribuidora de Energia S.A.",
+      "last_close": 6.85,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": 0.008836524300441795,
+      "yearly_delta": -0.099868593955322,
+      "delta_volume": 0,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 6.85
+    },
+    {
+      "ticker": "EQPA6.SA",
+      "name": "Equatorial Pará Distribuidora de Energia S.A.",
+      "last_close": 6.5,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": -0.01365705614567525,
+      "yearly_delta": 0.0726072607260726,
+      "delta_volume": 0,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 6.5
+    },
+    {
+      "ticker": "EQPA7.SA",
+      "name": "Equatorial Pará Distribuidora de Energia S.A.",
+      "last_close": 6.5,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": -0.1885143570536829,
+      "yearly_delta": 0.0030864197530864335,
+      "delta_volume": 0,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 6.5
+    },
+    {
       "ticker": "EQTL3.SA",
       "name": "Equatorial S.A.",
       "last_close": 34.98,
@@ -1707,6 +2187,19 @@
       "prev_close": 6.03
     },
     {
+      "ticker": "ESTR3.SA",
+      "name": "Manufatura de Brinquedos Estrela S.A.",
+      "last_close": 3.01,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": 0.0,
+      "yearly_delta": -0.398,
+      "delta_volume": 0,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 3.01
+    },
+    {
       "ticker": "ESTR4.SA",
       "name": "Manufatura de Brinquedos Estrela S.A.",
       "last_close": 1.79,
@@ -1731,6 +2224,19 @@
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 3.45
+    },
+    {
+      "ticker": "EUCA3.SA",
+      "name": "Eucatex S.A. Indústria e Comércio",
+      "last_close": 17.75,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": -0.29000000000000004,
+      "yearly_delta": -0.17480241748024183,
+      "delta_volume": 0,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 17.75
     },
     {
       "ticker": "EUCA4.SA",
@@ -1811,6 +2317,32 @@
       "prev_close": 2.63
     },
     {
+      "ticker": "FIEI3.SA",
+      "name": "Fica Empreendimentos Imobiliarios S.A",
+      "last_close": 5.09,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": -0.1459731543624161,
+      "yearly_delta": -0.6646903820816865,
+      "delta_volume": 0,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 5.09
+    },
+    {
+      "ticker": "FIGE3.SA",
+      "name": "Investimentos Bemge S.A.",
+      "last_close": 32.94,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": 0.0,
+      "yearly_delta": 0.5663338088445076,
+      "delta_volume": 0,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 32.94
+    },
+    {
       "ticker": "FIQE3.SA",
       "name": "Unifique Telecomunicações S.A.",
       "last_close": 7.11,
@@ -1850,6 +2382,32 @@
       "prev_close": 19.62
     },
     {
+      "ticker": "FRIO3.SA",
+      "name": "Metalfrio Solutions S.A.",
+      "last_close": 205.0,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": 0.0,
+      "yearly_delta": 0.22038337897368732,
+      "delta_volume": 0,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 205.0
+    },
+    {
+      "ticker": "GEPA3.SA",
+      "name": "Rio Paranapanema Energia S.A.",
+      "last_close": 33.0,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": -0.10106238082266417,
+      "yearly_delta": 0.09926715522984675,
+      "delta_volume": 0,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 33.0
+    },
+    {
       "ticker": "GEPA4.SA",
       "name": "Rio Paranapanema Energia S.A.",
       "last_close": 32.64,
@@ -1883,7 +2441,7 @@
       "daily_delta": 0.011549566891241536,
       "monthly_delta": -0.06908768821966338,
       "yearly_delta": 0.23938679245283012,
-      "delta_volume": -0.866615116953412,
+      "delta_volume": -0.86468200270636,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 20.78
@@ -1896,7 +2454,7 @@
       "daily_delta": 0.00773930753564156,
       "monthly_delta": -0.06711915535444957,
       "yearly_delta": 0.21992110453648905,
-      "delta_volume": -0.6219581735085831,
+      "delta_volume": -0.6219403678035461,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 24.55
@@ -1954,6 +2512,19 @@
       "prev_close": 11.01
     },
     {
+      "ticker": "GPAR3.SA",
+      "name": "Companhia CELG de Participações S/A",
+      "last_close": 19.96,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": 0.0,
+      "yearly_delta": 0.48622486969471335,
+      "delta_volume": 0,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 19.96
+    },
+    {
       "ticker": "GRND3.SA",
       "name": "Grendene S.A.",
       "last_close": 3.53,
@@ -1961,10 +2532,23 @@
       "daily_delta": 0.0,
       "monthly_delta": -0.24572649572649574,
       "yearly_delta": -0.1452784503631962,
-      "delta_volume": -0.3353069868606825,
+      "delta_volume": -0.33527518793167044,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 3.53
+    },
+    {
+      "ticker": "GSHP3.SA",
+      "name": "General Shopping e Outlets do Brasil S.A.",
+      "last_close": 2.76,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": -0.27368421052631586,
+      "yearly_delta": -0.31000000000000005,
+      "delta_volume": 0,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 2.76
     },
     {
       "ticker": "HAGA3.SA",
@@ -1974,7 +2558,7 @@
       "daily_delta": -0.004237288135593098,
       "monthly_delta": -0.11654135338345861,
       "yearly_delta": 0.3823529411764708,
-      "delta_volume": -0.9027355623100304,
+      "delta_volume": -0.8905775075987842,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 2.36
@@ -2000,7 +2584,7 @@
       "daily_delta": -0.03731343283582089,
       "monthly_delta": -0.4096109839816934,
       "yearly_delta": -0.6353356890459364,
-      "delta_volume": 0.07873676568146126,
+      "delta_volume": 0.07924805168078874,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 5.36
@@ -2013,7 +2597,7 @@
       "daily_delta": 0.018018018018017834,
       "monthly_delta": -0.5703422053231939,
       "yearly_delta": -0.549800796812749,
-      "delta_volume": -0.9166163633349702,
+      "delta_volume": -0.9164912566032897,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 1.11
@@ -2043,6 +2627,58 @@
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 3.39
+    },
+    {
+      "ticker": "HBTS5.SA",
+      "name": "Companhia Habitasul de Participações",
+      "last_close": 32.52,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": -0.0839436619718309,
+      "yearly_delta": 0.18556325191396295,
+      "delta_volume": 0,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 32.52
+    },
+    {
+      "ticker": "HETA3.SA",
+      "name": "Hercules SA Fabrica de Talheres",
+      "last_close": 96.0,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": 0.0,
+      "yearly_delta": 0.0,
+      "delta_volume": 0,
+      "is_liquid": false,
+      "is_ibov": false,
+      "prev_close": 96.0
+    },
+    {
+      "ticker": "HETA4.SA",
+      "name": "Hercules S.A - Fábrica de Talheres",
+      "last_close": 5.99,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": -0.056692913385826715,
+      "yearly_delta": 0.19799999999999995,
+      "delta_volume": 0,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 5.99
+    },
+    {
+      "ticker": "HOOT3.SA",
+      "name": "Hoteis Othon SA",
+      "last_close": 3.3,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": 0.0,
+      "yearly_delta": 0.0,
+      "delta_volume": 0,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 3.3
     },
     {
       "ticker": "HOOT4.SA",
@@ -2095,6 +2731,19 @@
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 3.02
+    },
+    {
+      "ticker": "IGTI4.SA",
+      "name": "Iguatemi S.A.",
+      "last_close": 9.84,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": -0.30410183875530417,
+      "yearly_delta": -0.048355899419729176,
+      "delta_volume": 0,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 9.84
     },
     {
       "ticker": "IGTI11.SA",
@@ -2156,7 +2805,7 @@
       "daily_delta": -0.01568825910931171,
       "monthly_delta": -0.128454070201643,
       "yearly_delta": 0.11996161228406899,
-      "delta_volume": 0.218505239661422,
+      "delta_volume": 0.2186040080199907,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 59.28
@@ -2182,7 +2831,7 @@
       "daily_delta": -0.0015420200462606948,
       "monthly_delta": -0.106280193236715,
       "yearly_delta": -0.021903323262839947,
-      "delta_volume": -0.39438102056316005,
+      "delta_volume": -0.39430589850860187,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 25.94
@@ -2208,7 +2857,7 @@
       "daily_delta": 0.009448818897637823,
       "monthly_delta": -0.18395926161680465,
       "yearly_delta": 0.1335101679929267,
-      "delta_volume": -0.6719774097741195,
+      "delta_volume": -0.6719725832153038,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 12.7
@@ -2221,7 +2870,7 @@
       "daily_delta": 0.011907487978016773,
       "monthly_delta": -0.17107484524479466,
       "yearly_delta": 0.2618503712164475,
-      "delta_volume": -0.7048551623743537,
+      "delta_volume": -0.7048125975001649,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 43.67
@@ -2234,7 +2883,7 @@
       "daily_delta": 0.009521358723623141,
       "monthly_delta": -0.1977505112474438,
       "yearly_delta": 0.02535284892838474,
-      "delta_volume": -0.6300687891662403,
+      "delta_volume": -0.6300535320688929,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 38.86
@@ -2277,6 +2926,32 @@
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 9.76
+    },
+    {
+      "ticker": "JOPA3.SA",
+      "name": "JOSAPAR Joaquim Oliveira S.A. Participações",
+      "last_close": 19.94,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": -0.0005012531328320025,
+      "yearly_delta": 0.010131712259372039,
+      "delta_volume": 0,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 19.94
+    },
+    {
+      "ticker": "JOPA4.SA",
+      "name": "JOSAPAR Joaquim Oliveira S.A. Participações",
+      "last_close": 18.0,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": 0.0,
+      "yearly_delta": -0.23404255319148937,
+      "delta_volume": 0,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 18.0
     },
     {
       "ticker": "JSLG3.SA",
@@ -2325,7 +3000,7 @@
       "daily_delta": 0.03690036900368998,
       "monthly_delta": -0.2237569060773481,
       "yearly_delta": -0.24866310160427807,
-      "delta_volume": 0.15299643847049182,
+      "delta_volume": 0.15309599205562385,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 2.71
@@ -2390,7 +3065,7 @@
       "daily_delta": -0.02400000000000002,
       "monthly_delta": -0.3369565217391305,
       "yearly_delta": -0.44796380090497734,
-      "delta_volume": -0.5825480702426546,
+      "delta_volume": -0.5824671268746822,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 2.5
@@ -2403,7 +3078,7 @@
       "daily_delta": 0.028846153846153966,
       "monthly_delta": -0.6310344827586207,
       "yearly_delta": -0.5046296296296297,
-      "delta_volume": -0.6331240844404238,
+      "delta_volume": -0.6328485555397382,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 1.04
@@ -2455,7 +3130,7 @@
       "daily_delta": -0.020454545454545614,
       "monthly_delta": -0.41559322033898305,
       "yearly_delta": -0.3302253302253303,
-      "delta_volume": -0.5011626019289095,
+      "delta_volume": -0.5010681979442522,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 8.8
@@ -2500,6 +3175,32 @@
       "prev_close": 3.1
     },
     {
+      "ticker": "MAPT3.SA",
+      "name": "Cemepe Investimentos S.A.",
+      "last_close": 2.85,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": 0.5000000000000002,
+      "yearly_delta": -0.04999999999999993,
+      "delta_volume": 0,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 2.85
+    },
+    {
+      "ticker": "MAPT4.SA",
+      "name": "Cemepe Investimentos S.A.",
+      "last_close": 3.8,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": 0.8999999999999999,
+      "yearly_delta": 0.08571428571428563,
+      "delta_volume": 0,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 3.8
+    },
+    {
       "ticker": "MATD3.SA",
       "name": "Hospital Mater Dei S.A.",
       "last_close": 4.78,
@@ -2520,7 +3221,7 @@
       "daily_delta": 0.019294377067254675,
       "monthly_delta": -0.017012227538543367,
       "yearly_delta": -0.05325140809011786,
-      "delta_volume": -0.419329071645569,
+      "delta_volume": -0.4193137399951399,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 18.14
@@ -2578,6 +3279,19 @@
       "prev_close": 2.18
     },
     {
+      "ticker": "MGEL4.SA",
+      "name": "Mangels Industrial S.A.",
+      "last_close": 5.06,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": -0.3244325767690255,
+      "yearly_delta": -0.15666666666666673,
+      "delta_volume": 0,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 5.06
+    },
+    {
       "ticker": "MGLU3.SA",
       "name": "Magazine Luiza S.A.",
       "last_close": 8.96,
@@ -2585,7 +3299,7 @@
       "daily_delta": 0.032258064516129226,
       "monthly_delta": -0.31288343558282194,
       "yearly_delta": 0.02166476624857494,
-      "delta_volume": -0.43651036933869336,
+      "delta_volume": -0.4362901618096616,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 8.68
@@ -2617,6 +3331,32 @@
       "prev_close": 2.08
     },
     {
+      "ticker": "MMAQ3.SA",
+      "name": "Minasmáquinas S/A",
+      "last_close": 2550.01,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": 0.0,
+      "yearly_delta": 0.6484966416053064,
+      "delta_volume": 0,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 2550.01
+    },
+    {
+      "ticker": "MMAQ4.SA",
+      "name": "Minasmáquinas S/A",
+      "last_close": 2550.01,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": 0.0,
+      "yearly_delta": 0.6484966416053064,
+      "delta_volume": 0,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 2550.01
+    },
+    {
       "ticker": "MNDL3.SA",
       "name": "Mundial S.A. - Produtos de Consumo",
       "last_close": 17.6,
@@ -2637,7 +3377,7 @@
       "daily_delta": -0.03314917127071826,
       "monthly_delta": -0.07894736842105254,
       "yearly_delta": -0.18414918414918413,
-      "delta_volume": -0.3109869646182495,
+      "delta_volume": -0.2861576660459342,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 3.62
@@ -2682,6 +3422,32 @@
       "prev_close": 4.66
     },
     {
+      "ticker": "MSPA3.SA",
+      "name": "Companhia Melhoramentos de São Paulo",
+      "last_close": 37.4,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": 0.0,
+      "yearly_delta": -0.19569892473118278,
+      "delta_volume": 0,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 37.4
+    },
+    {
+      "ticker": "MSPA4.SA",
+      "name": "Companhia Melhoramentos de São Paulo",
+      "last_close": 32.01,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": -0.05852941176470594,
+      "yearly_delta": -0.189620253164557,
+      "delta_volume": 0,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 32.01
+    },
+    {
       "ticker": "MTRE3.SA",
       "name": "Mitre Realty Empreendimentos e Participações S.A.",
       "last_close": 3.12,
@@ -2693,6 +3459,19 @@
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 3.07
+    },
+    {
+      "ticker": "MTSA3.SA",
+      "name": "METISA Metalúrgica Timboense S.A.",
+      "last_close": 76.0,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": 0.0,
+      "yearly_delta": 0.0066225165562914245,
+      "delta_volume": 0,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 76.0
     },
     {
       "ticker": "MTSA4.SA",
@@ -2721,6 +3500,32 @@
       "prev_close": 27.75
     },
     {
+      "ticker": "MWET3.SA",
+      "name": "Wetzel S.A.",
+      "last_close": 24.5,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": 0.0,
+      "yearly_delta": 0.53125,
+      "delta_volume": 0,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 24.5
+    },
+    {
+      "ticker": "MWET4.SA",
+      "name": "Wetzel S.A.",
+      "last_close": 19.0,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": -0.38670109748224657,
+      "yearly_delta": 1.122905027932961,
+      "delta_volume": 0,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 19.0
+    },
+    {
       "ticker": "MYPK3.SA",
       "name": "Iochpe-Maxion S.A.",
       "last_close": 10.32,
@@ -2741,7 +3546,7 @@
       "daily_delta": 0.004950495049504955,
       "monthly_delta": -0.4678899082568808,
       "yearly_delta": -0.438450899031812,
-      "delta_volume": -0.6049108818702073,
+      "delta_volume": -0.6047169008149719,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 4.04
@@ -2797,6 +3602,19 @@
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 3.89
+    },
+    {
+      "ticker": "ODER4.SA",
+      "name": "Conservas Oderich SA",
+      "last_close": 100.0,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": 0.0,
+      "yearly_delta": 0.0,
+      "delta_volume": 0,
+      "is_liquid": false,
+      "is_ibov": false,
+      "prev_close": 100.0
     },
     {
       "ticker": "OFSA3.SA",
@@ -2877,6 +3695,32 @@
       "prev_close": 21.39
     },
     {
+      "ticker": "PATI3.SA",
+      "name": "Panatlântica S.A.",
+      "last_close": 28.0,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": -0.024050191704426682,
+      "yearly_delta": 0.06504374286801062,
+      "delta_volume": 0,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 28.0
+    },
+    {
+      "ticker": "PATI4.SA",
+      "name": "Panatlântica S.A.",
+      "last_close": 31.47,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": -0.1122708039492244,
+      "yearly_delta": 0.19249715801439926,
+      "delta_volume": 0,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 31.47
+    },
+    {
       "ticker": "PCAR3.SA",
       "name": "Companhia Brasileira De Distribuicao",
       "last_close": 3.83,
@@ -2929,6 +3773,19 @@
       "prev_close": 33.18
     },
     {
+      "ticker": "PEAB4.SA",
+      "name": "Companhia de Participações Aliança da Bahia",
+      "last_close": 32.18,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": -0.15315789473684216,
+      "yearly_delta": -0.12244341423506955,
+      "delta_volume": 0,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 32.18
+    },
+    {
       "ticker": "PETR3.SA",
       "name": "Petróleo Brasileiro S.A. - Petrobras",
       "last_close": 46.35,
@@ -2949,7 +3806,7 @@
       "daily_delta": 0.00588235294117645,
       "monthly_delta": -0.28935064935064936,
       "yearly_delta": 0.43999999999999995,
-      "delta_volume": 0.23916148747392052,
+      "delta_volume": 0.23978623725395232,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 40.8
@@ -2975,7 +3832,7 @@
       "daily_delta": -0.05882352941176472,
       "monthly_delta": -0.5714285714285714,
       "yearly_delta": -0.5862068965517242,
-      "delta_volume": -0.19323116407933238,
+      "delta_volume": -0.1926958267741583,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 2.55
@@ -3007,6 +3864,19 @@
       "prev_close": 11.17
     },
     {
+      "ticker": "PLAS3.SA",
+      "name": "Plascar Participações Industriais S.A.",
+      "last_close": 3.2,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": -0.28888888888888886,
+      "yearly_delta": -0.3587174348697395,
+      "delta_volume": 0,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 3.2
+    },
+    {
       "ticker": "PLPL3.SA",
       "name": "Plano & Plano Desenvolvimento Imobiliário S.A.",
       "last_close": 4.33,
@@ -3014,7 +3884,7 @@
       "daily_delta": -0.009153318077803174,
       "monthly_delta": -0.4627791563275434,
       "yearly_delta": -0.6783060921248143,
-      "delta_volume": -0.6326741631123174,
+      "delta_volume": -0.6322981658382977,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 4.37
@@ -3027,7 +3897,7 @@
       "daily_delta": 0.0,
       "monthly_delta": -0.6842105263157895,
       "yearly_delta": -0.8032786885245902,
-      "delta_volume": -0.5730728985001744,
+      "delta_volume": -0.5727358969044718,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 0.12
@@ -3053,7 +3923,7 @@
       "daily_delta": 0.013745704467353903,
       "monthly_delta": -0.3249427917620137,
       "yearly_delta": -0.45269016697588116,
-      "delta_volume": -0.21377526082486387,
+      "delta_volume": -0.2136488513593231,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 2.91
@@ -3066,7 +3936,7 @@
       "daily_delta": 0.009740259740259605,
       "monthly_delta": -0.3354700854700855,
       "yearly_delta": -0.4514991181657848,
-      "delta_volume": 0.45794699287146234,
+      "delta_volume": 0.4587330626526829,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 3.08
@@ -3085,6 +3955,19 @@
       "prev_close": 3.36
     },
     {
+      "ticker": "PPAR3.SA",
+      "name": "Polpar SA",
+      "last_close": 83.34,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": 0.0,
+      "yearly_delta": 0.1281981860024366,
+      "delta_volume": 0,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 83.34
+    },
+    {
       "ticker": "PRIO3.SA",
       "name": "Prio S.A.",
       "last_close": 56.53,
@@ -3092,7 +3975,7 @@
       "daily_delta": -0.0038766519823788537,
       "monthly_delta": -0.20726405833683914,
       "yearly_delta": 0.3985650667986145,
-      "delta_volume": -0.6368507533546652,
+      "delta_volume": -0.6333915167517062,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 56.75
@@ -3105,7 +3988,7 @@
       "daily_delta": -0.013863216266173817,
       "monthly_delta": -0.48329297820823236,
       "yearly_delta": -0.3441917639827904,
-      "delta_volume": 0.03968562047879298,
+      "delta_volume": 0.04003470350749305,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 10.82
@@ -3118,7 +4001,7 @@
       "daily_delta": 0.006239081607187336,
       "monthly_delta": -0.2205683355886332,
       "yearly_delta": -0.10340226817878584,
-      "delta_volume": -0.2876812378847423,
+      "delta_volume": -0.287638774769266,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 40.07
@@ -3174,6 +4057,19 @@
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 15.68
+    },
+    {
+      "ticker": "RAIZ4.SA",
+      "name": "Raizen SA",
+      "last_close": 12.39,
+      "date": "2026-12-23",
+      "daily_delta": 0.014742014742014753,
+      "monthly_delta": 28.500000000000004,
+      "yearly_delta": 14.296296296296296,
+      "delta_volume": -0.772977141792982,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 12.21
     },
     {
       "ticker": "RANI3.SA",
@@ -3384,6 +4280,19 @@
       "prev_close": 8.75
     },
     {
+      "ticker": "RPAD6.SA",
+      "name": "Alfa Holdings S.A.",
+      "last_close": 7.5,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": 0.0,
+      "yearly_delta": 0.5756302521008405,
+      "delta_volume": 0,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 7.5
+    },
+    {
       "ticker": "RSID3.SA",
       "name": "Rossi Residencial S.A.",
       "last_close": 1.76,
@@ -3443,7 +4352,7 @@
       "daily_delta": -0.0030097817908201208,
       "monthly_delta": -0.05153901216893342,
       "yearly_delta": -0.1790582403965304,
-      "delta_volume": 0.08719403500028755,
+      "delta_volume": 0.08757738973759377,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 13.29
@@ -3566,6 +4475,19 @@
       "prev_close": 5.0
     },
     {
+      "ticker": "SHUL3.SA",
+      "name": "Schulz S.A.",
+      "last_close": 30.0,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": 0.07372942018611295,
+      "yearly_delta": 0.07372942018611295,
+      "delta_volume": 0,
+      "is_liquid": false,
+      "is_ibov": false,
+      "prev_close": 30.0
+    },
+    {
       "ticker": "SHUL4.SA",
       "name": "Schulz S.A.",
       "last_close": 3.95,
@@ -3573,7 +4495,7 @@
       "daily_delta": -0.002525252525252486,
       "monthly_delta": -0.2300194931773879,
       "yearly_delta": -0.1413043478260868,
-      "delta_volume": 0.5531575650589373,
+      "delta_volume": 0.553299925972325,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 3.96
@@ -3599,7 +4521,7 @@
       "daily_delta": 0.010041346721795685,
       "monthly_delta": 0.007660577489687848,
       "yearly_delta": 0.20253164556962022,
-      "delta_volume": -0.6930299598476268,
+      "delta_volume": -0.6910532276330691,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 16.93
@@ -3631,6 +4553,19 @@
       "prev_close": 16.43
     },
     {
+      "ticker": "SNSY3.SA",
+      "name": "Sansuy S.A.",
+      "last_close": 9.89,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": 0.0,
+      "yearly_delta": -0.10172570390554037,
+      "delta_volume": 0,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 9.89
+    },
+    {
       "ticker": "SNSY5.SA",
       "name": "Sansuy S.A.",
       "last_close": 2.16,
@@ -3644,6 +4579,19 @@
       "prev_close": 2.17
     },
     {
+      "ticker": "SNSY6.SA",
+      "name": "Sansuy S.A.",
+      "last_close": 11.51,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": 0.0,
+      "yearly_delta": 0.0,
+      "delta_volume": 0,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 11.51
+    },
+    {
       "ticker": "SOJA3.SA",
       "name": "Boa Safra Sementes S.A.",
       "last_close": 4.17,
@@ -3655,6 +4603,45 @@
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 4.08
+    },
+    {
+      "ticker": "SOND3.SA",
+      "name": "Sondotécnica Engenharia de Solos S.A.",
+      "last_close": 38.66,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": 0.0,
+      "yearly_delta": 0.17471893041628683,
+      "delta_volume": 0,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 38.66
+    },
+    {
+      "ticker": "SOND5.SA",
+      "name": "Sondotécnica Engenharia de Solos S.A.",
+      "last_close": 79.0,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": -0.03658536585365857,
+      "yearly_delta": 0.3371699390656737,
+      "delta_volume": 0,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 79.0
+    },
+    {
+      "ticker": "SOND6.SA",
+      "name": "Sondotécnica Engenharia de Solos S.A.",
+      "last_close": 77.0,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": -0.1444444444444445,
+      "yearly_delta": 0.44845748683220465,
+      "delta_volume": 0,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 77.0
     },
     {
       "ticker": "SUZB3.SA",
@@ -3885,7 +4872,7 @@
       "daily_delta": -0.01032179720704296,
       "monthly_delta": 0.33606557377049184,
       "yearly_delta": 2.671171171171171,
-      "delta_volume": 1.0873386432298817,
+      "delta_volume": 1.0972260368030762,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 16.47
@@ -3928,6 +4915,32 @@
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 20.57
+    },
+    {
+      "ticker": "TXRX3.SA",
+      "name": "Têxtil Renauxview S.A.",
+      "last_close": 6.5,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": -0.2777777777777778,
+      "yearly_delta": -0.34804413239719156,
+      "delta_volume": 0,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 6.5
+    },
+    {
+      "ticker": "TXRX4.SA",
+      "name": "Têxtil Renauxview S.A.",
+      "last_close": 1.75,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": -0.16666666666666674,
+      "yearly_delta": 0.1146496815286624,
+      "delta_volume": 0,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 1.75
     },
     {
       "ticker": "UCAS3.SA",
@@ -4021,6 +5034,19 @@
       "prev_close": 4.56
     },
     {
+      "ticker": "USIM6.SA",
+      "name": "Usinas Siderúrgicas de Minas Gerais S.A.",
+      "last_close": 5.5,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": -0.1486068111455109,
+      "yearly_delta": -0.3125,
+      "delta_volume": 0,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 5.5
+    },
+    {
       "ticker": "VALE3.SA",
       "name": "Vale S.A.",
       "last_close": 55.1,
@@ -4041,7 +5067,7 @@
       "daily_delta": 0.024390243902439046,
       "monthly_delta": -0.540625,
       "yearly_delta": -0.07836990595611282,
-      "delta_volume": -0.22017618661052485,
+      "delta_volume": -0.2201513707211591,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 2.87
@@ -4171,7 +5197,7 @@
       "daily_delta": -0.019607843137254943,
       "monthly_delta": -0.5,
       "yearly_delta": -0.6503496503496503,
-      "delta_volume": -0.738125432755664,
+      "delta_volume": -0.7345020735045578,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 0.51
@@ -4249,10 +5275,23 @@
       "daily_delta": 0.06072106261859589,
       "monthly_delta": -0.19914040114613185,
       "yearly_delta": -0.33452380952380956,
-      "delta_volume": -0.1844620983693831,
+      "delta_volume": -0.1840949456843497,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 5.27
+    },
+    {
+      "ticker": "WLMM3.SA",
+      "name": "WLM Participações e Comércio de Máquinas e Veículos S.A.",
+      "last_close": 16.26,
+      "date": "2026-12-23",
+      "daily_delta": 0.0,
+      "monthly_delta": 0.014348097317529618,
+      "yearly_delta": -0.11534276387377573,
+      "delta_volume": 0,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 16.26
     },
     {
       "ticker": "WLMM4.SA",
@@ -4303,7 +5342,7 @@
       "daily_delta": 0.1867677463818056,
       "monthly_delta": 0.031137724550898138,
       "yearly_delta": 2.743478260869565,
-      "delta_volume": 2.8306362069390936,
+      "delta_volume": 2.8564383832046163,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 14.51
@@ -4370,7 +5409,7 @@
       "daily_delta": -0.11392405063291144,
       "monthly_delta": -0.4945848375451264,
       "yearly_delta": -0.44620253164556967,
-      "delta_volume": 0.4084094465462855,
+      "delta_volume": 0.408624835900236,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 7.9
@@ -4430,6 +5469,19 @@
       "prev_close": 5.0
     },
     {
+      "ticker": "RAIZ4.SA",
+      "name": "Raizen SA",
+      "last_close": 12.39,
+      "date": "2026-12-23",
+      "daily_delta": 0.014742014742014753,
+      "monthly_delta": 28.500000000000004,
+      "yearly_delta": 14.296296296296296,
+      "delta_volume": -0.772977141792982,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 12.21
+    },
+    {
       "ticker": "TCSA3.SA",
       "name": "Tecnisa S.A.",
       "last_close": 5.96,
@@ -4443,43 +5495,30 @@
       "prev_close": 6.07
     },
     {
-      "ticker": "TPIS3.SA",
-      "name": "Triunfo Participações e Investimentos S.A.",
-      "last_close": 16.3,
+      "ticker": "MAPT4.SA",
+      "name": "Cemepe Investimentos S.A.",
+      "last_close": 3.8,
       "date": "2026-12-23",
-      "daily_delta": -0.01032179720704296,
-      "monthly_delta": 0.33606557377049184,
-      "yearly_delta": 2.671171171171171,
-      "delta_volume": 1.0873386432298817,
+      "daily_delta": 0.0,
+      "monthly_delta": 0.8999999999999999,
+      "yearly_delta": 0.08571428571428563,
+      "delta_volume": 0,
       "is_liquid": true,
       "is_ibov": false,
-      "prev_close": 16.47
+      "prev_close": 3.8
     },
     {
-      "ticker": "PCAR3.SA",
-      "name": "Companhia Brasileira De Distribuicao",
-      "last_close": 3.83,
+      "ticker": "CEGR3.SA",
+      "name": "Companhia Distribuidora de Gás do Rio de Janeiro - CEG",
+      "last_close": 95.5,
       "date": "2026-12-23",
-      "daily_delta": 0.002617801047120505,
-      "monthly_delta": 0.25986842105263164,
-      "yearly_delta": 0.018617021276595924,
-      "delta_volume": 0.4529262791840438,
-      "is_liquid": true,
-      "is_ibov": true,
-      "prev_close": 3.82
-    },
-    {
-      "ticker": "EMBJ3.SA",
-      "name": "Embraer S.A.",
-      "last_close": 115.47,
-      "date": "2026-12-23",
-      "daily_delta": 0.03421406180026865,
-      "monthly_delta": 0.2574322116955243,
-      "yearly_delta": 0.29204431017119825,
-      "delta_volume": -0.15631619524962415,
+      "daily_delta": 0.0,
+      "monthly_delta": 0.6754385964912282,
+      "yearly_delta": -0.003547579298831427,
+      "delta_volume": 0,
       "is_liquid": true,
       "is_ibov": false,
-      "prev_close": 111.65
+      "prev_close": 95.5
     }
   ],
   "losers_month": [
@@ -4530,7 +5569,7 @@
       "daily_delta": 0.0,
       "monthly_delta": -0.6842105263157895,
       "yearly_delta": -0.8032786885245902,
-      "delta_volume": -0.5730728985001744,
+      "delta_volume": -0.5727358969044718,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 0.12
@@ -4550,6 +5589,19 @@
     }
   ],
   "gainers_year": [
+    {
+      "ticker": "RAIZ4.SA",
+      "name": "Raizen SA",
+      "last_close": 12.39,
+      "date": "2026-12-23",
+      "daily_delta": 0.014742014742014753,
+      "monthly_delta": 28.500000000000004,
+      "yearly_delta": 14.296296296296296,
+      "delta_volume": -0.772977141792982,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 12.21
+    },
     {
       "ticker": "TCSA3.SA",
       "name": "Tecnisa S.A.",
@@ -4571,7 +5623,7 @@
       "daily_delta": 0.1867677463818056,
       "monthly_delta": 0.031137724550898138,
       "yearly_delta": 2.743478260869565,
-      "delta_volume": 2.8306362069390936,
+      "delta_volume": 2.8564383832046163,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 14.51
@@ -4584,7 +5636,7 @@
       "daily_delta": -0.01032179720704296,
       "monthly_delta": 0.33606557377049184,
       "yearly_delta": 2.671171171171171,
-      "delta_volume": 1.0873386432298817,
+      "delta_volume": 1.0972260368030762,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 16.47
@@ -4601,19 +5653,6 @@
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 2.73
-    },
-    {
-      "ticker": "SEQL3.SA",
-      "name": "Sequoia Logística e Transportes S.A.",
-      "last_close": 4.91,
-      "date": "2026-12-23",
-      "daily_delta": -0.018000000000000016,
-      "monthly_delta": 80.83333333333334,
-      "yearly_delta": 0.8458646616541352,
-      "delta_volume": -0.9994420169798525,
-      "is_liquid": true,
-      "is_ibov": false,
-      "prev_close": 5.0
     }
   ],
   "losers_year": [
@@ -4705,7 +5744,7 @@
       "daily_delta": 0.1867677463818056,
       "monthly_delta": 0.031137724550898138,
       "yearly_delta": 2.743478260869565,
-      "delta_volume": 2.8306362069390936,
+      "delta_volume": 2.8564383832046163,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 14.51
@@ -4772,7 +5811,7 @@
       "daily_delta": -0.11392405063291144,
       "monthly_delta": -0.4945848375451264,
       "yearly_delta": -0.44620253164556967,
-      "delta_volume": 0.4084094465462855,
+      "delta_volume": 0.408624835900236,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 7.9
@@ -4832,6 +5871,19 @@
       "prev_close": 5.0
     },
     {
+      "ticker": "RAIZ4.SA",
+      "name": "Raizen SA",
+      "last_close": 12.39,
+      "date": "2026-12-23",
+      "daily_delta": 0.014742014742014753,
+      "monthly_delta": 28.500000000000004,
+      "yearly_delta": 14.296296296296296,
+      "delta_volume": -0.772977141792982,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 12.21
+    },
+    {
       "ticker": "TCSA3.SA",
       "name": "Tecnisa S.A.",
       "last_close": 5.96,
@@ -4845,43 +5897,30 @@
       "prev_close": 6.07
     },
     {
-      "ticker": "TPIS3.SA",
-      "name": "Triunfo Participações e Investimentos S.A.",
-      "last_close": 16.3,
+      "ticker": "MAPT4.SA",
+      "name": "Cemepe Investimentos S.A.",
+      "last_close": 3.8,
       "date": "2026-12-23",
-      "daily_delta": -0.01032179720704296,
-      "monthly_delta": 0.33606557377049184,
-      "yearly_delta": 2.671171171171171,
-      "delta_volume": 1.0873386432298817,
+      "daily_delta": 0.0,
+      "monthly_delta": 0.8999999999999999,
+      "yearly_delta": 0.08571428571428563,
+      "delta_volume": 0,
       "is_liquid": true,
       "is_ibov": false,
-      "prev_close": 16.47
+      "prev_close": 3.8
     },
     {
-      "ticker": "PCAR3.SA",
-      "name": "Companhia Brasileira De Distribuicao",
-      "last_close": 3.83,
+      "ticker": "CEGR3.SA",
+      "name": "Companhia Distribuidora de Gás do Rio de Janeiro - CEG",
+      "last_close": 95.5,
       "date": "2026-12-23",
-      "daily_delta": 0.002617801047120505,
-      "monthly_delta": 0.25986842105263164,
-      "yearly_delta": 0.018617021276595924,
-      "delta_volume": 0.4529262791840438,
-      "is_liquid": true,
-      "is_ibov": true,
-      "prev_close": 3.82
-    },
-    {
-      "ticker": "EMBJ3.SA",
-      "name": "Embraer S.A.",
-      "last_close": 115.47,
-      "date": "2026-12-23",
-      "daily_delta": 0.03421406180026865,
-      "monthly_delta": 0.2574322116955243,
-      "yearly_delta": 0.29204431017119825,
-      "delta_volume": -0.15631619524962415,
+      "daily_delta": 0.0,
+      "monthly_delta": 0.6754385964912282,
+      "yearly_delta": -0.003547579298831427,
+      "delta_volume": 0,
       "is_liquid": true,
       "is_ibov": false,
-      "prev_close": 111.65
+      "prev_close": 95.5
     }
   ],
   "losers_month_liquid": [
@@ -4932,7 +5971,7 @@
       "daily_delta": 0.0,
       "monthly_delta": -0.6842105263157895,
       "yearly_delta": -0.8032786885245902,
-      "delta_volume": -0.5730728985001744,
+      "delta_volume": -0.5727358969044718,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 0.12
@@ -4952,6 +5991,19 @@
     }
   ],
   "gainers_year_liquid": [
+    {
+      "ticker": "RAIZ4.SA",
+      "name": "Raizen SA",
+      "last_close": 12.39,
+      "date": "2026-12-23",
+      "daily_delta": 0.014742014742014753,
+      "monthly_delta": 28.500000000000004,
+      "yearly_delta": 14.296296296296296,
+      "delta_volume": -0.772977141792982,
+      "is_liquid": true,
+      "is_ibov": false,
+      "prev_close": 12.21
+    },
     {
       "ticker": "TCSA3.SA",
       "name": "Tecnisa S.A.",
@@ -4973,7 +6025,7 @@
       "daily_delta": 0.1867677463818056,
       "monthly_delta": 0.031137724550898138,
       "yearly_delta": 2.743478260869565,
-      "delta_volume": 2.8306362069390936,
+      "delta_volume": 2.8564383832046163,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 14.51
@@ -4986,7 +6038,7 @@
       "daily_delta": -0.01032179720704296,
       "monthly_delta": 0.33606557377049184,
       "yearly_delta": 2.671171171171171,
-      "delta_volume": 1.0873386432298817,
+      "delta_volume": 1.0972260368030762,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 16.47
@@ -5003,19 +6055,6 @@
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 2.73
-    },
-    {
-      "ticker": "SEQL3.SA",
-      "name": "Sequoia Logística e Transportes S.A.",
-      "last_close": 4.91,
-      "date": "2026-12-23",
-      "daily_delta": -0.018000000000000016,
-      "monthly_delta": 80.83333333333334,
-      "yearly_delta": 0.8458646616541352,
-      "delta_volume": -0.9994420169798525,
-      "is_liquid": true,
-      "is_ibov": false,
-      "prev_close": 5.0
     }
   ],
   "losers_year_liquid": [
@@ -5107,7 +6146,7 @@
       "daily_delta": 0.032258064516129226,
       "monthly_delta": -0.31288343558282194,
       "yearly_delta": 0.02166476624857494,
-      "delta_volume": -0.43651036933869336,
+      "delta_volume": -0.4362901618096616,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 8.68
@@ -5174,7 +6213,7 @@
       "daily_delta": -0.03731343283582089,
       "monthly_delta": -0.4096109839816934,
       "yearly_delta": -0.6353356890459364,
-      "delta_volume": 0.07873676568146126,
+      "delta_volume": 0.07924805168078874,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 5.36
@@ -5187,7 +6226,7 @@
       "daily_delta": -0.020454545454545614,
       "monthly_delta": -0.41559322033898305,
       "yearly_delta": -0.3302253302253303,
-      "delta_volume": -0.5011626019289095,
+      "delta_volume": -0.5010681979442522,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 8.8
@@ -5213,7 +6252,7 @@
       "daily_delta": -0.01568825910931171,
       "monthly_delta": -0.128454070201643,
       "yearly_delta": 0.11996161228406899,
-      "delta_volume": 0.218505239661422,
+      "delta_volume": 0.2186040080199907,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 59.28
@@ -5334,7 +6373,7 @@
       "daily_delta": 0.008823529411764675,
       "monthly_delta": -0.48537134283570893,
       "yearly_delta": -0.3167330677290836,
-      "delta_volume": -0.78001928807987,
+      "delta_volume": -0.7799999677995327,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 6.8
@@ -5347,7 +6386,7 @@
       "daily_delta": 0.0033783783783785104,
       "monthly_delta": -0.47985989492119085,
       "yearly_delta": -0.6775244299674268,
-      "delta_volume": -0.45016002786188036,
+      "delta_volume": -0.4500964743027539,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 2.96
@@ -5401,7 +6440,7 @@
       "daily_delta": 0.00588235294117645,
       "monthly_delta": -0.28935064935064936,
       "yearly_delta": 0.43999999999999995,
-      "delta_volume": 0.23916148747392052,
+      "delta_volume": 0.23978623725395232,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 40.8
@@ -5414,7 +6453,7 @@
       "daily_delta": -0.0038766519823788537,
       "monthly_delta": -0.20726405833683914,
       "yearly_delta": 0.3985650667986145,
-      "delta_volume": -0.6368507533546652,
+      "delta_volume": -0.6333915167517062,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 56.75
@@ -5442,7 +6481,7 @@
       "daily_delta": 0.0033783783783785104,
       "monthly_delta": -0.47985989492119085,
       "yearly_delta": -0.6775244299674268,
-      "delta_volume": -0.45016002786188036,
+      "delta_volume": -0.4500964743027539,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 2.96
@@ -5455,7 +6494,7 @@
       "daily_delta": -0.03731343283582089,
       "monthly_delta": -0.4096109839816934,
       "yearly_delta": -0.6353356890459364,
-      "delta_volume": 0.07873676568146126,
+      "delta_volume": 0.07924805168078874,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 5.36
