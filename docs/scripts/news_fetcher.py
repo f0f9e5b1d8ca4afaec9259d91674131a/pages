@@ -63,12 +63,12 @@ def load_tickers():
         try:
             with open(MARKET_SUMMARY_JSON, 'r', encoding='utf-8') as f:
                 summary = json.load(f)
-            tickers.update([a['ticker'] for a in summary.get('gainers_ibov', [])])
-            tickers.update([a['ticker'] for a in summary.get('losers_ibov', [])])
+            tickers.update([a['ticker'] for a in summary.get('gainers', [])])
+            tickers.update([a['ticker'] for a in summary.get('losers', [])])
         except: pass
 
     # 3. Fallback/Priority básicos
-    priority = ["^BVSP", "PETR4.SA", "VALE3.SA", "ITUB4.SA", "BBDC4.SA", "BBAS3.SA", "MGLU3.SA", "ABEV3.SA", "WEGE3.SA"]
+    priority = ["PETR4.SA", "VALE3.SA", "ITUB4.SA", "BBDC4.SA", "BBAS3.SA", "MGLU3.SA", "ABEV3.SA", "WEGE3.SA"]
     tickers.update(priority)
     return list(tickers)
 
@@ -78,18 +78,15 @@ def get_market_movers():
         try:
             with open(MARKET_SUMMARY_JSON, 'r', encoding='utf-8') as f:
                 summary = json.load(f)
-            movers.extend([a['ticker'] for a in summary.get('gainers_ibov', [])])
-            movers.extend([a['ticker'] for a in summary.get('losers_ibov', [])])
+            movers.extend([a['ticker'] for a in summary.get('gainers', [])])
+            movers.extend([a['ticker'] for a in summary.get('losers', [])])
         except: pass
     return movers
 
 def fetch_google_news(ticker):
     """Busca notícias via Google News RSS para o ticker"""
-    if ticker == "^BVSP":
-        query = urllib.parse.quote("IBOV OR IBOVESPA OR BVSP")
-    else:
-        clean_ticker = ticker.replace('.SA', '')
-        query = urllib.parse.quote(f"{clean_ticker}")
+    clean_ticker = ticker.replace('.SA', '')
+    query = urllib.parse.quote(f"{clean_ticker}")
     url = f"https://news.google.com/rss/search?q={query}%20when%3A15d&hl=pt-BR&gl=BR&ceid=BR:pt-419"
 
     news_items = []
@@ -343,31 +340,18 @@ def main():
             google_news = fetch_google_news(ticker)
             combined_news = yahoo_news + google_news
 
-            is_ibov_ticker = (ticker == "^BVSP")
-            cutoff_date = (now - timedelta(days=2)) if is_ibov_ticker else one_week_ago
-
             seen_titles = set()
             valid_news = []
             for item in combined_news:
                 title_norm = item['title'].lower().strip()
                 if title_norm in seen_titles: continue
 
-                if item['date'] and item['date'] >= cutoff_date:
+                if item['date'] and item['date'] >= one_week_ago:
                     valid_news.append(item)
                     seen_titles.add(title_norm)
 
             if not valid_news and combined_news:
-                if is_ibov_ticker:
-                    # Tenta com 7 dias se 2 dias ficou vazio
-                    for item in combined_news:
-                        title_norm = item['title'].lower().strip()
-                        if title_norm in seen_titles: continue
-                        if item['date'] and item['date'] >= one_week_ago:
-                            valid_news.append(item)
-                            seen_titles.add(title_norm)
-
-                if not valid_news:
-                    valid_news = sorted(combined_news, key=lambda x: x['date'] if x['date'] else datetime.min, reverse=True)[:2]
+                valid_news = sorted(combined_news, key=lambda x: x['date'] if x['date'] else datetime.min, reverse=True)[:2]
 
             context = ""
             sources = []
@@ -424,8 +408,8 @@ def main():
         if os.path.exists(MARKET_SUMMARY_JSON):
             with open(MARKET_SUMMARY_JSON, 'r', encoding='utf-8') as f:
                 ms = json.load(f)
-                gainers = [a['ticker'] for a in ms.get('gainers_ibov', [])]
-                losers = [a['ticker'] for a in ms.get('losers_ibov', [])]
+                gainers = [a['ticker'] for a in ms.get('gainers', [])]
+                losers = [a['ticker'] for a in ms.get('losers', [])]
 
         gainers_summaries = [f"{t}: {news_output['assets'][t]['summary']}" for t in gainers if t in news_output["assets"]]
         losers_summaries = [f"{t}: {news_output['assets'][t]['summary']}" for t in losers if t in news_output["assets"]]
@@ -435,12 +419,8 @@ def main():
             i = news_output["ibov"]
             ibov_info = f"O IBOVESPA fechou em {i['last_close']:.0f} pontos, com variação de {i['daily_delta']*100:.2f}% no dia, {i['monthly_delta']*100:.2f}% no mês e {i['yearly_delta']*100:.2f}% no ano.\n"
 
-        ibov_summary = ""
-        if "^BVSP" in news_output["assets"]:
-            ibov_summary = f"Notícias e fatos relevantes do IBOVESPA hoje: {news_output['assets']['^BVSP']['summary']}\n"
-
         prompt = (
-            f"Aja como um analista financeiro sênior. {ibov_info}{ibov_summary}Resuma, em português, o clima do mercado B3 hoje em 3 a 4 frases analíticas e conectadas.\n"
+            f"Aja como um analista financeiro sênior. {ibov_info}Resuma, em português, o clima do mercado B3 hoje em 3 a 4 frases analíticas e conectadas.\n"
             f"Evite apenas listar nomes de empresas, busque explicar a tendência do dia.\n"
         )
         if gainers_summaries:
