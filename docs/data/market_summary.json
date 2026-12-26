@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-25T00:23:12.212829",
+  "last_update": "2026-12-26T00:16:24.860479",
   "date": "2026-12-23",
   "ibov": {
     "ticker": "^BVSP",
@@ -3829,13 +3829,13 @@
       "name": "Empreendimentos Pague Menos S.A.",
       "last_close": 2.4,
       "date": "2026-12-23",
-      "daily_delta": -0.05882352941176472,
+      "daily_delta": -0.04761904761904767,
       "monthly_delta": -0.5714285714285714,
       "yearly_delta": -0.5862068965517242,
-      "delta_volume": -0.1926958267741583,
+      "delta_volume": -0.1942986443025887,
       "is_liquid": true,
       "is_ibov": false,
-      "prev_close": 2.55
+      "prev_close": 2.52
     },
     {
       "ticker": "PINE3.SA",
