@@ -1,0 +1,258 @@
+{
+  "schema_version": "1.0",
+  "report_date": "2026-12-24",
+  "generated_at": "2026-12-24T19:06:51-03:00",
+  "timezone": "America/Sao_Paulo",
+  "language": "pt-BR",
+  "headline": "Véspera de Natal risk-on lá fora: Dow +0,86% e S&P 500 na máxima desde novembro; B3 fechada",
+  "sentiment": "risk_on",
+  "summary": "Risk-on na véspera de Natal, com a B3 fechada: em Nova York, em pregão encurtado até as 13h ET (15h em Brasília), o Dow Jones subiu 0,86% (50.539,15 pontos), o S&P 500 ganhou 0,71% (7.430,93, maior fechamento desde 13 de novembro) e o Nasdaq Composite avançou 0,63% (25.187,15), no primeiro dia da janela do rali do Papai Noel e com a prorrogação por seis meses da trégua comercial EUA–China no pano de fundo. Na Europa, o Stoxx 600 subiu 0,19% (658,29) no 6º dia seguido de alta; na Ásia, o Taiex saltou 2,06% e o Nikkei 225 ganhou 0,70%. O WTI caiu 0,44%, a US$ 80,93, o Brent subiu 0,17%, a US$ 90,80, o ouro avançou 0,78%, a US$ 3.646,70, e o Treasury de 10 anos seguiu em 5,03%.",
+  "indices": [
+    {
+      "id": "ibovespa",
+      "name": "Ibovespa",
+      "region": "brazil",
+      "status": "closed",
+      "close": null,
+      "change_pct": null,
+      "unit": "points"
+    },
+    {
+      "id": "usd_brl",
+      "name": "Dólar comercial",
+      "region": "fx",
+      "status": "closed",
+      "close": null,
+      "change_pct": null,
+      "unit": "BRL"
+    },
+    {
+      "id": "sp500",
+      "name": "S&P 500",
+      "region": "usa",
+      "status": "closed_session",
+      "close": 7430.93,
+      "change_pct": 0.71,
+      "unit": "points"
+    },
+    {
+      "id": "nasdaq_composite",
+      "name": "Nasdaq Composite",
+      "region": "usa",
+      "status": "closed_session",
+      "close": 25187.15,
+      "change_pct": 0.63,
+      "unit": "points"
+    },
+    {
+      "id": "dow_jones",
+      "name": "Dow Jones",
+      "region": "usa",
+      "status": "closed_session",
+      "close": 50539.15,
+      "change_pct": 0.86,
+      "unit": "points"
+    },
+    {
+      "id": "stoxx600",
+      "name": "Stoxx 600",
+      "region": "europe",
+      "status": "closed_session",
+      "close": 658.29,
+      "change_pct": 0.19,
+      "unit": "points"
+    },
+    {
+      "id": "nikkei225",
+      "name": "Nikkei 225",
+      "region": "asia",
+      "status": "closed_session",
+      "close": 60615.39,
+      "change_pct": 0.7,
+      "unit": "points"
+    },
+    {
+      "id": "hang_seng",
+      "name": "Hang Seng",
+      "region": "asia",
+      "status": "closed_session",
+      "close": 22697.41,
+      "change_pct": 0.46,
+      "unit": "points"
+    },
+    {
+      "id": "kospi",
+      "name": "Kospi",
+      "region": "asia",
+      "status": "closed_session",
+      "close": 5246.43,
+      "change_pct": 0.44,
+      "unit": "points"
+    },
+    {
+      "id": "taiex",
+      "name": "Taiex",
+      "region": "asia",
+      "status": "closed_session",
+      "close": 38040.02,
+      "change_pct": 2.06,
+      "unit": "points"
+    },
+    {
+      "id": "shanghai_composite",
+      "name": "Xangai Composto",
+      "region": "asia",
+      "status": "closed_session",
+      "close": 3583.72,
+      "change_pct": 0.14,
+      "unit": "points"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "Nissan",
+      "ticker": "7201.T",
+      "change_pct": 12.8,
+      "detail": "Disparou em Tóquio com relatos de aproximação da Toyota (motores/híbridos) e da Honda (possível aliança de capital)."
+    },
+    {
+      "title": "Imperial Brands",
+      "ticker": "IMB.L",
+      "change_pct": 4.9,
+      "detail": "Maior alta do FTSE 100 após o conselho sinalizar que recomendaria a proposta de £40/ação de Altria e Japan Tobacco."
+    },
+    {
+      "title": "Taiex (Taiwan)",
+      "ticker": "TAIEX",
+      "change_pct": 2.06,
+      "detail": "Melhor bolsa da Ásia, recuperando parte da queda forte da véspera ligada às restrições a chips."
+    },
+    {
+      "title": "Microsoft",
+      "ticker": "MSFT",
+      "change_pct": 1.4,
+      "detail": "Liderou as megacaps em Wall Street, à frente de Alphabet (+1,21%) e Apple (+0,95%)."
+    },
+    {
+      "title": "Petróleo WTI",
+      "ticker": "WTI",
+      "change_pct": -0.44,
+      "detail": "Fechou a US$ 80,93; o Brent subiu 0,17%, a US$ 90,80, após a queda forte da véspera."
+    }
+  ],
+  "sections": {
+    "brazil": {
+      "title": "Brasil",
+      "paragraphs": [
+        "A B3 não teve pregão nesta quinta-feira (24), véspera de Natal, e também fecha na sexta-feira (25); as negociações voltam na segunda-feira (28) e seguem normalmente até 30/12, último pregão do ano. Sem negócios locais, não há fechamento novo do Ibovespa nem do dólar comercial: a referência continua sendo a quarta-feira (23), quando o Ibovespa subiu 0,63%, aos 166.987,43 pontos, e o dólar à vista caiu 0,10%, a R$ 5,6476, na casa de R$ 5,65 também nas cotações no exterior nesta quinta, com volume reduzido.",
+        "A Selic permanece em 13,75% ao ano após a decisão do Copom de 9 de dezembro. No radar para a retomada ficam a formação da equipe econômica de Luiz Carlos Trabuco, futuro ministro da Fazenda, e o IPCA-15 de dezembro, que subiu 0,67% no mês e fechou 2026 em 5,08%, acima do teto da meta de 4,5% — combinação que mantém a cautela sobre os próximos passos da política monetária."
+      ]
+    },
+    "world": {
+      "title": "Mundo",
+      "paragraphs": [
+        "Em Nova York, em sessão encurtada pelo Natal (fechamento às 13h ET, 15h em Brasília) e com volume bem abaixo da média, as bolsas subiram pelo 2º dia seguido: Dow Jones +0,86%, aos 50.539,15 pontos (maior fechamento desde 9 de dezembro), S&P 500 +0,71%, aos 7.430,93 pontos (maior desde 13 de novembro), e Nasdaq Composite +0,63%, aos 25.187,15 pontos (maior desde 12 de novembro). Na semana encurtada, os ganhos foram de 1,95% (Dow), 1,78% (S&P 500) e 1,20% (Nasdaq). O pano de fundo foi a prorrogação por seis meses da trégua comercial entre EUA e China, até 10 de julho de 2027, e o início da janela do chamado rali do Papai Noel (últimos cinco pregões do ano e dois primeiros de janeiro). Perto do fechamento, Trump disse à NBC News que vai sancionar o projeto que restringe o acesso da China a chips avançados de IA, o que tirou fôlego das fabricantes de semicondutores.",
+        "Na Europa, também em pregão curto e com Alemanha, Itália e Suíça fechadas, o Stoxx 600 subiu 0,19%, aos 658,29 pontos, no 6º dia seguido de alta e maior nível desde 16 de novembro, com ganho semanal de cerca de 2,3%. O CAC 40 avançou 0,32%, aos 8.382,20 pontos, e o FTSE 100 ganhou 0,36%, aos 10.946,32 pontos.",
+        "A Ásia fechou majoritariamente em alta, reagindo à trégua EUA–China e à recuperação da tecnologia em Wall Street: Taiex +2,06% (38.040,02), Nikkei 225 +0,70% (60.615,39), Hang Seng +0,46% (22.697,41, pregão encurtado), Kospi +0,44% (5.246,43) e Xangai Composto +0,14% (3.583,72). A exceção foi a Índia, com o Sensex em queda de cerca de 1%."
+      ]
+    },
+    "companies": {
+      "title": "Empresas em destaque",
+      "paragraphs": [
+        "Em Wall Street, as megacaps puxaram os índices: Microsoft +1,40%, Alphabet +1,21%, Apple +0,95%, Meta +0,91%, Nvidia +0,72% (a US$ 141,83) e Amazon +0,35%, enquanto a Tesla recuou 0,13%. Já os chips ficaram para trás com a perspectiva de sanção do projeto de restrições à China: Marvell -2,41%, Intel -1,60%, Micron -1,41% e AMD -1,34%.",
+        "Fora dos EUA, a Nissan disparou 12,8% em Tóquio, maior alta em dois anos, após relatos de que a Toyota ofereceu cooperação em motores e tecnologia híbrida e de que a Honda procurou a montadora para estreitar laços, inclusive com possível aliança de capital; Toyota caiu cerca de 1% e Honda, 2,4%. Em Londres, a Imperial Brands subiu 4,9%, maior alta do FTSE 100 e maior nível desde abril de 2017, depois de o conselho sinalizar que recomendaria a proposta final de £40 por ação de Altria e Japan Tobacco, que avalia a companhia em cerca de £30,2 bilhões; o prazo para oferta firme foi estendido até 15 de janeiro de 2027."
+      ]
+    },
+    "macro": {
+      "title": "Macro e ativos de referência",
+      "paragraphs": [
+        "O petróleo teve dia misto após a queda forte da véspera: o WTI para fevereiro caiu 0,44%, a US$ 80,93, e o Brent para fevereiro subiu 0,17%, a US$ 90,80, com o mercado ainda digerindo a declaração de Trump de que não há plano imediato de ação militar contra o Irã. O ouro para fevereiro avançou 0,78%, a US$ 3.646,70 a onça.",
+        "O índice do dólar (DXY) recuou 0,29%, para a casa de 106, ainda perto de máximas de 21 meses, e o Treasury de 10 anos ficou praticamente estável, em 5,03%, acima de 5% pelo 4º fechamento seguido, após o núcleo do PCE de 3,4% em 12 meses divulgado na véspera manter no radar a possibilidade de nova alta de juros do Fed em janeiro. O VIX caiu para a casa de 14,8."
+      ]
+    }
+  },
+  "outlook": {
+    "summary": "Sexta-feira (25), feriado de Natal, B3 e Nova York fecham. Os dois mercados voltam na segunda-feira (28), com liquidez reduzida de fim de ano — oscilações tendem a ser amplificadas. A B3 negocia normalmente de 28 a 30/12 (último pregão do ano) e não abre em 31/12; Nova York abre em 31/12 em horário normal. Os pontos de atenção são a sanção do projeto americano de chips e eventual resposta da China, o Treasury de 10 anos acima de 5%, o petróleo após a correção da semana e, no Brasil, o Boletim Focus de segunda-feira já incorporando o IPCA-15 de dezembro, além da equipe econômica de Trabuco.",
+    "agenda": [
+      {
+        "date": "2026-12-25",
+        "time_brt": null,
+        "event": "Feriado de Natal: B3 e Nova York fechadas",
+        "region": "brazil"
+      },
+      {
+        "date": "2026-12-28",
+        "time_brt": "08:25",
+        "event": "Boletim Focus (Banco Central), última edição do ano",
+        "region": "brazil"
+      },
+      {
+        "date": "2026-12-28",
+        "time_brt": null,
+        "event": "B3 e Nova York retomam os pregões; datas-com de Bradesco, Localiza e Vivo",
+        "region": "brazil"
+      },
+      {
+        "date": "2026-12-29",
+        "time_brt": "08:00",
+        "event": "IGP-M de dezembro (FGV)",
+        "region": "brazil"
+      },
+      {
+        "date": "2026-12-29",
+        "time_brt": "09:00",
+        "event": "PNAD Contínua — desemprego de novembro (IBGE)",
+        "region": "brazil"
+      },
+      {
+        "date": "2026-12-30",
+        "time_brt": "16:00",
+        "event": "Ata do FOMC (reunião de 8 e 9/12) nos EUA; último pregão do ano na B3",
+        "region": "usa"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Wall Street na véspera de Natal (Reuters)",
+      "url": "https://www.kitco.com/news/off-the-wire/2026-12-24/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains"
+    },
+    {
+      "name": "Fechamento nos EUA, megacaps e projeto de chips",
+      "url": "https://firstfeednews.com/2026/12/24/market-closing-bell-dec-24-2026/"
+    },
+    {
+      "name": "B3 fechada no Natal, dólar e Selic (Times Brasil/CNBC)",
+      "url": "https://timesbrasil.com.br/investimentos/bolsa/b3-fechada-natal-ibovespa-dolar-selic-dezembro-2026/"
+    },
+    {
+      "name": "Europa: Stoxx 600, CAC e mercados fechados (Reuters)",
+      "url": "https://ktwb.com/2026/12/24/european-shares-gain-on-us-china-trade-truce-optimism-lower-oil/"
+    },
+    {
+      "name": "Ásia: Nikkei, Hang Seng, Kospi, Xangai e Taiex",
+      "url": "https://www.themarketdeskasia.com/articles/asia-close-2026-12-24"
+    },
+    {
+      "name": "Nissan, Toyota e Honda (Reuters)",
+      "url": "https://wtbx.com/2026/12/23/honda-has-approached-nissan-on-ties-including-capital-tie-up-nhk-reports/"
+    },
+    {
+      "name": "Imperial Brands: proposta de Altria e Japan Tobacco",
+      "url": "https://www.imperialbrandsplc.com/news/key-announcements/2026/imperial-brands-response-to-statement-from-altria--acting-togeth1"
+    },
+    {
+      "name": "Petróleo WTI/Brent e DXY",
+      "url": "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/12/24/oil-ends-christmas-week-lower-amid"
+    },
+    {
+      "name": "Ouro, DXY e Treasury de 10 anos",
+      "url": "https://globicus.com/daily-markets-2026-12-24/"
+    },
+    {
+      "name": "Agenda de 28/12 a 01/01 (Focus, IGP-M, PNAD, ata do FOMC)",
+      "url": "https://safras.com.br/confira-os-principais-eventos-do-agronegocio-de-28-de-dezembro-a-1o-de-janeiro/"
+    }
+  ],
+  "disclaimer": "Resumo informativo, não recomendação de investimento."
+}
