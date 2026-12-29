@@ -1,15 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://minerativos.com.br</loc>
-    <lastmod>2026-12-27T15:47:07-03:00</lastmod>
+    <loc>https://minerativos.com.br/</loc>
   </url>
   <url>
-    <loc>https://minerativos.com.br</loc>
-    <lastmod>2026-11-07T16:48:36-03:00</lastmod>
+    <loc>https://minerativos.com.br/metodologia.html</loc>
   </url>
   <url>
-    <loc>https://minerativos.com.br</loc>
-    <lastmod>2026-06-11T15:54:51Z</lastmod>
+    <loc>https://minerativos.com.br/resumo_mercado.html</loc>
+  </url>
+  <url>
+    <loc>https://minerativos.com.br/politica-privacidade.html</loc>
+  </url>
+  <url>
+    <loc>https://minerativos.com.br/termos-uso.html</loc>
   </url>
 </urlset>
