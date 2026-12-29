@@ -1,0 +1,258 @@
+{
+  "schema_version": "1.0",
+  "report_date": "2026-12-29",
+  "generated_at": "2026-12-29T18:28:17-03:00",
+  "timezone": "America/Sao_Paulo",
+  "language": "pt-BR",
+  "headline": "Ibovespa sobe 0,73% com Petrobras e bancos; Magalu desaba após negar acordo e Wall Street cai pelo 2º dia",
+  "sentiment": "mixed",
+  "summary": "Sentimento misto no penúltimo pregão de 2026 na B3, em liquidez reduzida: o Ibovespa subiu 0,73%, aos 168.220 pontos (número preliminar de fechamento), sustentado por Petrobras e bancos, mesmo com o Magazine Luiza desabando após negar acordo com a JD.com. O dólar à vista fechou perto da estabilidade, em queda de 0,07%, a R$ 5,6766. Em Nova York, o S&P 500 caiu 0,34% (7.393,40), o Nasdaq Composite recuou 0,61% (24.936,33) e o Dow Jones perdeu 0,05% (50.455,94), pressionados pelos chips e pelos juros longos acima de 5%. Na Europa, o Stoxx 600 avançou 0,07%; na Ásia, os chips se recuperaram e o Taiex subiu 2,39%.",
+  "indices": [
+    {
+      "id": "ibovespa",
+      "name": "Ibovespa",
+      "region": "brazil",
+      "status": "preliminary",
+      "close": 168220,
+      "change_pct": 0.73,
+      "unit": "points"
+    },
+    {
+      "id": "usd_brl",
+      "name": "Dólar comercial",
+      "region": "fx",
+      "status": "closed_session",
+      "close": 5.6766,
+      "change_pct": -0.07,
+      "unit": "BRL"
+    },
+    {
+      "id": "sp500",
+      "name": "S&P 500",
+      "region": "usa",
+      "status": "closed_session",
+      "close": 7393.4,
+      "change_pct": -0.34,
+      "unit": "points"
+    },
+    {
+      "id": "nasdaq_composite",
+      "name": "Nasdaq Composite",
+      "region": "usa",
+      "status": "closed_session",
+      "close": 24936.33,
+      "change_pct": -0.61,
+      "unit": "points"
+    },
+    {
+      "id": "dow_jones",
+      "name": "Dow Jones",
+      "region": "usa",
+      "status": "closed_session",
+      "close": 50455.94,
+      "change_pct": -0.05,
+      "unit": "points"
+    },
+    {
+      "id": "stoxx600",
+      "name": "Stoxx 600",
+      "region": "europe",
+      "status": "closed_session",
+      "close": 662.01,
+      "change_pct": 0.07,
+      "unit": "points"
+    },
+    {
+      "id": "nikkei225",
+      "name": "Nikkei 225",
+      "region": "asia",
+      "status": "closed_session",
+      "close": 60755.81,
+      "change_pct": 1.35,
+      "unit": "points"
+    },
+    {
+      "id": "hang_seng",
+      "name": "Hang Seng",
+      "region": "asia",
+      "status": "closed_session",
+      "close": 22496.09,
+      "change_pct": 0.5,
+      "unit": "points"
+    },
+    {
+      "id": "kospi",
+      "name": "Kospi",
+      "region": "asia",
+      "status": "closed_session",
+      "close": 5238.44,
+      "change_pct": 1.93,
+      "unit": "points"
+    },
+    {
+      "id": "taiex",
+      "name": "Taiex",
+      "region": "asia",
+      "status": "closed_session",
+      "close": 38774.44,
+      "change_pct": 2.39,
+      "unit": "points"
+    },
+    {
+      "id": "shanghai_composite",
+      "name": "Xangai Composto",
+      "region": "asia",
+      "status": "closed_session",
+      "close": 3562.5,
+      "change_pct": 0.25,
+      "unit": "points"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "Magazine Luiza",
+      "ticker": "MGLU3",
+      "change_pct": -18.67,
+      "detail": "Desabou a R$ 8,19 no fim da tarde após negar acordo ou negociação em curso com a chinesa JD.com, revertendo a alta de 12,39% da véspera."
+    },
+    {
+      "title": "Azevedo & Travassos",
+      "ticker": "AZEV3",
+      "change_pct": -27.54,
+      "detail": "Maior queda do pregão, a R$ 10,00 no fim da tarde, um dia após concluir a venda da Verde Ambiental Alagoas."
+    },
+    {
+      "title": "Hapvida",
+      "ticker": "HAPV3",
+      "change_pct": 6.5,
+      "detail": "Entre as maiores altas do Ibovespa, a R$ 5,24, em recuperação após as quedas recentes."
+    },
+    {
+      "title": "Assaí",
+      "ticker": "ASAI3",
+      "change_pct": 4.56,
+      "detail": "Avançou a R$ 10,31 e figurou entre os destaques positivos do pregão."
+    },
+    {
+      "title": "Micron",
+      "ticker": "MU",
+      "change_pct": -4.46,
+      "detail": "Liderou a queda dos chips em Nova York, antes da entrada em vigor da lei americana que restringe chips avançados para a China."
+    }
+  ],
+  "sections": {
+    "brazil": {
+      "title": "Brasil",
+      "paragraphs": [
+        "O Ibovespa subiu 0,73% nesta terça-feira (29), aos 168.220 pontos em número preliminar de fechamento, no penúltimo pregão de 2026 na B3 e em liquidez típica de fim de ano. Petrobras e a maior parte dos bancos sustentaram o índice, segundo a cobertura do pregão, que chegou a avançar mais de 1% durante a tarde antes de devolver parte dos ganhos.",
+        "O dólar à vista fechou perto da estabilidade, em queda de 0,07%, a R$ 5,6766 na venda (Reuters), enquanto no exterior a moeda americana exibiu sinais mistos e os investidores seguiam atentos aos desdobramentos do ataque dos EUA a Cuba na véspera. O dólar futuro para janeiro cedia 0,03%, a R$ 5,6770, no fim da tarde. A Selic segue em 13,75% ao ano.",
+        "Entre as maiores altas, Hapvida (HAPV3) subiu 6,50%, a R$ 5,24, e Assaí (ASAI3) avançou 4,56%, a R$ 10,31, nos números do fim da tarde. Na ponta negativa, Azevedo & Travassos (AZEV3) caiu 27,54%, a R$ 10,00, e Magazine Luiza (MGLU3) desabou 18,67%, a R$ 8,19.",
+        "Nos indicadores do dia, o IGP-M subiu 0,43% em dezembro — acima da mediana de 0,38% esperada — e fechou 2026 com alta acumulada de 6,73% (FGV). A taxa de desemprego caiu para 5,0% no trimestre encerrado em novembro, a menor da série histórica da PNAD Contínua iniciada em 2012, com 103,8 milhões de ocupados e rendimento médio real de R$ 3.843 (IBGE)."
+      ]
+    },
+    "world": {
+      "title": "Mundo",
+      "paragraphs": [
+        "Em Nova York, as bolsas caíram pelo segundo dia seguido: o S&P 500 perdeu 0,34%, a 7.393,40 pontos, o Nasdaq Composite recuou 0,61%, a 24.936,33, e o Dow Jones caiu 0,05%, a 50.455,94. Os chips lideraram as perdas antes da entrada em vigor, em 1º de janeiro, da lei americana que restringe o acesso da China a chips avançados, e os juros longos acima de 5% pressionaram as ações de crescimento. O setor de energia do S&P 500 subiu cerca de 1,3% e limitou as perdas.",
+        "Na Europa, o Stoxx 600 subiu 0,07%, a 662,01 pontos, na oitava alta seguida — a sequência mais longa em 19 meses — com energia e bancos compensando setores defensivos. O DAX avançou 0,15%, a 26.493,64, o FTSE 100 ganhou 0,07%, a 10.945,47, na volta de Londres após o feriado, e o CAC 40 caiu 0,06%, a 8.396,09.",
+        "Na Ásia, os chips se recuperaram da queda da véspera e as bolsas fecharam em alta: o Taiex (Taiwan) subiu 2,39%, a 38.774,44 pontos, a maior alta entre as principais bolsas; o Kospi (Coreia do Sul) avançou 1,93%, a 5.238,44; o Nikkei 225 (Japão) ganhou 1,35%, a 60.755,81; o Hang Seng (Hong Kong) subiu 0,50%, a 22.496,09; e o Xangai Composto avançou 0,25%, a 3.562,50."
+      ]
+    },
+    "companies": {
+      "title": "Empresas em destaque",
+      "paragraphs": [
+        "No Brasil, o Magazine Luiza (MGLU3) foi o destaque negativo: após disparar 12,39% na segunda-feira com relatos de negociação com a JD.com, a varejista negou em comunicado ter celebrado acordo ou ter negociações em curso com a gigante chinesa, e a ação desabou 18,67% no fim da tarde, a R$ 8,19 — abaixo do nível anterior à disparada. A Azevedo & Travassos (AZEV3) caiu 27,54% após concluir a venda da Verde Ambiental Alagoas. Do lado positivo, Hapvida (HAPV3, +6,50%) e Assaí (ASAI3, +4,56%) lideraram as altas, com Petrobras e bancos dando sustentação ao índice.",
+        "Nos EUA, os semicondutores caíram em bloco: Micron perdeu 4,46%, Astera Labs cerca de 5,3%, Intel e AMD em torno de 1,7% a 1,9% e Nvidia 1,25%. Entre as megacaps, Alphabet caiu 1,56%, Meta 0,88%, Microsoft 0,42%, Tesla 0,39% e Apple 0,12%; Amazon ficou estável. A Critical Metals, de terras raras, seguiu em alta forte, de 18,53%, com o temor de retaliação chinesa."
+      ]
+    },
+    "macro": {
+      "title": "Macro e ativos de referência",
+      "paragraphs": [
+        "Os vetores do dia foram a lei americana de restrição de chips para a China, que entra em vigor em 1º de janeiro, os juros longos americanos acima de 5% e o pano de fundo geopolítico após o ataque dos EUA a Cuba, sem retaliação até o fechamento. O leilão de Treasuries de 7 anos saiu a 4,985%, com demanda fraca, e o Treasury de 10 anos subiu para cerca de 5,06% ao ano, ante 5,03%–5,04% na véspera.",
+        "O petróleo caiu apesar das tensões no Estreito de Ormuz: o Brent recuou cerca de 1%, para perto de US$ 87,15 o barril, e o WTI perdeu 1,41%, a US$ 78,76. O ouro caiu 1,33%, para cerca de US$ 3.555 a onça, com o índice DXY em alta de cerca de 0,3% durante a tarde, perto de 106,7 pontos. No Brasil, desemprego recorde de baixa (5,0%) e IGP-M de 6,73% em 2026 reforçam um mercado de trabalho aquecido, variável acompanhada de perto pelo Banco Central."
+      ]
+    }
+  },
+  "outlook": {
+    "summary": "Quarta-feira (30) é o último pregão de 2026 na B3, ainda com liquidez reduzida: saem as estatísticas fiscais de novembro do Banco Central (8h30) e o Novo Caged de novembro à tarde, e às 16h em Brasília o Fed divulga a ata da reunião de 8 e 9 de dezembro, que elevou os juros americanos para 4%–4,25% e sinalizou possíveis novas altas em 2027. A B3 fecha em 31/12 e 01/01 e só reabre em 04/01/2027; Nova York abre em 31/12 em horário normal e fecha em 01/01. Os riscos são uma escalada em torno de Cuba, retaliação da China à lei de chips que entra em vigor em 01/01 e oscilações amplificadas pela baixa liquidez.",
+    "agenda": [
+      {
+        "date": "2026-12-30",
+        "time_brt": "08:30",
+        "event": "Estatísticas fiscais de novembro (Banco Central) — dívida bruta e resultado do setor público",
+        "region": "brazil"
+      },
+      {
+        "date": "2026-12-30",
+        "time_brt": "14:30",
+        "event": "Novo Caged de novembro — saldo de empregos formais (Ministério do Trabalho)",
+        "region": "brazil"
+      },
+      {
+        "date": "2026-12-30",
+        "time_brt": "16:00",
+        "event": "Ata do FOMC (reunião de 8 e 9/12); último pregão do ano na B3",
+        "region": "usa"
+      },
+      {
+        "date": "2026-12-31",
+        "time_brt": null,
+        "event": "B3 fechada; Nova York aberta em horário normal",
+        "region": "brazil"
+      },
+      {
+        "date": "2027-01-01",
+        "time_brt": null,
+        "event": "Feriado de Ano-Novo: B3 e Nova York fechadas; lei americana de chips entra em vigor",
+        "region": "usa"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Ibovespa preliminar de fechamento e dólar (Financial News/Yahoo Finance)",
+      "url": "https://financialnews.com.br/indicadores"
+    },
+    {
+      "name": "Dólar à vista fecha em baixa de 0,07%, a R$ 5,6766 (Reuters)",
+      "url": "https://www.noticiasagricolas.com.br/noticias/politica-economia/433676-dolar-a-vista-fecha-em-baixa-de-007-a-r56766-na-venda.html"
+    },
+    {
+      "name": "Ibovespa sobe puxado por Petrobras e bancos; Magalu lidera quedas",
+      "url": "https://mai.adv.br/2026/12/29/ibovespa-sobe-puxado-por-petrobras-bancos-dolar-fica-estavel/"
+    },
+    {
+      "name": "AZEV3 -27,5%, MGLU3 -18,7%, HAPV3 e ASAI3 entre as altas (Visno Invest)",
+      "url": "https://visnoinvest.com/news/17402/azev3-falls-27-5-and-gfsa3-rises-10-in-this-session-ibovespa-up-0-9"
+    },
+    {
+      "name": "Magazine Luiza cai após negar negociação com JD.com",
+      "url": "https://revistabusiness.com.br/2026/12/29/magazine-luiza-cai-quase-12-na-bolsa-apos-negar-venda-de-fatia-a-gigante-chinesa-jd-com/"
+    },
+    {
+      "name": "Desemprego cai a 5% e IGP-M fecha 2026 em 6,73%",
+      "url": "https://marcasemercados.com.br/desemprego-5-igp-m-fecha-2026-673/"
+    },
+    {
+      "name": "Wall Street cai pelo 2º dia; Nasdaq -0,61% e chips em queda",
+      "url": "https://jbiznews.com/chip-stocks-drag-nasdaq-lower-second-straight-day/"
+    },
+    {
+      "name": "Fechamento em Nova York: Dow -0,05%, S&P 500 -0,34%, Nasdaq -0,61%",
+      "url": "https://coincamps.ai/flash/t151650"
+    },
+    {
+      "name": "Stoxx 600 fecha em alta de 0,07%, a 662,01 (Reuters/Dow Jones)",
+      "url": "https://www.morningstar.com/news/dow-jones/202612293227/stoxx-europe-600-index-ends-007-higher-at-66201-data-talk"
+    },
+    {
+      "name": "Ásia fecha em alta: Taiex +2,39%, Kospi +1,93%, Nikkei +1,35%",
+      "url": "https://myvelvette.online/blog/global-stocks-asia-chip-rebound-december-2026"
+    },
+    {
+      "name": "Agenda econômica da semana: Caged e ata do Fed encerram 2026",
+      "url": "https://gazetamercantil.com/agenda-economica-semana-28-dezembro-2026"
+    }
+  ],
+  "disclaimer": "Resumo informativo sobre o fechamento dos mercados, com base em fontes públicas citadas. Não é recomendação de investimento."
+}
