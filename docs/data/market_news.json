@@ -1,26 +1,16 @@
 {
-  "last_update": "2026-12-26T00:20:27.042881",
+  "last_update": "2026-12-29T03:08:31.112609",
   "market_last_date": "2026-12-23",
   "market_summary": "O mercado brasileiro segue atento ao cenário fiscal e movimentações de commodities.",
-  "ibov": {
-    "ticker": "^BVSP",
-    "name": "IBOVESPA",
-    "last_close": 166987.0,
-    "date": "2026-12-23",
-    "daily_delta": 0.00627918888788459,
-    "monthly_delta": -0.19132666650524222,
-    "yearly_delta": 0.04070274717056388,
-    "delta_volume": -0.40372400886435134,
-    "is_liquid": true,
-    "is_ibov": false,
-    "prev_close": 165945.0
-  },
+  "ibov": null,
   "assets": {
     "ESTR4.SA": {
-      "summary": "Sem notícias recentes de impacto encontradas nos principais canais financeiros.",
-      "period": "",
-      "sources": [],
-      "updated_at": "2026-12-26T00:20:27.632312",
+      "summary": "A movimentação recente em torno de ESTR4 reflete um cenário de extrema volatilidade e baixa liquidez, característico de small caps em processos de reestruturação operacional e societária. O foco do mercado tem sido direcionado à capacidade da companhia de manter sua relevância comercial e reequilibrar sua estrutura de capital frente a desafios financeiros persistentes. Esse ambiente gera um sentimento predominantemente cauteloso e neutro, uma vez que os investidores aguardam sinais claros de sustentabilidade na geração de caixa antes de assumirem posições de longo prazo. Como principais pontos de atenção, destacam-se a execução do plano de negócios e a sensibilidade do ativo a qualquer oscilação macroeconômica que possa pressionar ainda mais suas margens.",
+      "period": "Em 23/12/2026",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBTTV9oR01SUzJ3bHo2eHYwQWtXaVp4b25SWnpJZVo4eEpEQXNWbU1VdzNIcHVWNWRFeXZnOXNIN1RaS29EeUowR2Zla0dLWFQwYTlXNUJqWGM?oc=5"
+      ],
+      "updated_at": "2026-12-29T03:08:35.882846",
       "is_outdated": false,
       "last_close": 1.79,
       "daily_delta": 0.19333333333333336,
@@ -29,15 +19,14 @@
       "price_date": "2026-12-23"
     },
     "AZEV3.SA": {
-      "summary": "As recentes negociações envolvendo as ações ordinárias da Azevedo & Travassos (AZEV3) revelam uma volatilidade agressiva e um forte viés de alta, com sequências de valorizações expressivas (superiores a 10% e chegando a 21,6%) em pregões onde o Ibovespa apresentou desempenhos mistos. Esse comportamento atípico sugere a atuação forte de fluxo especulativo de curto prazo, possivelmente impulsionado por reestruturações societárias, expectativas de novos contratos na área de infraestrutura e óleo e gás, ou menor liquidez do papel. O contraste entre a euforia compradora no ativo e a indecisão do índice de referência indica um descolamento fundamentalista temporário, típico de small caps em momentos de especulação tática. O sentimento predominante do mercado é altamente otimista no intraday, mas exige cautela redobrada dos investidores devido ao risco elevado de correções abruptas (reversão à média) e à ausência de garantias de sustentabilidade nesses patamares sem novos fatos relevantes operacionais.",
-      "period": "De 21/12/2026 a 23/12/2026",
+      "summary": "A conclusão da venda da Verde Ambiental Alagoas, combinada com o encerramento do prazo para a alienação da Jacundá Ambiental, evidencia um movimento estratégico da Azevedo & Travassos (AZEV3) focado na desinvestimento de ativos não essenciais e na otimização da sua estrutura de capital. Essa reciclagem de portfólio sugere uma busca por maior liquidação de obrigações financeiras e foco na desalavancagem, o que altera diretamente o perfil de risco da companhia. O sentimento do mercado tende a ser moderadamente otimista, visto que a reciclagem de ativos destrava valor contábil e melhora a eficiência operacional, embora o sucesso dessa reestruturação dependa da destinação dada aos recursos obtidos. Como ponto de atenção, os investidores devem monitorar se a saída desses ativos compromete a geração futura de caixa ou se representa uma guinada saudável para o core business da empresa.",
+      "period": "De 23/12/2026 a 28/12/2026",
       "sources": [
-        "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA0clUzVjRzZU9FSDUwUGlDei1wWWxfNkJ6bXp6QzdqdEcyWThlOU4zWG1pZ2locTRJTTZTa3gxRVRQaDRnbDVpOFRmUHFhSE5iN1VxbDQ4S2k?oc=5",
-        "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTnZIVkNuSWk2OEEtN0s0UE9mTndDQzFOb1I5aTRUMDhrNXBPNGd0SWZYbFJyeTdBN1l2QnktM1p0ZFIwNWVyckNYLWFpaDFzN09rMGMzdXp4cUl2cVB6WmR3Si1IQXFGYTdKZ0VvSWxFdkhxZzNUTVluemdvOHpmOWxnYmFtd2FOaTh1cW11SmQtRGpIazg3eTlLVQ?oc=5",
-        "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdVpMMTE3T1Z3a24yUUtPeW1zMzM5emFmdFJfV0JvRU5rbzZiVGxPeXVtd2k4NDluWHdRVzk1NTZtWGV5X2F3ZVNOS0J4d0MtR2ZQS25TS3FoUjNib2N2ZVF6NHl4cVhBa1RGYmNQczRZc0dPRDhaekRIQkVOSDB5SFJxVVFOVTZEckhXU1Z2VlVZRFNjRlgw?oc=5",
-        "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTmhjTFlWb2hfMHBoclhkdnJLZnVoWkc2dEg3RnFMTFE2bFVUakRIUUVneVktRzJydll2V1ZsMTV3bjFqWnlXcjcyZ05FVXVvQmpDSHR1dkJWUHNnS3hiNEpiVThxa1ZwdTZucUNoanc4VG9iVTBJVENCUktGS2trWE5oOTFJeWFIQWMxTV9tY1Zza1VtY0c2clNjcw?oc=5"
+        "https://news.google.com/rss/articles/CBMipAFBVV95cUxQemM5WWVOSlVKNm9RQjAwSk0wS1R0Qy1OUVNLem85ck9WbXpWOUhNUk5nSDdHa0RMNE9PMEh4Y3BZSmZ1b2dqOXYtc3R5NkZyTFlIaFhRVmZtMzR4dFRIMllhOTNlT0NXdEsyOEJxMVpWTlc0djAtWk9zVkxZdzlla0dnbjhFVjl5NE5GQlJHclc1WTlnYUc0a2YzZ1RrcjhHYWVFWg?oc=5",
+        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUjhOdmtXazBPXzYwQlpwTFRJLXpkMkROMDhGNmJlNlpmS3dzU3ktY0xzQklmbEJETHo4eS1wRlNNcXo1M1EtV1cxcUdHUGxhd2RNRm5kVVAxaGp2ekUtYkNwS3hfMC1zbGxKYnc2d2RzRVZwYUFqMHlrTUJoTVBQbzNybVN4aE9oWW9sR2VKSnZ6Sm52RVhjMERGNzQ5WnQ4LWNqN1NPdUo?oc=5",
+        "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA0clUzVjRzZU9FSDUwUGlDei1wWWxfNkJ6bXp6QzdqdEcyWThlOU4zWG1pZ2locTRJTTZTa3gxRVRQaDRnbDVpOFRmUHFhSE5iN1VxbDQ4S2k?oc=5"
       ],
-      "updated_at": "2026-12-26T00:20:38.825893",
+      "updated_at": "2026-12-29T03:08:46.186188",
       "is_outdated": false,
       "last_close": 17.22,
       "daily_delta": 0.1867677463818056,
@@ -46,12 +35,14 @@
       "price_date": "2026-12-23"
     },
     "JFEN3.SA": {
-      "summary": "As movimentações recentes envolvendo a João Fortes Engenharia (JFEN3) na B3 refletem um cenário crônico de estresse financeiro e reestruturação complexa, típico de empresas do setor imobiliário com alta alavancagem e problemas de liquidez. O noticiário indica que a companhia segue atolada em discussões sobre suas dívidas, recuperação judicial e na tentativa de equacionar passivos com credores, o que pressiona severamente a operação e o valor dos ativos. O sentimento predominante do mercado é fortemente pessimista, impulsionado pela incerteza quanto à sobrevivência a longo prazo da empresa, pela diluição potencial dos acionistas e pela baixa visibilidade na entrega de empreendimentos. Investidores devem manter extrema cautela, pois o papel apresenta volatilidade especulativa extrema e risco elevado de deslistagem ou insolvência operacional.",
-      "period": "Em 23/12/2026",
+      "summary": "A movimentação recente do setor de Bens Industriais na B3, com alta de 6,2%, contrasta com a ausência de novos catalisadores operacionais relevantes para a João Fortes (JFEN3), mantendo o foco do mercado em seus fundamentos frágeis e na baixa liquidez do papel. Indicadores e cotações da construtora refletem um cenário de estagnação, agravado por um histórico de reestruturação financeira que limita o apetite dos investidores institucionais. O sentimento predominante no mercado é neutro com viés cauteloso, visto que a ausência de balanços sólidos e de novas perspectivas de crescimento impede uma reprecificação consistente da ação. Como ponto de atenção, os investidores devem monitorar a volatilidade típica de small caps em recuperação judicial e a desconexão entre o desempenho da JFEN3 e os índices gerais do setor industrial.",
+      "period": "De 23/12/2026 a 27/12/2026",
       "sources": [
-        "https://news.google.com/rss/articles/CBMidkFVX3lxTE9laktuN2lIZWhMXzFBV2c1V2VsS044NHFPV1REMjA5WWpmWTFnSGtBZkZLV05wWTZ5OGFPUGNUcDJ2Q3JrTk1ZMjMxR0hwN05Fbm1ER1AyZTh6Q0VicmlLZi1Dc2lXME1hNzRPN0N0aFFLcWRYbGc?oc=5"
+        "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSjNRZHEzWm5QbUpYUGJsbXdaUmRJY1BrQXZyRHdsaXlyV25YNU42OXNreHk4eTlaTHBGR05CWXZXXzU4d0c0N25jN3ZraEs1alp5bUlRX2lhWUFRb3JVQVpwUmZzbHYwRmZxd1FpTFZrSEhRZk9PRXFWMW90RHpkUHZ0YkQyZV9MOXJfLW1ud21rT3dNUlQwWThFZXU1OHVpM29FbHF4RWwzclUtbzVxNkRNSHZYQQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA1UWE4ZGFIZUl1YzFjUDh3ckNjY1hTekcyZjAxY1dFbWlIRlctcnBwY3VROWtNWFgwN3BMd0FubzZDaENDNEhhQUhCUXVjdGxfOC1GOXNSaUw?oc=5",
+        "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1WUWFFYWkyM2diMzdtNnZxTjc4SGtyaFU0X0JLTENYRS1DcURzNFZvNnBrTmlza05nWUwwUlhwZWN6Tlh5eTdkQmNVem9pcU5D?oc=5"
       ],
-      "updated_at": "2026-12-26T00:20:45.871263",
+      "updated_at": "2026-12-29T03:08:52.315836",
       "is_outdated": false,
       "last_close": 3.1,
       "daily_delta": 0.1355311355311355,
@@ -60,15 +51,15 @@
       "price_date": "2026-12-23"
     },
     "ETER3.SA": {
-      "summary": "As ações da Eternit (ETER3) registraram uma expressiva valorização de 11,9% em uma sessão recente, descolando-se parcialmente do desempenho marginalmente positivo do Ibovespa e demonstrando um forte momento comprador no papel. Esse movimento de alta acentuada sugere uma reprecificação de curto prazo ou a entrada de fluxo comprador específico na tese da companhia, potencialmente associado a ajustes de posições ou especulação sobre os fundamentos do setor de materiais de construção. O sentimento predominante do mercado no pregão analisado é nitidamente otimista, refletindo o apetite pelo risco em ativos de menor capitalização quando encontram suporte técnico ou notícias corporativas favoráveis. Como ponto de atenção, investidores devem monitorar a sustentabilidade desse volume comprador, visto que altas expressivas em small caps frequentemente vêm acompanhadas de alta volatilidade e realização de lucros subsequente.",
+      "summary": "As ações da Eternit (ETER3) registraram uma expressiva alta de 11,9% em recente sessão, descolando-se positivamente do desempenho moderado do Ibovespa e demonstrando um momento de forte apetite ao risco por parte dos investidores em relação ao papel. Esse movimento de valorização sugere uma reação a fluxos específicos de compra ou expectativas de reavaliação fundamentalista da companhia, embora o noticiário macroeconômico geral permaneça volátil com oscilações em outros ativos da bolsa. O sentimento atual do mercado para ETER3 é nitidamente otimista no curto prazo, impulsionado pelo momentum comprador que superou a média do mercado acionário brasileiro. Contudo, investidores devem monitorar a sustentabilidade desse volume de alta, visto que picos repentinos sem novos fatos relevantes divulgados podem anteceder movimentos de realização de lucros.",
       "period": "Em 23/12/2026",
       "sources": [
-        "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9TVjJTeDYxU1hrZ0NGOXJHOXhIUzhaNGtLckRpeFJCWmEyeHlWSFZiZ2JHS1c2NWtsaXN3ZktHVzU5NDdWQUkyVGNtSmJoLTRWaS1qb3ZkQ004Z1JGcWZqT1h3?oc=5",
+        "https://news.google.com/rss/articles/CBMizgFBVV95cUxNeElveGVDTFNoOGMtZGNjZExkZG5BemtpWVZ1TDhfMWtPMVdDUkE4d0c4MDlPUm02SnI1TGluaHhNVHpJdk9JQTY1QzNQWVpQbzJfUmdOUElzT3NjNVhZbl9Ob1lmN19WbVBzaDBIX2pRSzNmNHh5eTlOQXhOaTZteno2akhxNGN2SEdZcGd4N09SektfczdlZXFMblVnenNjZVEwLWFDWUxyWWwwb091SGUzdy1rRnpnUFp2ZEhLN3U1SEJySU81TXBQMjB1Zw?oc=5",
         "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeldqYVFxTUJTbWpYZElIMXFvNkRueUlOcmRFZXRxMHd2TzJjUlRQUEdvYXRJZkZVZjRFNnlyVUlFRkJUUURERy14Q3hPbmYyMEQzMUNReFdaRlZUcnEza1pSNUZRU1hlcXRNUElsU1lvTTFXWWx0dVlNX1hoOUdHbERKTkk3WE5lbWRQamwwajQzYjljNEE?oc=5",
         "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeDFpWjdzSmtjMEdRRldyenZLUldHRVY4SmNrRWE5NEZ2Q2xlTXNQNDQ0LWI2djQtajRRT05ybEN3anJWMElyd3JGamF5NUZndXNJU1FmTG1iRkpMVjF0VmVtLWtSemF4a2w4dHlqdVlNa1daTWc4YU0tUWYxckR6WWhXM3lia2htbW9MTTlkRElka085VWxvUk9ISmg?oc=5",
         "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRW1acC0zZTdWTlpCU0R6M2x3VXBoVWdvbnhtVjhUZFpVeXhUYklBUjJ4dkFwaGo4LTNyd3VmNnc1ck5kVGg4NzM0blBsQjBWa3RFb2N6Ykw2QW5NdzJVOV9qZjRVbC1yV3lWX2VKdFZPZVZmWGFLa3RnTVIybWNneVZLVmtlb0ZQZFc2M2JoS21HTnJULWhxZEt6TQ?oc=5"
       ],
-      "updated_at": "2026-12-26T00:20:51.847754",
+      "updated_at": "2026-12-29T03:09:01.989626",
       "is_outdated": false,
       "last_close": 3.86,
       "daily_delta": 0.11884057971014483,
@@ -80,7 +71,7 @@
       "summary": "Sem notícias recentes de impacto encontradas nos principais canais financeiros.",
       "period": "",
       "sources": [],
-      "updated_at": "2026-12-26T00:20:53.601400",
+      "updated_at": "2026-12-29T03:09:03.848919",
       "is_outdated": false,
       "last_close": 3.24,
       "daily_delta": 0.11340206185567014,
@@ -89,13 +80,13 @@
       "price_date": "2026-12-23"
     },
     "OSXB3.SA": {
-      "summary": "A saída da OSX Brasil (OSXB3) da B3, programada para 29 de dezembro sem a realização de uma Oferta Pública de Aquisição (OPA), representa um marco crítico e definitivo para a liquidez e a governança do papel. A ausência de OPA deixa os acionistas minoritários em uma situação de extrema vulnerabilidade, pois passarão a deter ações de uma companhia fechada, sem mercado secundário regulado para negociação e com visibilidade operacional severamente reduzida. Esse cenário reflete o desfecho de um longo processo de deterioração financeira e patrimonial da empresa, que não conseguiu preservar seu valor para o mercado de capitais. O sentimento predominante do mercado é de extremo pessimismo, visto que a deslistagem forçada sem compensação financeira justa elimina qualquer perspectiva de recuperação de capital a curto ou médio prazo para os investidores remanescentes.",
-      "period": "De 19/12/2026 a 23/12/2026",
+      "summary": "A exclusão definitiva da OSX Brasil (OSXB3) da B3, ocorrida nesta terça-feira (29), marca o desfecho crítico de um longo processo de deterioração regulatória e operacional da companhia naval. Esta saída da bolsa corrobora o sentimento extremamente pessimista do mercado em relação ao ativo, refletindo a incapacidade crônica da empresa em atender às exigências de governança e sustentabilidade financeira da bolsa brasileira. Para o investidor, o evento consolida a iliquidez total do papel e a perda de valor residual, simbolizando o fim da linha para uma das ex-estrelas do antigo \"grupo Eike Batista\" no mercado de capitais.",
+      "period": "De 23/12/2026 a 28/12/2026",
       "sources": [
-        "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5WbzF5VG1XbGZOdk11X0pRZ3FaemdBS2FMazdNZ2l4S2hPakxVZHZXcnBTWDg1WTV4VV8yMmNVazZYdTRsM1JjZW5Tb0NmZzB4blN4R2hmYjQ?oc=5",
-        "https://news.google.com/rss/articles/CBMic0FVX3lxTFBFbkhZMk5oU3A2ekxfa1hrVENsSFktVnJpbmtVQTQ3YXVuMTM1VUtYUGVQWjJJT1hlNHE5Mlp5U0JobC14d3Z4U0JmT3RYSlFpaHM5WXRGeFFwX1o1YW9oQzFldFFPUy1penpvendlX05jTG8?oc=5"
+        "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOTBuX1JKbkdxSHV1QmlSOS13YUxrQzFKVkRhSTNhMVJUUXQ5X19qZkp4cVN0QlVyQVE1ZVg1dENVdm9DYTNqZ25UcmVwdk5oWUh3YXJDRW85YjQ4QlpiYlZLMjJKVEhQMkdGV2dRT0JPV2wzWWJFVTJpNDR4ZzUxQ1RvODlfTG5BOGY1NWdrbVZvb21PbDBrbk4xc2xOVVJsLUhKeXB3VFBmYjU3d19SOW1QWWIyRUFpeGMyTA?oc=5",
+        "https://news.google.com/rss/articles/CBMiakFVX3lxTE9JTFZRVDhUV2N0emVLeVhLMkVSWll0WndQT21yTmpYTWRyOGZ1b0RKUHFUanJzYk5mOFJfZWRUZ2E4dmF5dXZ5WEt0ZVNnYm82V0lVRVB0UFI0U0t3ckNzY0MwNzlCdWtURmc?oc=5"
       ],
-      "updated_at": "2026-12-26T00:21:05.557896",
+      "updated_at": "2026-12-29T03:09:11.999874",
       "is_outdated": false,
       "last_close": 0.28,
       "daily_delta": -0.4285714285714285,
@@ -104,14 +95,14 @@
       "price_date": "2026-12-23"
     },
     "CEAB3.SA": {
-      "summary": "A C&A (CEAB3) anunciou a distribuição de R$ 252 milhões em Juros Sobre o Capital Próprio (JCP), um montante expressivo que evidencia a geração de caixa e a disciplina financeira da companhia em um cenário macroeconômico ainda desafiador para o varejo de vestuário. Esse pagamento substancial funciona como um catalisador de curto prazo para o papel, atraindo investidores focados em proventos e reforçando a confiança na recuperação operacional da empresa. O sentimento do mercado é majoritariamente otimista, pois a alocação de capital via JCP demonstra que a diretoria enxerga solidez no balanço, embora os investidores devam monitorar se essa rentabilidade será sustentável nos próximos trimestres sem comprometer os investimentos em expansão e omnicanalidade.",
-      "period": "Em 18/12/2026",
+      "summary": "O debate recente sobre o risco relativo entre LREN3 e CEAB3 evidencia a cautela do mercado em relação à volatilidade do setor de vestuário e à sensibilidade da C&A aos ciclos macroeconômicos de juros e inflação. Em contrapartida, a discussão sobre a atratividade dos dividendos da CEAB3 sinaliza uma tentativa de reposicionar a tese de investimento para além do crescimento focado no consumo, embora o histórico de distribuição de proventos da companhia exija cautela por parte do investidor de longo prazo. Como esses temas coexistem, o principal ponto de atenção reside na capacidade da empresa de manter margens saudáveis e geração de caixa operacional robusta para justificar sua tese de valor, num ambiente onde o varejo discute se o rendimento de dividendos ainda é um fator decisivo frente aos riscos operacionais. O sentimento predominante no mercado é neutro com viés de vigilância, refletindo o ceticismo quanto à resiliência do modelo de negócios da companhia em um cenário de custos financeiros ainda elevados.",
+      "period": "De 22/12/2026 a 23/12/2026",
       "sources": [
-        "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE51YXd2VGZwWVJtSmxZcVN3QVZjUDNQYWdXblRvM2lXakg2Sm5HcjVoSE5uWVJHY0U2YzhadlYxUmVHb2l2emtsMmQ4X1NyNHF4ZlFoYzFibzZ6UV9VOGR2X3hXR2pRamvSAWxBVV95cUxQdXV4aHRpa2lvc3hTVk5Scm9NWGp1dTZyLTZLb0dScGZWeFdxb1NBUXU3NkhCZ3NLd2FhYUdVYnVub1piTlJFQV9IUmdheFZFQk5CXzZTN2cxNE4wd292Z1BpbGFVUWNYLVBkWEw?oc=5",
-        "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWU1jeXFBa3BmUWhEWDdVWHdidHYxeXZ0VENCOHVVR1FuRlNnVkpvSWl1QXpyVXpqVG1Cd2F2TDBscE9xZkNFeDBWNk85QmVENVpKRTZHSkZGdDRKN25oQlkzenozekU4dFM5N1A2TUl5RWNmem9pWjR4aEVvSldNMmJoSy1EZFExdFJaUWVyOXlrV284Z2NWMWhzaHNSYmdxOUF6TNIBqgFBVV95cUxNUlhXMTF2a1dsLXBhMFgtU05iZjk0MVFRR0c5M0tCYlp3QXJDd19aN25qUFZJYWhhOTFvSGh6b29MZ0ZXeGs5bS1ybTljTVJPUi1ZRFhnYXZnWmZoYktGejJMMUcxX2VhUzNRaHZqa3otRy1PRTFDMzhQMHQ5OEtoZjNLeDI1MW4yTWFPSU5WdU1hWUg1OW9NbXlPZUhpNDBBNlpPV1lzSXBIQQ?oc=5"
+        "https://news.google.com/rss/articles/CBMie0FVX3lxTE1URlZXejkxT25IVmc1RllTWHNDN19tNGtoUFJhUkZUb1c5QWl2ZUNLZzB1ZnVOTWZrT2VSVEE1ampCQ2xQcnVLem5ONFFTd1NuSnRPaDd0ZDNCdExOWDUtTERfR3p2bmNYdnJ4cTRwaFB1UDVTLXdGWFptRQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaU9KYVBfeWZIelc2Y1pFZ29LUXZXSlVDVXFGd0pvOGs2T0R6aU45ZWpRVEI4UnRVYkp0MEQ1RnNMMlR6SUtOTHlRMVF3X0ttc0R6MWg1RWJkaGphTHhzNVN0YzBWUkdoQjJ6UVZyS2U1ODFjRnNOT1QwUXlFUUVpdkdSU2tlTVMtYTdyYlkxbkJtQUYyemRWenk0ZmN2V2dxbmdoMzNvRWlFTGM?oc=5"
       ],
-      "updated_at": "2026-12-26T00:21:15.042495",
-      "is_outdated": true,
+      "updated_at": "2026-12-29T03:09:23.530544",
+      "is_outdated": false,
       "last_close": 7.0,
       "daily_delta": -0.11392405063291144,
       "monthly_delta": -0.4945848375451264,
@@ -119,14 +110,14 @@
       "price_date": "2026-12-23"
     },
     "PDGR3.SA": {
-      "summary": "As negociações recentes de PDGR3 (PDG Realty) revelam uma volatilidade extrema e típica de ativos de Small/Micro Cap no setor de construção civil e recuperação judicial, evidenciada pela oscilação abrupta de alta (+8,3%) e baixa (-7,7%) em sessões consecutivas. Esse comportamento errático reflete a falta de direção fundamentalista clara no curto prazo, com o papel sendo fortemente tensionado por movimentos especulativos e correções de portfólio em dias de baixa liquidez no Ibovespa. O sentimento do mercado permanece cauteloso e essencialmente neutro com viés defensivo, uma vez que os investidores parecem realizar lucros rapidamente e evitar exposição prolongada ao risco de crédito e reestruturação da companhia. Como ponto de atenção, essa oscilação sem suporte em fatos relevantes operacionais sinaliza um ambiente de alta especulação, exigindo rigor na gestão de risco para quem opera o ativo.",
-      "period": "De 22/12/2026 a 23/12/2026",
+      "summary": "As ações ordinárias da PDG Realty (PDGR3) registraram quedas expressivas superiores a 7% e 8% em recentes pregões, descolando-se negativamente de pares do setor imobiliário e da saúde em um contexto de leve retração do Ibovespa. Essa volatilidade acentuada e o viés de baixa refletem a contínua desconfianza do mercado em relação à frágil estrutura financeira da companhia, que lida historicamente com um histórico complexo de renegociação de dívidas e baixa liquidez no papel. O sentimento predominante é marcadamente pessimista, impulsionado por pressões vendedoras recorrentes que penalizam a ação diante da ausência de catalisadores operacionais sólidos de curto prazo. Investidores devem manter cautela extrema, monitorando de perto a queima de caixa e eventuais movimentações de reestruturação societária ou de capital da empresa.",
+      "period": "De 23/12/2026 a 28/12/2026",
       "sources": [
-        "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTFo3SXc3WGJ2SG1oUDZ2RVMzVFFVcjFVMGhsa2dzSDRpQ0UxQ2lDdllxYkJQVzRBWXZ3U0JTR3hKc1BuclNJX2Z1Q3l2Q0ZZWGVTVnpGX25CZ25PYmNHQjFpSmpiVXBzZzhhWkU3ZUhBaDZiTnBleEZVSk5UU2hGSHpncEdJRmxpenVFeWhTeWZkODNwZ2Ftdg?oc=5",
-        "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZHUtU250V0MxNUhjZUhfMTZ0Y19nNlNKdVhETFh2emJzb0dpVmpMU2dvT3UyRm51ajBOU1FveHRVMi1qcGpxRGRGRlA3M3YwaXJSdXhCclZiX3M4WGp6b0RyUGNZc2dkUGlxY2tRVGE4eTg0NjRfU3NibV91MUlWQjBuZFpnb3FjamdqTHB2MXdiSFVmOE9SdnYwMXFQRzQ?oc=5",
-        "https://news.google.com/rss/articles/CBMipAFBVV95cUxQa3lFRWlMRGtSS2JYQ3Z4RVVZUUo1dXJkWjVYQkVCY29DREhrSXdWRFc4V0wyWThQVkVybmVjRDN5QldKWTdXLTdnUTIzT204N3JHVGp5YzFBbDVBblBXcEdzVm5zTnBKSFpfVUpnYnpydTBOOGxrbVdwc0pMQ3JUdjdZQVRoUlJfb3pRRmZOZGZ6WGJKa3kyRTktUktxSm55ZUx6TQ?oc=5"
+        "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZFY0NFFqbHQxUVp5UFFabWh2YUFoSlBHcm5Cb0IwT2dPVW43bDdCLVpwQ0hxSjFXbDR5WWVWaGszM1AwT1FPT0FmWF8xODVFZ0tiQnlkNjZnNWdGTGI1bEVpV0lnTzZaOVNOR3UxVzRPU1duV2FoOTZydzg2dWhCanBjYlZJLWo2ZXZkTGZkalV4TWUxT2dBMHRlWQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5tbkt5YTZSOV8xUnFqTlF0RlRPNTZNVTRYT3E0aWMtbHNDNExWV2hrY2lKbmhUc0lNQlZzUHo3cWx2MmVERi13QkdUTGQ?oc=5",
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZHUtU250V0MxNUhjZUhfMTZ0Y19nNlNKdVhETFh2emJzb0dpVmpMU2dvT3UyRm51ajBOU1FveHRVMi1qcGpxRGRGRlA3M3YwaXJSdXhCclZiX3M4WGp6b0RyUGNZc2dkUGlxY2tRVGE4eTg0NjRfU3NibV91MUlWQjBuZFpnb3FjamdqTHB2MXdiSFVmOE9SdnYwMXFQRzQ?oc=5"
       ],
-      "updated_at": "2026-12-26T00:21:23.278585",
+      "updated_at": "2026-12-29T03:09:29.807131",
       "is_outdated": false,
       "last_close": 0.12,
       "daily_delta": -0.07692307692307698,
@@ -135,10 +126,12 @@
       "price_date": "2026-12-23"
     },
     "AGXY3.SA": {
-      "summary": "Sem notícias recentes de impacto encontradas nos principais canais financeiros.",
-      "period": "",
-      "sources": [],
-      "updated_at": "2026-12-26T00:21:25.055526",
+      "summary": "O desempenho recente da B3 revela um cenário de cautela para o setor de Consumo Não Cíclico, que registrou queda de 3,6%, refletindo pressões macroeconômicas que afetam diretamente o poder de compra e as margens operacionais de empresas ligadas à cadeia agrícola e de alimentos como a Agrograin (AGXY3). Embora a alta de 6,2% no setor de Bens Industriais demonstre apetite por risco em segmentos cíclicos correlacionados, a volatilidade do consumo restringe o fluxo de capital para o papel. Esse descolamento setorial gera um sentimento de mercado predominantemente neutro a cauteloso para AGXY3, uma vez que a empresa navega em um ambiente de custos elevados e demanda instável. Como ponto de atenção, os investidores devem monitorar a capacidade da companhia de repassar preços sem perder volume, em meio à reprecificação de ativos do agronegócio na bolsa.",
+      "period": "Em 27/12/2026",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSjNRZHEzWm5QbUpYUGJsbXdaUmRJY1BrQXZyRHdsaXlyV25YNU42OXNreHk4eTlaTHBGR05CWXZXXzU4d0c0N25jN3ZraEs1alp5bUlRX2lhWUFRb3JVQVpwUmZzbHYwRmZxd1FpTFZrSEhRZk9PRXFWMW90RHpkUHZ0YkQyZV9MOXJfLW1ud21rT3dNUlQwWThFZXU1OHVpM29FbHF4RWwzclUtbzVxNkRNSHZYQQ?oc=5"
+      ],
+      "updated_at": "2026-12-29T03:09:41.017660",
       "is_outdated": false,
       "last_close": 0.13,
       "daily_delta": -0.07142857142857151,
@@ -147,10 +140,12 @@
       "price_date": "2026-12-23"
     },
     "RCSL3.SA": {
-      "summary": "Sem notícias recentes de impacto encontradas nos principais canais financeiros.",
-      "period": "",
-      "sources": [],
-      "updated_at": "2026-12-26T00:21:26.865520",
+      "summary": "As movimentações recentes envolvendo a Recrusul (RCSL3) refletem um cenário contínuo de extrema volatilidade e baixa liquidez, características históricas de empresas de Small Caps em recuperação judicial ou reestruturação operacional. O mercado mantém uma postura majoritariamente neutra com viés de cautela, visto que a companhia não tem apresentado saltos operacionais significativos ou fatos relevantes que destravem valor de longo prazo no setor de implementos rodoviários. Investidores devem redobrar a atenção quanto ao risco de deslistagem ou forte volatilidade especulativa, já que o papel frequentemente oscila por movimentações técnicas pontuais e não por fundamentos econômicos sólidos.",
+      "period": "Em 23/12/2026",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9wT3JjdDFPQWx6dktCOE16UkN0eERBZGNpbE9ISEgzS3JjS3dtbmJoUm51eFhDUEg5Sm9NTnloaEMxYi1yUm1FQlFFUUc?oc=5"
+      ],
+      "updated_at": "2026-12-29T03:09:50.966772",
       "is_outdated": false,
       "last_close": 1.54,
       "daily_delta": -0.06666666666666654,
@@ -158,61 +153,16 @@
       "yearly_delta": -0.22999999999999998,
       "price_date": "2026-12-23"
     },
-    "ABEV3.SA": {
-      "summary": "A anúncio de remuneração aos acionistas e programas de recompra de ações para dezembro demonstra a sólida geração de caixa da Ambev e confere maior flexibilidade de alocação de capital, reforçando o compromisso com o retorno ao investidor. Em contraponto, o desconto atrativo no valuation esbarra em desafios operacionais persistentes, notadamente a pressão sobre as margens no mercado brasileiro, que limita uma reprecificação mais agressiva do ativo no curto prazo. O sentimento do mercado permanece neutro, visto que a forte disciplina financeira e a política de proventos equilibram as apreensões quanto à compressão de lucratividade inflacionada por custos de insumos e concorrência. Como ponto de atenção, os investidores devem monitorar se a empresa conseguirá defender sua rentabilidade no Brasil sem comprometer volumes, mesmo com o suporte tático das recompras de ações sustentando o fluxo de ordens no papel.",
-      "period": "Em 18/12/2026",
-      "sources": [
-        "https://finance.yahoo.com/markets/stocks/articles/ambev-sets-december-cash-returns-163800557.html",
-        "https://finance.yahoo.com/markets/stocks/articles/abev-buy-valuation-discount-meets-163700844.html"
-      ],
-      "updated_at": "2026-12-26T00:21:36.057722",
-      "is_outdated": true,
-      "last_close": 14.99,
-      "daily_delta": 0.00671591672263272,
-      "monthly_delta": -0.10185739964050333,
-      "yearly_delta": 0.12116679132385944,
-      "price_date": "2026-12-23"
-    },
-    "TAEE11.SA": {
-      "summary": "As recentes notícias evidenciam a contínua atratividade da Taesa (TAEE11) focada na geração de caixa robusta e distribuição de proventos, embora a comparação recorrente com pares do setor, como ISA Energia e Cemig, coloque em pauta a sustentabilidade desses dividendos a médio prazo, especialmente considerando os riscos regulatórios e operacionais até 2027. Paralelamente, a aprovação da incorporação da subsidiária Ananaí reflete uma estratégia de otimização societária e simplificação operacional, visando a redução de custos e maior eficiência na gestão dos ativos de transmissão. O sentimento do mercado permanece predominantemente neutro com viés otimista, sustentado pelo histórico sólido de pagamento de dividendos da companhia, mas temperado por cautela quanto ao avanço do ciclo de investimentos e alavancagem. Como ponto de atenção, os investidores devem monitorar a capacidade da empresa em manter o *payout* elevado frente aos compromissos financeiros futuros e à concorrência por yield no setor elétrico.",
-      "period": "De 19/12/2026 a 23/12/2026",
-      "sources": [
-        "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRzkwS3RFQmlzcU9xQkRNa0dBSENLSXdQX1JVZFJYRkZLaE1tS3BYVG44eUd2UlBmVk9BZGFjRUIyOHItSGdYejNUUnRWS3hULXlfdWVVSGppczBvZnI1Sy1KMVctU21WYzFEbkhOalRIMlM1ZWl2LUNHR0t1VEtjU3FtUnJzV3pORDIweko1bFpwdTR1eXY2SnVhNXA0WU9hZmc?oc=5",
-        "https://news.google.com/rss/articles/CBMikgFBVV95cUxNX256ZG9JUTdiRENmTHJrTmk3STdDU05PRDFKV1ZBWFVDQmo4YVVWd3VFYXYxc3F1MVlnamhzZnlJMVpxaVZER3dLRXVMNHRVbkRQaUJfLXBKeExucW51cGFIcVpnTlhQbGlHOWllUkxVNE5yQnpIQ1lOWTVGUWVOSWJDV3pZek1ldmdnMEEzMlFXdw?oc=5",
-        "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUDB6YVdPUUJ4RXd3bHJQblU4TlNhNWR4RjBqZUpCdU9iZ3VVVXlyUE5RVFJNdGRlUnlDaDJWZDRkN2c2M0lXVzFrRkRuZU1IanEtT3ZaYjliMGFNYzJiMmJVeWtVUUZIVjJBTHlwbUJpU1QzNlM3NmFoNUd1djFmY0VYamt6cmNGY2RTSXdiWTlOZHhfYkJscDcxM3dlcGE4WjhLRkliTFVkRUwy?oc=5",
-        "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZUF4NUxtMFZUbnlBV0dOYXZwY1VKOEdqNFdVUWxxcGFpeWk5RWhJbnhoTklwOFZtVldQYnJ0WHhCbnc4R3ZtQWNkbWM0c05wUXVlX1Y4bUMyY1BIM3ZraXdQNm9BbUd4dkFxTzFURGEwMVUzVndQZEJoZDdNMmx4NTVhT2FZek1mcTdSQkdPY0pISTlzVUF1MU1BU0FvLWdySWJMNHRTZ0FnU2JDSUxJ?oc=5"
-      ],
-      "updated_at": "2026-12-26T00:21:48.454817",
-      "is_outdated": false,
-      "last_close": 38.96,
-      "daily_delta": 0.002315410342166313,
-      "monthly_delta": -0.1388152077807251,
-      "yearly_delta": 0.005678884873515644,
-      "price_date": "2026-12-23"
-    },
-    "BBDC4.SA": {
-      "summary": "A busca intensa por cotações e gráficos em tempo real no Money Times reflete um momento de alta volatilidade e forte atenção do investidor de varejo e institucional sobre o papel. Esse comportamento indica que o mercado monitora de perto os sinais de recuperação operacional do banco, buscando pontos de entrada ou saída em meio à reestruturação conduzida pela gestão. O sentimento predominante é de cautela otimista, sustentado pela expectativa de que a limpeza de crédito e o controle de inadimplemento comecem a destravar valor nas próximas divulgações de resultados. Como ponto de atenção, a persistência de dúvidas quanto à velocidade dessa retomada da rentabilidade (ROE) mantém o ativo sensível a qualquer ruído macroeconômico.",
-      "period": "Em 22/12/2026",
-      "sources": [
-        "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBqNUNIMDlQV2REdllhakN2eHJNSTVqNC1iTzAxa3pyT2ZxUUR6V0VLdGEtU0I2cmgwTm9JRmRtZEtKelA1Q29lR1Zjd01sOEZjLTNRN3NRVQ?oc=5"
-      ],
-      "updated_at": "2026-12-26T00:21:57.650771",
-      "is_outdated": true,
-      "last_close": 14.22,
-      "daily_delta": 0.011379800853485111,
-      "monthly_delta": -0.31138014527845026,
-      "yearly_delta": -0.16106194690265474,
-      "price_date": "2026-12-23"
-    },
     "MGLU3.SA": {
-      "summary": "A renegociação de dívida no valor de R$ 2 bilhões, com adiamento de vencimento para 2030, e o pagamento de juros em renda fixa, também postergando o vencimento, demonstram uma estratégia da Magazine Luiza (MGLU3) para gerenciar seu fluxo de caixa e alongar seu perfil de endividamento, o que pode ser visto como positivo para a liquidez de curto prazo. As manchetes sobre o desempenho em 2026 e expectativas para 2027, sem detalhamento específico nas manchetes fornecidas, indicam um foco na performance futura, mas exigem uma análise mais profunda dos resultados operacionais e estratégicos para determinar o sentimento de mercado. O sentimento geral é cautelosamente otimista, pois as notícias sugerem uma gestão ativa do endividamento, embora a falta de detalhes sobre o desempenho passado e futuro impeça uma avaliação mais robusta.",
-      "period": "De 22/12/2026 a 25/12/2026",
+      "summary": "A disparidade de 12% na cotação das ações da Magazine Luiza (MGLU3) foi impulsionada por fortes rumores de mercado sobre uma possível negociação estratégica ou aquisição de participação pela gigante chinesa de e-commerce JD.com. Esse movimento gerou volatilidade extrema, refletindo a alta sensibilidade do papel a qualquer sinal de injeção de capital ou aliança global para enfrentar a intensa concorrência no setor. O sentimento do mercado tornou-se momentaneamente otimista devido à perspectiva de validação internacional do modelo de negócios e alívio financeiro, embora analistas devam manter cautela redobrada diante da ausência de confirmação oficial pelas companhias envolvidas.",
+      "period": "De 28/12/2026 a 29/12/2026",
       "sources": [
-        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeWt0eFM3blg5UzNhMVpudktUT0lOT3JRR0xKMGlpdmstMnVZVlE2bVE1ZC1vcDVhOTJjWVFIcGdGM1BEdEtqLWxZaTYwZkllQTBudzdLTjRjeUF1el9pRVU0a3BjMy1HZkhmRjJhWXBUa24ycTZkbnJUTUxLb2UwWjZLY2dxRlBC0gGOAUFVX3lxTE5LUnV2SkY5X3doMTVUZUhVa0p1ZkFkZHdreGd6T2U0aEkxSWQtOUVYYVpEcURLV2lqQ2g4bkwxdGs0eko1MTlmOC12ZkNseDNta3pYODJjZ3REXzd4UFowVTRyZXJhUThNX2E2QnpmN1ZEYmlnLTN2eWY3YmpDc0t1YVlYc2ZSbmJWZkRvYVE?oc=5",
-        "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaGt6UV9Fa2J4Z2V1WFM5VVQ3WEtiOEg2S2ttTy0ySkRVVWdWWWhabWdsbkxhQTZQa0htZ1gzVGdfYzRwNG9PZjJUUjBJOWkzX083dlRONkVsQ2JGOWp3YXgzU3JqUHZKWXNDWmZPV2tPVVlJb01qVlR3TmE3X29icGdUUndmdmlRNTVfa1BsLWJELVNHYmxTUVplMlp4bFBaLWhrRXp1dlFiMFBBVG0tUFVBQmsyZHhuMDVhM290R1YzczV4emfSAcsBQVVfeXFMT3V4VzZvZmRZR3dnbGpNR0NfWWgtRjJDaVR5bm5nVzhMZHVmSDhDQmRSYjJ3bm90dTg5TUxNM2RwdEZ6Q3BHbS1KLTVOcnBPUnBaVUVEc1JKYnRIaFN6eTJobjh4dEotdEVBOE1PS1FtSG1rQ2pMNTdwNzJiRkF1c0hRWUdpWVNUWktINi0wYS1wU3JBTXJ0ODA2dWRYNFBxLTk1amk4R0RBeS1xUEhCcnVBamhFa21YdlhjTGlKN0ZFeDZrYVBZRTRGNjQ?oc=5",
-        "https://news.google.com/rss/articles/CBMiowFBVV95cUxONDBPU2lVbXhJX2UyYl9RYUNuTVpmZkItcHFELVZ6RDZraFYtNEo4VVAtd0xXYy0teDRjREcyM3VYRzJfVFA5OGNUcUx0NzlZTFNLd1VDSER3SlhiM2g3OHpHUDN2aGVNNXE2S2E2U3F6QVM5Q2s2YkdfSklIdnRac3VLUkhYMHhPaEdaMGtKcFNhLWcyVkFmcWxKeXMtZy14bTVj?oc=5"
+        "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1vU0c1WXNBOXptRGtJTHhLdkpHZUFsNERneUUtbG4td3lCbUtMWTh5LTRGclZUbHJ1cjdIYm1WLUthSHc5aElzdkluWlJKVHVYZnc?oc=5",
+        "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQOWZZTWRRY2dHbnNqMmFtX0xUc25rUk0xQjJHVkZsWVcwMjZieF9xYWI5Z3A3RzN6R1YyaHVHbEpFcUNTUlpjV0lDWUJWQTJJRmtqT2dVamlSNnFvMkNMVmFDTEdMZ1NGb0dmUjE3MmRGNF9UN0VnM3dUQ0RPNTQ4SS1yY3o3Vy0tVm1uOEYxeDBUcjhZOTVxMTQ4NmVCNExZOU5JVzN2X2NrZ09jTElOWjc2eERPdVdMa01RXzhwMlgwRzN3WlFqZ2gzdmU4RkJGaUZneXFTQ201cURFZWNtbkhXQ2p2cGh0ZHpiMjBQQ1VSYXNlVmtPdm5ZYw?oc=5",
+        "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVTRmMVVLa3hleGZ1WDZ6SWtiLW1PcFF1SWgwSkRjMjZILXZTX2JmZFJacWhzOElZbEZuR0QyQzkwV1k0aTZiNmk3b0lMRlVuR1RReVpBaEkyOGJmWTdrY2RMX3k3cE1aQ3dFR1FzajlIUDRIV0ZlczlhZkdzYXg0UHlQYkZIaFhfRktkaDFoaXVhRV96RElDZEpYVUxUWTUwb3VmOE5nUXRxN25Ed01Md1hBdjRTV1ZLcmJ2enYzR1NtRVc1R01aSUU4SEdMbm1MOWFxVmtvT2gtd9IB3wFBVV95cUxOOU1MZW9lbGpyRUZJRm15NzZDX3RkWkxXQ0Z3VGxYdjJzU3RJR1NUaTgtWFU4bjlYSG4zWW8yZFQzRC1DQ0Q0TmY1TUtwUWp2bjBiYjZXMmhnRUJHUG4xVGhKTlhySkhaeGJVSlV5NXBWUktQTUlUc3dEemdYcUlBd2t1eGRjN0t1d1VtbVpGNWlNLWpKU2JIaUNVZXJ1VGtUT2JuOThBTUlHUVRGdmE5SU5RWlJsVmk4RUJ1UmUxTjJIWDRyTG8wd0Z2SWJXcHZrbENVUlJENlhMTHBkeFdr?oc=5",
+        "https://finance.yahoo.com/markets/stocks/articles/magazine-luiza-shares-gain-jd-193514238.html"
       ],
-      "updated_at": "2026-12-26T00:22:14.564529",
+      "updated_at": "2026-12-29T03:09:58.617589",
       "is_outdated": false,
       "last_close": 8.96,
       "daily_delta": 0.032258064516129226,
@@ -220,16 +170,47 @@
       "yearly_delta": 0.02166476624857494,
       "price_date": "2026-12-23"
     },
-    "PETR4.SA": {
-      "summary": "A aquisição da participação remanescente em ativos offshore e a assinatura do contrato para construção da plataforma P-88, somadas ao avanço em energias renováveis com o parque eólico em parceria com a EDF e ao contrato de longo prazo de GNL com a Cheniere, reforçam a solidez operacional e a diversificação estratégica da companhia. Paralelamente, o debate sobre a sustentabilidade dos proventos de longo prazo e a capacidade de pagamento de dividendos até 2027 introduzem um componente de cautela quanto à alocação futura de capital e à política de distribuição de caixa. O sentimento do mercado permanece predominantemente otimista, sustentado pela robustez dos acordos internacionais e expansão produtiva, embora ponderado por um viés neutro em relação às incertezas macroeconômicas e à previsibilidade dos dividendos futuros. Os principais pontos de atenção residem no equilíbrio entre a intensidade dos investimentos pesados em óleo, gás e transição energética e a manutenção de atrativos retornos aos acionistas nos próximos anos.",
-      "period": "De 23/12/2026 a 25/12/2026",
+    "ABEV3.SA": {
+      "summary": "O fluxo recente de notícias para a ABEV3 destaca um duplo catalisador: a distribuição de proventos que reforça a atratividade da ação para investidores focados em renda e a expectativa em torno de macroeventos e grandes movimentações financeiras no encerramento do ciclo. Embora a injeção de capital via dividendos traga suporte de curto prazo ao preço do ativo, a volatilidade iminente ligada a decisões do Federal Reserve e grandes alocações de recursos exigem cautela dos acionistas. O sentimento do mercado permanece neutro com viés cauteloso, refletindo o otimismo pontual com a remuneração ao acionista contrabalanceado pela indefinição do cenário macroeconômico global e doméstico. Como ponto de atenção, os investidores devem monitorar se a geração de caixa operacional será suficiente para sustentar os patamares de dividendos diante de um ambiente de juros ainda restritivos.",
+      "period": "De 23/12/2026 a 28/12/2026",
       "sources": [
-        "https://news.google.com/rss/articles/CBMic0FVX3lxTE0yd2E3TDV0dzFqOC1VNkh1d0I4ejJCbi1SdnJSM3hVdXVZVG1PMFZRT1lLQk43NXowc0dtOE5PU3ZYdE5aTFFmNlJWMDMtTXFQb0JXLUl3VWYzeVJBTENPWUQ2ZHhibEJVUnZGMFVESkdBUVXSAXhBVV95cUxPZnJQLTJmR3FEVEVqd2lfb3Rhc2xVbnZGczlLTWhZenJwNDNOX2Jsc3FjZjFSam5SNV9lSDA3SXEtMmRiSXB2ME02WlNxOHBmWW42UVVfd0EzaTJybGpucmlJbDFNYnA1LXFfbFNIbmxHUFFILVRmdHg?oc=5",
-        "https://www.power-technology.com/news/petrobras-edf-167-4mw-wind-farm-bahia/",
-        "https://finance.yahoo.com/energy/articles/global-lng-demand-petrobras-22-185900196.html",
-        "https://finance.yahoo.com/energy/articles/petrobras-acquires-remaining-50-stake-134312957.html"
+        "https://news.google.com/rss/articles/CBMiygFBVV95cUxNb3E2bEtQdXJlSWFLekduRTI4MVBFNVd6WUtZZkFQQnduZFkzSjMtVU9lbG1yYVVDTXdwTFlZVl9DRFdwUFh6V05nWEdrelhPaDBXT2RhRWZFZlVJVUhGTzd6Q0J2bHRlc1l4UmJtVkY5c3RVUmdEeGNPaXpwWTJNaEx1WDlfNlRzcE9sc0tfSmZUS09HTmdMSThLLXkzUnl5TnlJbUJSMURSNVkzemJUMWUzR25iLUxaVGJ5MUFUaEFOU1E4alZRVGhn?oc=5",
+        "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYVQ1ZGpHaDdjUGJ3NzB0bm42UEViRTJ5RnloMlozVUJnd05RMnh2QXVaRy14SDVVdUxlSW5GbldTbU1EdW56MlZmVEtXbEotSU9YeDYxUDc0NnBjVF9WUXY3VEJNZ01Oc2NfLXd6RFBPUlFBMlpwOUd3eExYUTI1bVIzXzI1RXVYTkx6RVUxdEE0eGkyT01VLUZ4SjFOeWRWU1ZaQjIxQXYzbUI0cGpPOWhn?oc=5",
+        "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBpOUdsdVA1T0RtNlFVWjhmZE4yVTAyMnVvUnJLSmxxaFNqdEE0bUl4SjlfeHNnWmJMc0U4Y3ZwaFpfakN1U3BPdkFITXlfTnRCbzM5ZG5XbHhOVV9mbXFLaUw4SQ?oc=5"
       ],
-      "updated_at": "2026-12-26T00:22:30.107646",
+      "updated_at": "2026-12-29T03:10:09.821748",
+      "is_outdated": false,
+      "last_close": 14.99,
+      "daily_delta": 0.00671591672263272,
+      "monthly_delta": -0.10185739964050333,
+      "yearly_delta": 0.12116679132385944,
+      "price_date": "2026-12-23"
+    },
+    "BBDC4.SA": {
+      "summary": "As buscas recorrentes por gráficos e cotações em tempo real nas plataformas especializadas refletem um elevado interesse especulativo e uma postura de constante vigilância por parte dos investidores em relação à volatilidade de BBDC4. As análises de mercado veiculadas em portais financeiros apontam para um momento de transição operacional do Bradesco, focado na recuperação de margens e na reestruturação de sua carteira de crédito após trimestres desafiadores. O sentimento predominante no mercado é de cautela otimista, sustentado pela expectativa de que a gestão atual consiga entregar melhorias graduais na eficiência e na qualidade dos ativos. Em suma, o papel permanece atrelado aos desdobramentos macroeconômicos e à capacidade do banco de retomar sua rentabilidade histórica frente à forte concorrência no setor financeiro.",
+      "period": "Em 23/12/2026",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiWEFVX3lxTE14UnZTUDBEWlZRd1VaQmNCUTExSHlrNFNORExzTW9fN2szanNhanJfeElVMUFCZHRhajVQY1A5N3FYbC1LX09hUDZCYWxGZ3pTWmh6elhyR2o?oc=5",
+        "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBqNUNIMDlQV2REdllhakN2eHJNSTVqNC1iTzAxa3pyT2ZxUUR6V0VLdGEtU0I2cmgwTm9JRmRtZEtKelA1Q29lR1Zjd01sOEZjLTNRN3NRVQ?oc=5"
+      ],
+      "updated_at": "2026-12-29T03:10:20.198831",
+      "is_outdated": false,
+      "last_close": 14.22,
+      "daily_delta": 0.011379800853485111,
+      "monthly_delta": -0.31138014527845026,
+      "yearly_delta": -0.16106194690265474,
+      "price_date": "2026-12-23"
+    },
+    "PETR4.SA": {
+      "summary": "A transição energética da Petrobras, evidenciada pelos investimentos em energia eólica para redução de custos, contrasta com a pressão regulatória e de mercado para reajustes nos preços da gasolina visando o cumprimento de metas até 2026, fator que gera atrito entre a alíquota corporativa e a disciplina de preços. No curto prazo, o papel atrai o apetite do varejo e gera oportunidades técnicas de *swing trade*, impulsionado pelo retorno global de ativos reais (*hard assets*) e pela busca por proteção contra a inflação. Contudo, há um claro ponto de atenção decorrente da contradição entre a agenda de descarbonização — que exige capital intensivo — e a necessidade de alinhamento dos preços internos aos referenciais internacionais, o que mantém o sentimento do mercado dividido entre a cautela político-regulatória e o otimismo com a geração de caixa e dividendos.",
+      "period": "De 27/12/2026 a 28/12/2026",
+      "sources": [
+        "https://finance.yahoo.com/energy/articles/petrobras-taps-wind-power-lower-154200664.html",
+        "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMldMZWpDZmxlV0Z6MUwxSWNFR0JKRTktdWZNMHpURHpfSlRFQ3l4WExNc2pTLWdvbVlZNE5VZFgtdU9rQnR6Z3VmNUdUV3hDOGppZjJHblRvekdxcjRkLUoyT3lZZzlZQmpJWU1jY2lYX0gxLTM4U1lGX2pKM1dvcjAzT1pQZw?oc=5",
+        "https://news.google.com/rss/articles/CBMickFVX3lxTE1xMkduVzhQNVRZNEhqc1FzVVpwNVp1OE5QRFROc182QTFYaElyajlndzlyS2VqRXN1bkxWU3htZzJKQkNrNVJndHFFbEhFWlFSclE2UzFYUzNBOUw2LTR4NXlDa29TWmtFRTV6YTBWaHZ3UQ?oc=5",
+        "https://finance.yahoo.com/markets/commodities/articles/3-oil-stocks-retail-investors-180645612.html"
+      ],
+      "updated_at": "2026-12-29T03:10:31.052828",
       "is_outdated": false,
       "last_close": 41.04,
       "daily_delta": 0.00588235294117645,
@@ -238,13 +219,15 @@
       "price_date": "2026-12-23"
     },
     "BBAS3.SA": {
-      "summary": "O tom extremamente pessimista destas projeções para 2026 e 2027 reflete o receio do mercado quanto à deterioração da qualidade do crédito e aos impactos de eventuais interferências na governança do Banco do Brasil. A percepção dos gestores indica que a instituição pode enfrentar desafios severos na margem financeira e pressão sobre a inadimplência, comprometendo a rentabilidade (ROE) nos próximos anos. Esse cenário de terra arrasada destoa dos fundamentos históricos de resiliência do banco, exigindo cautela redobrada dos acionistas e monitoramento rigoroso do risco político e da inadimplência do agronegócio. Portanto, o sentimento atual é fortemente pessimista, impulsionado pelo temor de um ciclo prolongado de retração nos resultados e perda de valor de mercado para BBAS3.",
-      "period": "Em 23/12/2026",
+      "summary": "O noticiário recente sobre o Banco do Brasil revela um pessimismo acentuado por parte de gestores e analistas, que classificam o horizonte para 2026 e 2027 como um período desafiador e de forte pressão sobre os resultados da instituição. Essa percepção negativa valida teses de baixa anteriores e coloca em xeque a sustentabilidade de proventos futuros de longo prazo, como os dividendos projetados para 2027. Embora existam buscas recorrentes por informações sobre remuneração aos acionistas, o sentimento predominante no mercado é de cautela defensiva diante de potenciais deteriorações operacionais. Assim, os investidores devem monitorar com rigor a qualidade da carteira de crédito e a margem financeira nos próximos trimestres para avaliar se o pessimismo atual é estrutural ou uma oportunidade de preço exagerada.",
+      "period": "De 23/12/2026 a 26/12/2026",
       "sources": [
-        "https://news.google.com/rss/articles/CBMia0FVX3lxTE1TenQ0VjVqaGNtOGV4bE5sMVNKMlpNUnlUeFJXWk1KbEZzYXFZM3UtX0ZTTGZ0aWNfOUgxMEk4dk1NeHVDcEE1bFUyUHR0MzV0bUs4UFV1MHRpOV9WSTdBRXZjVjhaV0RIZUVR?oc=5",
+        "https://finance.yahoo.com/markets/stocks/articles/why-banco-brasil-bovespa-bbas3-020541315.html",
+        "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBzQ21Lb2JocWVTNGxsMzctQl9BYXdWdHNsbF8zeE5vZ24zdDk5S2M0djlNTGoxUURITFlCSmNEbml2aU11aEhkQ1Qzam1kWE9FX281S3dqVV8?oc=5",
+        "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWnlGM3ozdDdmbnhrTzVQYWhCcU5jN1FlaUw3OEJObjF6SHhEaEVDdy1OZ255ZjJqY1dKYVdLTzFORG5QbjJKZXdrbTNfRVZOVnZVOHdmODdYazFqWXdSQXR6ZU40LWFPSTVmOGNUUWZqeWlUa1lycUdvc0MwMDFmNTl4QdIBiAFBVV95cUxOWG5pRFZEUU5kQUZ4bXBXWUU1eWhEbUhPMU5CaDNyX0ZMZVJqdk92aldGdXJYeV9PUzJXX2dpTmgzZFB5QUN2aUJtSTczMEJ3V3FUQm9jaEZXcndId0tjdS15UE9TVXBsemJZX0NuT09TZE92aVFKdFh2VDd4b2YxUUxLQTFCTE00?oc=5",
         "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSEg1aWx3d195czgwT2xobDJDS1pMX3ZwOUZlZUozcnZwU1hjbkRhdmRPQWVjX2ZpMlFrNkMtMHlsbnVENTBaREllUzBSaExOUFNGQVQ1MXc5bHExQkFPTUZLMkVaRndQNmF4ZHloWkpWTU5SM2NTNk9fNnRJbFQ2T1NTZ0QxZ3JWdDdyWFhUZi13ZmhqSFRKSGhfQzhuR0tTb0ZQWlZPcU5kSGZGZW8zQ29XbjBCU2ZCMDQtSXpic21LUTY2?oc=5"
       ],
-      "updated_at": "2026-12-26T00:22:39.982732",
+      "updated_at": "2026-12-29T03:10:42.069141",
       "is_outdated": false,
       "last_close": 14.44,
       "daily_delta": -0.004137931034482789,
@@ -252,30 +235,16 @@
       "yearly_delta": -0.3207902163687677,
       "price_date": "2026-12-23"
     },
-    "WEGE3.SA": {
-      "summary": "A saída de membros das famílias fundadoras do grupo de controle da WEG marca o encerramento de um ciclo histórico de governança, mas representa um movimento natural de desalinhamento geracional e profissionalização da base acionária. Esta reorganização societária tende a diluir o risco de concentração familiar e ampliar a liquidez das ações ordinárias (WEGE3) no mercado, sem alterar a robusta cultura corporativa ou a estratégia operacional de longo prazo. O sentimento do mercado é predominantemente **neutro a levemente otimista**, pois, embora o fato rompa com o simbolismo da gestão tradicional, a transição ocorre de forma organizada e reforça os elevados padrões de governança corporativa que os investidores institucionais tanto valorizam na companhia.",
-      "period": "De 16/12/2026 a 17/12/2026",
-      "sources": [
-        "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZ01VZXU5NTZsRjFzLTRqUTRfSXVuUW1xSE1KenpBOFViQmMyXzBmenJTOXpEUjA1S1M1dHdCMGNQWkNoM3RsWDh5VURNY2piVFc4NGNyczJZSjJ1WTFqN3FCQmNaVXgtZ2h1cjZyY3VUY3AzVTFiYlVsdmdHcHZVVDlPbzVjeE9DTUE?oc=5",
-        "https://news.google.com/rss/articles/CBMitgFBVV95cUxPejJXN3dkSzJ1V1JmTnl2cHhYQlM3WUx5SVhxVTRjaURFQnVUNUJVc0QtOFlRV3FPN0lETG1PM1V5MWVDVE9RWnFSamlzMlJSSUUwb0JDOWZRcU9IbGQyX3d6THFoVjMtRFAxeWJiUDFjaDRlVXd3NEVrb3B3S1piVFZ0RjR1Q0s1S2FLcVBvdWRPWm9UbmZxSnRuOGNwTGZkU2Y4d3VwSDZ2alY4SWxDazZkQnBmUQ?oc=5"
-      ],
-      "updated_at": "2026-12-26T00:22:50.705033",
-      "is_outdated": true,
-      "last_close": 47.09,
-      "daily_delta": 0.0034093330492224183,
-      "monthly_delta": 0.041583720415837355,
-      "yearly_delta": -0.01814011676396987,
-      "price_date": "2026-12-23"
-    },
     "ITUB4.SA": {
-      "summary": "A expansão agressiva da Nu Holdings no crédito traz um alerta importante sobre o risco de inadimplência, mas o Itaú Unibanco (ITUB4) mantém sua vantagem competitiva histórica na precificação de risco e no controle rigoroso da qualidade de seus ativos. Paralelamente, o interesse contínuo de grandes fundos institucionais globais na compra de ações do setor sinaliza confiança na sólida geração de caixa e na resiliência estrutural do banco brasileiro. O sentimento do mercado permanece predominantemente otimista, sustentado pela capacidade do Itaú de entregar rentabilidade (ROE) acima da média dos concorrentes, mesmo em ciclos macroeconômicos desafiadores. Como ponto de atenção, investidores devem monitorar se a pressão concorrencial das fintechs no crédito de maior risco forçará o Itaú a sacrificar margens ou a perder market share nos segmentos de alta renda.",
-      "period": "De 21/12/2026 a 23/12/2026",
+      "summary": "Apesar da robustez operacional e da entrega de lucros fortes, as ações do Itaú (ITUB4) enfrentam um ceticismo parcial do mercado quanto à conversão desse resultado em retornos expressivos de curto prazo para o acionista. Paralelamente, o avanço agressivo de concorrentes digitais, como a expansão de crédito da Nu Holdings, adiciona pressão competitiva sobre as margens e obriga os analistas a monitorarem de perto a qualidade dos ativos e a resiliência do portfólio de crédito do banco. O sentimento predominante é de cautela neutra, pois, embora os fundamentos macro e microeconômicos da instituição permaneçam sólidos, o mercado exige clareza sobre a sustentabilidade do crescimento frente a um ambiente de inadimplência desafiador e concurencial. Portanto, os principais pontos de atenção residem na capacidade do Itaú de defender seu *return on equity* (ROE) histórico e na gestão do risco de crédito em meio às inovações do setor financeiro.",
+      "period": "De 23/12/2026 a 26/12/2026",
       "sources": [
+        "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOem9PcFd3SW9MSU5Ba0pucW5LeGxVWUxpQ1ljS01kcTNjUjFiczkwU29ZdW5QR3I4VWQ4S0dHY19nN1otS1Q4eVVsV3k1X203UVNTcHBWQ21tYXpoRnF3ZDJRYjZSMk82TkwtZ0xrQ1dJTm5aRVpGWWRMTXBIZlVxa3QyMFFhMmtnRVF0bHloZncwR1BlX1Z4QTljRUs1UUo4THFPWkthYlY1a3c?oc=5",
         "https://finance.yahoo.com/markets/stocks/articles/nu-holdings-expands-credit-exposure-124500478.html",
-        "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1DTV9XelFhM0xacUJQdzN0SzJlR3VjVktTVEtZdHo1RGpVMERZZExZeFVhTEtrbTRKQmVJTHdPYXpDZ2xsdjVlMTRTdkJyNVF3NERBbUNLOA?oc=5",
-        "https://www.tikr.com/blog/a-6-1-billion-fund-bought-these-3-stocks-last-quarter?ref=yahoofinance&tlnk=yf-261221-pv87wx5h"
+        "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBPU0JKWnNNYTZBT2ltLTJ0VlpYN3F4MkhTQVI0bWtXcFc5WHlmSWRMQ0l6MWNnYXpUYmhYcC1aUnFtNHVLRDE3QXAxbndubVY5?oc=5",
+        "https://news.google.com/rss/articles/CBMieEFVX3lxTE9qODdvRWhRdkJ4N19qY2c3akMteEplc2V2UkRpelEtWTBkXzNBSHFsbzZYSk1IYkJVbFktVHBmNEtqSGd2bUJVRUdCTm5FWERlWVZwRkMxNEdNSFFwVW9zdlVLcXV4TVUxQlg2RmtRYmlXR0R6djVucw?oc=5"
       ],
-      "updated_at": "2026-12-26T00:23:02.245784",
+      "updated_at": "2026-12-29T03:10:55.669681",
       "is_outdated": false,
       "last_close": 39.23,
       "daily_delta": 0.009521358723623141,
@@ -284,18 +253,48 @@
       "price_date": "2026-12-23"
     },
     "VALE3.SA": {
-      "summary": "A queda recente das ações da VALE3 acima do mercado amplo reflete a contínua volatilidade e pressão nos preços globais do minério de ferro, impulsionada principalmente pela incerteza persistente sobre a demanda imobiliária e o crescimento econômico da China. Em contrapartida, a intenção da Resouro Strategic Metals de nomear Clovis Torres, ex-executivo de peso da Vale, para seu conselho de administração sinaliza movimentos estratégicos de governança e possíveis sinergias no setor de mineração e exploração. O sentimento predominante do mercado permanece pessimista devido à dependência excessiva da mineradora em relação ao cenário macroeconômico chinês, que ofusca notícias corporativas pontuais. Investidores devem monitorar com cautela a volatilidade da commodity e os desdobramentos da governança corporativa, que podem gerar oportunidades pontuais em meio à pressão de baixa no curto prazo.",
-      "period": "De 21/12/2026 a 22/12/2026",
+      "summary": "Destaques: [Google News] Vale (VALE3) em 2027 tem preço-alvo mediano de R$ 76 - ISTOÉ DINHEIRO; [Google News] Vale (VALE3) vai pagar dividendos em 2027? - Suno - Investimentos Inteligentes. O mercado monitora o impacto destes fatos no desempenho do papel.",
+      "period": "De 22/12/2026 a 28/12/2026",
       "sources": [
-        "https://finance.yahoo.com/markets/stocks/articles/heres-why-vale-vale-fell-220004001.html",
-        "https://canadianmarkets.news/resouro-strategic-metals-inc-asxrau-announces-intention-to-appoint-clovis-torres-to-board-of-directors/"
+        "https://news.google.com/rss/articles/CBMidEFVX3lxTE93LVN1U2k4Mzg0bEdibDRacURnQnh4SnJabkhMRF9oYWV5eHk5U1d6ZFl3MWF3SzQ1OXVQUE43YmEzVGh4R3kzeFlJQldZNk5XdUJTS3I4bG0yX2d2V2JZdWFGNVlzeTB2aDdZY3VpeXJsYlY4?oc=5",
+        "https://news.google.com/rss/articles/CBMibEFVX3lxTE95SnVIclZ0MWhGS2FWZEN5a0dXbjJUUGE1allVcFotY2ZIRk9oSUlRR04wclJ2VFRwZnY0b2daSUZZd0hsOVRDeGppa2xRWl9iZGpVV0VtZi1wX1Uya0JhUkxhVFkxZzJXUlJPV9IBckFVX3lxTE50U19qT0VLT25VQnkxdXEtcEZzeEs4bFRGVFYwVUx5NzZ1Q2lpeHRISWRTWUU1M2dMaHpIMFllWE16Q0xwNDlPTGRNN25xeWg1OExQakwtSk9NMWhXZUczMVEwZVdmWkNwYWI5Q1FuTEVHUQ?oc=5",
+        "https://finance.yahoo.com/markets/stocks/articles/heres-why-vale-vale-fell-220004001.html"
       ],
-      "updated_at": "2026-12-26T00:23:09.550901",
-      "is_outdated": true,
+      "updated_at": "2026-12-29T03:11:51.026501",
+      "is_outdated": false,
       "last_close": 55.1,
       "daily_delta": 0.0029122679286495146,
       "monthly_delta": -0.13946587537091992,
       "yearly_delta": -0.22295868001692276,
+      "price_date": "2026-12-23"
+    },
+    "TAEE11.SA": {
+      "summary": "A recente confirmação de novos proventos pela Taesa (TAEE11) reforça o apelo histórico da companhia como uma excelente pagadora de dividendos, mantendo o foco dos investidores na geração de caixa previsível do setor de transmissão. Paralelamente, o debate comparativo com a ISA Energia (ISAE4) evidencia a disputa acirrada por capital no segmento de utilities, exigindo que o acionista analise não apenas o *dividend yield* atual, mas também o ritmo de execução dos novos projetos (*greenfields*) e a alavancagem financeira de cada transmissora. O sentimento do mercado permanece cautelosamente otimista, sustentado pela resiliência regulatória e pelos fluxos de caixa contratuais, embora analistas monitorem de perto o impacto da alta das taxas de juros sobre o custo de capital e a capacidade futura de distribuição de proventos extraordinários.",
+      "period": "De 23/12/2026 a 24/12/2026",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRzkwS3RFQmlzcU9xQkRNa0dBSENLSXdQX1JVZFJYRkZLaE1tS3BYVG44eUd2UlBmVk9BZGFjRUIyOHItSGdYejNUUnRWS3hULXlfdWVVSGppczBvZnI1Sy1KMVctU21WYzFEbkhOalRIMlM1ZWl2LUNHR0t1VEtjU3FtUnJzV3pORDIweko1bFpwdTR1eXY2SnVhNXA0WU9hZmc?oc=5",
+        "https://news.google.com/rss/articles/CBMikgFBVV95cUxNX256ZG9JUTdiRENmTHJrTmk3STdDU05PRDFKV1ZBWFVDQmo4YVVWd3VFYXYxc3F1MVlnamhzZnlJMVpxaVZER3dLRXVMNHRVbkRQaUJfLXBKeExucW51cGFIcVpnTlhQbGlHOWllUkxVNE5yQnpIQ1lOWTVGUWVOSWJDV3pZek1ldmdnMEEzMlFXdw?oc=5"
+      ],
+      "updated_at": "2026-12-29T03:12:01.419275",
+      "is_outdated": false,
+      "last_close": 38.96,
+      "daily_delta": 0.002315410342166313,
+      "monthly_delta": -0.1388152077807251,
+      "yearly_delta": 0.005678884873515644,
+      "price_date": "2026-12-23"
+    },
+    "WEGE3.SA": {
+      "summary": "A comparação internacional da WEG (negociada no exterior via ADRs como WEGZY) com concorrentes globais como a CTS Corporation evidencia o foco recorrente do mercado estrangeiro na precificação dos ativos da companhia brasileira. Embora a WEG seja historicamente reconhecida por sua sólida governança, eficiência operacional e prêmio de valuation justificado pelo ROIC elevado, debates sobre \"melhor valor\" costumam confrontar suas margens robustas com múltiplos historicamente esticados em relação à média global. O sentimento do mercado permanece predominantemente otimista, sustentado pela resiliência do modelo de negócios diversificado e transição energética, mas esbarra em um tom neutro a cauteloso quanto ao potencial de valorização imediata (\"upside\") dado o preço atual da ação. Como ponto de atenção, investidores devem monitorar se a desaceleração industrial global pode comprimir o valuation exigido pelo mercado, visto que qualquer desvio na entrega de crescimento contínuo pode penalizar o papel na B3.",
+      "period": "Em 28/12/2026",
+      "sources": [
+        "https://finance.yahoo.com/markets/stocks/articles/cts-vs-wegzy-stock-better-154003283.html"
+      ],
+      "updated_at": "2026-12-29T03:12:09.057137",
+      "is_outdated": false,
+      "last_close": 47.09,
+      "daily_delta": 0.0034093330492224183,
+      "monthly_delta": 0.041583720415837355,
+      "yearly_delta": -0.01814011676396987,
       "price_date": "2026-12-23"
     }
   },
