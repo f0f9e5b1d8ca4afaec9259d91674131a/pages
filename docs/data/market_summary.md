@@ -1,21 +1,21 @@
-## Resumo de Mercado - 2026-12-29
+## Resumo de Mercado - 2026-12-30
 
 ### 📈 Maiores Altas (Dia - Geral)
 
 | Ativo | Nome | Fechamento | Anterior | Variação | DeltaVolume |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| DOTZ3.SA | Dotz S.A. | R$ 6.33 | R$ 5.57 | **+13.64%** 🚀 | +87.65% ⬆️ |
-| COCE3.SA | Companhia Energética do Ceará - COELCE | R$ 34.99 | R$ 30.80 | **+13.60%** 🚀 | -5.88% ⬇️ |
-| HOOT4.SA | Hotéis Othon S.A. | R$ 7.79 | R$ 7.07 | **+10.18%** 🚀 | -96.46% ⬇️ |
-| PATI4.SA | Panatlântica S.A. | R$ 33.98 | R$ 31.47 | **+7.98%** 🚀 | -66.67% ⬇️ |
-| PINE3.SA | Banco Pine S.A. | R$ 10.80 | R$ 10.10 | **+6.93%** 🚀 | -53.12% ⬇️ |
+| BIED3.SA | Bioma Educação S.A. | R$ 4.24 | R$ 2.47 | **+71.66%** 🚀 | +175.95% ⬆️ |
+| ONCO3.SA | Oncoclínicas do Brasil Serviços Médicos S.A. | R$ 0.51 | R$ 0.45 | **+13.33%** 🚀 | +13.05% ⬆️ |
+| INEP4.SA | Inepar S.A. Indústria e Construções | R$ 0.90 | R$ 0.81 | **+11.11%** 🚀 | -67.66% ⬇️ |
+| PDTC3.SA | Padtec Holding S.A. | R$ 1.80 | R$ 1.65 | **+9.09%** 🚀 | -57.37% ⬇️ |
+| MBRF3.SA | MBRF Global Foods Company S.A. | R$ 20.01 | R$ 18.54 | **+7.93%** 🚀 | -9.18% ⬇️ |
 
 ### 📉 Maiores Baixas (Dia - Geral)
 
 | Ativo | Nome | Fechamento | Anterior | Variação | DeltaVolume |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| AZEV3.SA | Azevedo & Travassos S.A. | R$ 10.05 | R$ 13.80 | **-27.17%** 📉 | +112.67% ⬆️ |
-| MGLU3.SA | Magazine Luiza S.A. | R$ 8.08 | R$ 10.07 | **-19.76%** 📉 | +32.37% ⬆️ |
-| AZEV4.SA | Azevedo & Travassos S.A. | R$ 0.61 | R$ 0.68 | **-10.29%** 📉 | -7.59% ⬇️ |
-| BRKM5.SA | Braskem S.A. | R$ 1.64 | R$ 1.82 | **-9.89%** 📉 | +83.10% ⬆️ |
-| BHIA3.SA | Grupo Casas Bahia S.A. | R$ 0.54 | R$ 0.59 | **-8.47%** 📉 | -12.99% ⬇️ |
+| MAPT4.SA | Cemepe Investimentos S.A. | R$ 2.00 | R$ 3.80 | **-47.37%** 📉 | -80.00% ⬇️ |
+| BRKM6.SA | Braskem S.A. | R$ 3.09 | R$ 3.50 | **-11.71%** 📉 | -45.77% ⬇️ |
+| AGXY3.SA | AgroGalaxy Participações S.A. | R$ 0.11 | R$ 0.12 | **-8.33%** 📉 | -21.97% ⬇️ |
+| JFEN3.SA | João Fortes Engenharia S.A. | R$ 2.74 | R$ 2.93 | **-6.48%** 📉 | -94.79% ⬇️ |
+| GSHP3.SA | General Shopping e Outlets do Brasil S.A. | R$ 2.61 | R$ 2.76 | **-5.43%** 📉 | -60.99% ⬇️ |
