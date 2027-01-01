@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T01:10:05.379764",
+  "timestamp": "2027-01-01T01:28:57.341249",
   "period": "5d",
   "start": null,
   "assets": {
@@ -8,8 +8,8 @@
       "name": "IBOVESPA",
       "sector": "N/A",
       "currency": "BRL",
-      "last_price": 168104.046875,
-      "last_update": "2026-12-31T01:10:05.972416",
+      "last_price": 168104.0,
+      "last_update": "2027-01-01T01:28:57.959086",
       "history": {
         "dates": [
           "2026-12-22",
@@ -23,14 +23,14 @@
           166987.0,
           166997.0,
           168225.0,
-          168104.05
+          168104.0
         ],
         "volumes": [
           7696100,
           7656300,
           6540400,
           7544400,
-          0
+          5255200
         ]
       },
       "dividends": {
@@ -38,10 +38,10 @@
         "values": []
       },
       "stats": {
-        "avg_price": 167251.609375,
+        "avg_price": 167251.6,
         "min_price": 165945.0,
         "max_price": 168225.0,
-        "volatility": 0.41610765991231763
+        "volatility": 0.4161165046682532
       }
     },
     "AALR3.SA": {
@@ -50,7 +50,7 @@
       "sector": "Healthcare",
       "currency": "BRL",
       "last_price": 0.4699999988079071,
-      "last_update": "2026-12-31T01:10:06.330795",
+      "last_update": "2027-01-01T01:28:58.368187",
       "history": {
         "dates": [
           "2026-12-22",
@@ -97,7 +97,7 @@
       "sector": "Financial Services",
       "currency": "BRL",
       "last_price": 22.1299991607666,
-      "last_update": "2026-12-31T01:10:07.551928",
+      "last_update": "2027-01-01T01:28:59.626106",
       "history": {
         "dates": [
           "2026-12-22",
@@ -216,7 +216,7 @@
       "sector": "Consumer Defensive",
       "currency": "BRL",
       "last_price": 15.029999732971191,
-      "last_update": "2026-12-31T01:10:08.045962",
+      "last_update": "2027-01-01T01:29:00.107504",
       "history": {
         "dates": [
           "2026-12-22",
@@ -369,7 +369,7 @@
       "sector": "Industrials",
       "currency": "BRL",
       "last_price": 1.5,
-      "last_update": "2026-12-31T01:10:08.758358",
+      "last_update": "2027-01-01T01:29:00.837643",
       "history": {
         "dates": [
           "2026-12-22",
@@ -414,17 +414,19 @@
       "sector": "Utilities",
       "currency": "BRL",
       "last_price": 7.010000228881836,
-      "last_update": "2026-12-31T01:10:09.590452",
+      "last_update": "2027-01-01T01:29:01.630567",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
           7.26,
           6.86,
+          7.01,
           7.01,
           7.01
         ],
@@ -432,6 +434,7 @@
           400,
           1000,
           200,
+          0,
           0
         ]
       },
@@ -502,10 +505,10 @@
         ]
       },
       "stats": {
-        "avg_price": 7.035223007202148,
+        "avg_price": 7.030178451538086,
         "min_price": 6.859837055206299,
         "max_price": 7.261054515838623,
-        "volatility": 3.9757524903238766
+        "volatility": 3.2934759416180586
       }
     },
     "AGRO3.SA": {
@@ -514,7 +517,7 @@
       "sector": "Consumer Defensive",
       "currency": "BRL",
       "last_price": 15.020000457763672,
-      "last_update": "2026-12-31T01:10:10.090799",
+      "last_update": "2027-01-01T01:29:02.131753",
       "history": {
         "dates": [
           "2026-12-22",
@@ -589,7 +592,7 @@
       "sector": "Basic Materials",
       "currency": "BRL",
       "last_price": 0.10999999940395355,
-      "last_update": "2026-12-31T01:10:10.445514",
+      "last_update": "2027-01-01T01:29:02.542766",
       "history": {
         "dates": [
           "2026-12-22",
@@ -636,21 +639,24 @@
       "sector": "Consumer Cyclical",
       "currency": "BRL",
       "last_price": 23.0,
-      "last_update": "2026-12-31T01:10:10.869977",
+      "last_update": "2027-01-01T01:29:02.977970",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
+          23.0,
           23.0,
           23.0,
           23.0,
           23.0
         ],
         "volumes": [
+          0,
           0,
           0,
           0,
@@ -674,21 +680,24 @@
       "sector": "Consumer Cyclical",
       "currency": "BRL",
       "last_price": 58.0,
-      "last_update": "2026-12-31T01:10:11.297926",
+      "last_update": "2027-01-01T01:29:03.381714",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
+          58.0,
           58.0,
           58.0,
           58.0,
           58.0
         ],
         "volumes": [
+          0,
           0,
           0,
           0,
@@ -712,21 +721,24 @@
       "sector": "Consumer Cyclical",
       "currency": "BRL",
       "last_price": 55.0,
-      "last_update": "2026-12-31T01:10:11.705814",
+      "last_update": "2027-01-01T01:29:03.827657",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
+          55.0,
           55.0,
           55.0,
           55.0,
           55.0
         ],
         "volumes": [
+          0,
           0,
           0,
           0,
@@ -750,7 +762,7 @@
       "sector": "Technology",
       "currency": "BRL",
       "last_price": 7.940000057220459,
-      "last_update": "2026-12-31T01:10:12.139007",
+      "last_update": "2027-01-01T01:29:04.228845",
       "history": {
         "dates": [
           "2026-12-22",
@@ -815,7 +827,7 @@
       "sector": "Real Estate",
       "currency": "BRL",
       "last_price": 27.520000457763672,
-      "last_update": "2026-12-31T01:10:12.628841",
+      "last_update": "2027-01-01T01:29:04.794383",
       "history": {
         "dates": [
           "2026-12-22",
@@ -940,7 +952,7 @@
       "sector": "Consumer Cyclical",
       "currency": "BRL",
       "last_price": 8.4399995803833,
-      "last_update": "2026-12-31T01:10:13.091808",
+      "last_update": "2027-01-01T01:29:05.290558",
       "history": {
         "dates": [
           "2026-12-22",
@@ -1083,7 +1095,7 @@
       "sector": "Consumer Cyclical",
       "currency": "BRL",
       "last_price": 9.670000076293945,
-      "last_update": "2026-12-31T01:10:13.587179",
+      "last_update": "2027-01-01T01:29:05.864324",
       "history": {
         "dates": [
           "2026-12-22",
@@ -1212,7 +1224,7 @@
       "sector": "Industrials",
       "currency": "BRL",
       "last_price": 3.9000000953674316,
-      "last_update": "2026-12-31T01:10:13.985030",
+      "last_update": "2027-01-01T01:29:06.260511",
       "history": {
         "dates": [
           "2026-12-22",
@@ -1257,7 +1269,7 @@
       "sector": "Utilities",
       "currency": "BRL",
       "last_price": 11.600000381469727,
-      "last_update": "2026-12-31T01:10:14.393808",
+      "last_update": "2027-01-01T01:29:06.692550",
       "history": {
         "dates": [
           "2026-12-22",
@@ -1350,7 +1362,7 @@
       "sector": "Utilities",
       "currency": "BRL",
       "last_price": 10.609999656677246,
-      "last_update": "2026-12-31T01:10:14.837854",
+      "last_update": "2027-01-01T01:29:07.200077",
       "history": {
         "dates": [
           "2026-12-22",
@@ -1443,7 +1455,7 @@
       "sector": "Utilities",
       "currency": "BRL",
       "last_price": 32.79999923706055,
-      "last_update": "2026-12-31T01:10:15.457542",
+      "last_update": "2027-01-01T01:29:07.646819",
       "history": {
         "dates": [
           "2026-12-22",
@@ -1544,7 +1556,7 @@
       "sector": "Consumer Cyclical",
       "currency": "BRL",
       "last_price": 0.5600000023841858,
-      "last_update": "2026-12-31T01:10:15.887067",
+      "last_update": "2027-01-01T01:29:08.095425",
       "history": {
         "dates": [
           "2026-12-22",
@@ -1613,21 +1625,24 @@
       "sector": "Industrials",
       "currency": "BRL",
       "last_price": 0.10999999940395355,
-      "last_update": "2026-12-31T01:10:16.344455",
+      "last_update": "2027-01-01T01:29:08.673663",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
+          0.11,
           0.11,
           0.11,
           0.11,
           0.11
         ],
         "volumes": [
+          0,
           0,
           0,
           0,
@@ -1659,7 +1674,7 @@
       "sector": "Consumer Cyclical",
       "currency": "BRL",
       "last_price": 3.2899999618530273,
-      "last_update": "2026-12-31T01:10:16.926656",
+      "last_update": "2027-01-01T01:29:09.161012",
       "history": {
         "dates": [
           "2026-12-22",
@@ -1716,7 +1731,7 @@
       "sector": "Consumer Cyclical",
       "currency": "BRL",
       "last_price": 8.850000381469727,
-      "last_update": "2026-12-31T01:10:17.326387",
+      "last_update": "2027-01-01T01:29:09.619186",
       "history": {
         "dates": [
           "2026-12-22",
@@ -1757,7 +1772,7 @@
       "sector": "Consumer Defensive",
       "currency": "BRL",
       "last_price": 2.869999885559082,
-      "last_update": "2026-12-31T01:10:17.763945",
+      "last_update": "2027-01-01T01:29:10.064936",
       "history": {
         "dates": [
           "2026-12-22",
@@ -1818,7 +1833,7 @@
       "sector": "Industrials",
       "currency": "BRL",
       "last_price": 3.9800000190734863,
-      "last_update": "2026-12-31T01:10:18.762561",
+      "last_update": "2027-01-01T01:29:11.138124",
       "history": {
         "dates": [
           "2026-12-22",
@@ -1893,7 +1908,7 @@
       "sector": "Consumer Defensive",
       "currency": "BRL",
       "last_price": 10.369999885559082,
-      "last_update": "2026-12-31T01:10:19.314944",
+      "last_update": "2027-01-01T01:29:11.687392",
       "history": {
         "dates": [
           "2026-12-22",
@@ -1954,7 +1969,7 @@
       "sector": "Communication Services",
       "currency": "BRL",
       "last_price": 0.6499999761581421,
-      "last_update": "2026-12-31T01:10:19.715174",
+      "last_update": "2027-01-01T01:29:12.075398",
       "history": {
         "dates": [
           "2026-12-22",
@@ -1995,7 +2010,7 @@
       "sector": "Consumer Cyclical",
       "currency": "BRL",
       "last_price": 4.889999866485596,
-      "last_update": "2026-12-31T01:10:20.090879",
+      "last_update": "2027-01-01T01:29:12.422445",
       "history": {
         "dates": [
           "2026-12-22",
@@ -2042,7 +2057,7 @@
       "sector": "Utilities",
       "currency": "BRL",
       "last_price": 11.930000305175781,
-      "last_update": "2026-12-31T01:10:20.450275",
+      "last_update": "2027-01-01T01:29:12.827387",
       "history": {
         "dates": [
           "2026-12-22",
@@ -2095,21 +2110,24 @@
       "sector": "Real Estate",
       "currency": "BRL",
       "last_price": 4.400000095367432,
-      "last_update": "2026-12-31T01:10:21.214158",
+      "last_update": "2027-01-01T01:29:13.189744",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
+          4.4,
           4.4,
           4.4,
           4.4,
           4.4
         ],
         "volumes": [
+          0,
           0,
           0,
           0,
@@ -2133,7 +2151,7 @@
       "sector": "Utilities",
       "currency": "BRL",
       "last_price": 49.400001525878906,
-      "last_update": "2026-12-31T01:10:21.707969",
+      "last_update": "2027-01-01T01:29:13.734990",
       "history": {
         "dates": [
           "2026-12-22",
@@ -2212,7 +2230,7 @@
       "sector": "Utilities",
       "currency": "BRL",
       "last_price": 49.90999984741211,
-      "last_update": "2026-12-31T01:10:22.921095",
+      "last_update": "2027-01-01T01:29:14.821329",
       "history": {
         "dates": [
           "2026-12-22",
@@ -2247,7 +2265,7 @@
       "sector": "Industrials",
       "currency": "BRL",
       "last_price": 10.119999885559082,
-      "last_update": "2026-12-31T01:10:23.406831",
+      "last_update": "2027-01-01T01:29:15.272825",
       "history": {
         "dates": [
           "2026-12-22",
@@ -2296,7 +2314,7 @@
       "sector": "Industrials",
       "currency": "BRL",
       "last_price": 0.6499999761581421,
-      "last_update": "2026-12-31T01:10:23.885340",
+      "last_update": "2027-01-01T01:29:15.677185",
       "history": {
         "dates": [
           "2026-12-22",
@@ -2345,7 +2363,7 @@
       "sector": "Energy",
       "currency": "BRL",
       "last_price": 0.5799999833106995,
-      "last_update": "2026-12-31T01:10:24.264288",
+      "last_update": "2027-01-01T01:29:16.152255",
       "history": {
         "dates": [
           "2026-12-22",
@@ -2386,7 +2404,7 @@
       "sector": "Consumer Cyclical",
       "currency": "BRL",
       "last_price": 14.520000457763672,
-      "last_update": "2026-12-31T01:10:24.701615",
+      "last_update": "2027-01-01T01:29:16.658000",
       "history": {
         "dates": [
           "2026-12-22",
@@ -2529,7 +2547,7 @@
       "sector": "Financial Services",
       "currency": "BRL",
       "last_price": 15.449999809265137,
-      "last_update": "2026-12-31T01:10:25.202769",
+      "last_update": "2027-01-01T01:29:17.159850",
       "history": {
         "dates": [
           "2026-12-22",
@@ -2740,21 +2758,24 @@
       "sector": "Healthcare",
       "currency": "BRL",
       "last_price": 21.149999618530273,
-      "last_update": "2026-12-31T01:10:25.718775",
+      "last_update": "2027-01-01T01:29:17.609886",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
+          21.15,
           21.15,
           21.15,
           21.15,
           21.15
         ],
         "volumes": [
+          0,
           0,
           0,
           0,
@@ -2828,7 +2849,7 @@
       "sector": "Healthcare",
       "currency": "BRL",
       "last_price": 15.699999809265137,
-      "last_update": "2026-12-31T01:10:26.166909",
+      "last_update": "2027-01-01T01:29:18.105791",
       "history": {
         "dates": [
           "2026-12-22",
@@ -2917,15 +2938,17 @@
       "sector": "Consumer Defensive",
       "currency": "BRL",
       "last_price": 95.0,
-      "last_update": "2026-12-31T01:10:26.946288",
+      "last_update": "2027-01-01T01:29:18.857483",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
+          95.0,
           95.0,
           95.0,
           95.0,
@@ -2934,6 +2957,7 @@
         "volumes": [
           0,
           2300,
+          0,
           0,
           0
         ]
@@ -2981,7 +3005,7 @@
       "sector": "Financial Services",
       "currency": "BRL",
       "last_price": 61.849998474121094,
-      "last_update": "2026-12-31T01:10:27.523583",
+      "last_update": "2027-01-01T01:29:19.422038",
       "history": {
         "dates": [
           "2026-12-22",
@@ -3070,7 +3094,7 @@
       "sector": "Financial Services",
       "currency": "BRL",
       "last_price": 14.819999694824219,
-      "last_update": "2026-12-31T01:10:28.021871",
+      "last_update": "2027-01-01T01:29:19.906657",
       "history": {
         "dates": [
           "2026-12-22",
@@ -3373,7 +3397,7 @@
       "sector": "Financial Services",
       "currency": "BRL",
       "last_price": 12.960000038146973,
-      "last_update": "2026-12-31T01:10:28.622670",
+      "last_update": "2027-01-01T01:29:20.466802",
       "history": {
         "dates": [
           "2026-12-22",
@@ -3962,7 +3986,7 @@
       "sector": "Financial Services",
       "currency": "BRL",
       "last_price": 14.010000228881836,
-      "last_update": "2026-12-31T01:10:29.135538",
+      "last_update": "2027-01-01T01:29:21.001635",
       "history": {
         "dates": [
           "2026-12-22",
@@ -4551,7 +4575,7 @@
       "sector": "Financial Services",
       "currency": "BRL",
       "last_price": 37.52000045776367,
-      "last_update": "2026-12-31T01:10:29.886516",
+      "last_update": "2027-01-01T01:29:21.772432",
       "history": {
         "dates": [
           "2026-12-22",
@@ -4652,17 +4676,19 @@
       "sector": "Industrials",
       "currency": "BRL",
       "last_price": 5.0,
-      "last_update": "2026-12-31T01:10:30.386896",
+      "last_update": "2027-01-01T01:29:22.170089",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
           4.5,
           4.5,
+          5.0,
           5.0,
           5.0
         ],
@@ -4670,6 +4696,7 @@
           0,
           100,
           100,
+          0,
           0
         ]
       },
@@ -4690,10 +4717,10 @@
         ]
       },
       "stats": {
-        "avg_price": 4.75,
+        "avg_price": 4.8,
         "min_price": 4.5,
         "max_price": 5.0,
-        "volatility": 6.415002990995846
+        "volatility": 5.555555555555558
       }
     },
     "BDLL4.SA": {
@@ -4702,17 +4729,19 @@
       "sector": "Industrials",
       "currency": "BRL",
       "last_price": 3.059999942779541,
-      "last_update": "2026-12-31T01:10:30.946805",
+      "last_update": "2027-01-01T01:29:22.653221",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
           2.91,
           3.24,
+          3.06,
           3.06,
           3.06
         ],
@@ -4720,6 +4749,7 @@
           100,
           300,
           300,
+          0,
           0
         ]
       },
@@ -4740,10 +4770,10 @@
         ]
       },
       "stats": {
-        "avg_price": 3.0674999952316284,
+        "avg_price": 3.065999984741211,
         "min_price": 2.9100000858306885,
         "max_price": 3.240000009536743,
-        "volatility": 8.611341005831235
+        "volatility": 7.096921827082964
       }
     },
     "BEEF3.SA": {
@@ -4752,7 +4782,7 @@
       "sector": "Consumer Defensive",
       "currency": "BRL",
       "last_price": 3.7899999618530273,
-      "last_update": "2026-12-31T01:10:31.380490",
+      "last_update": "2027-01-01T01:29:23.124910",
       "history": {
         "dates": [
           "2026-12-22",
@@ -4821,7 +4851,7 @@
       "sector": "Financial Services",
       "currency": "BRL",
       "last_price": 9.520000457763672,
-      "last_update": "2026-12-31T01:10:31.945341",
+      "last_update": "2027-01-01T01:29:23.694014",
       "history": {
         "dates": [
           "2026-12-22",
@@ -5338,7 +5368,7 @@
       "sector": "Financial Services",
       "currency": "BRL",
       "last_price": 9.520000457763672,
-      "last_update": "2026-12-31T01:10:32.460854",
+      "last_update": "2027-01-01T01:29:24.256578",
       "history": {
         "dates": [
           "2026-12-22",
@@ -5831,21 +5861,24 @@
       "sector": "Financial Services",
       "currency": "BRL",
       "last_price": 49.0099983215332,
-      "last_update": "2026-12-31T01:10:33.245626",
+      "last_update": "2027-01-01T01:29:25.057620",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
+          49.01,
           49.01,
           49.01,
           49.01,
           49.01
         ],
         "volumes": [
+          0,
           0,
           0,
           0,
@@ -5971,7 +6004,7 @@
       "sector": "Financial Services",
       "currency": "BRL",
       "last_price": 33.45000076293945,
-      "last_update": "2026-12-31T01:10:33.711080",
+      "last_update": "2027-01-01T01:29:25.593649",
       "history": {
         "dates": [
           "2026-12-22",
@@ -6100,7 +6133,7 @@
       "sector": "Consumer Cyclical",
       "currency": "BRL",
       "last_price": 0.5400000214576721,
-      "last_update": "2026-12-31T01:10:34.175505",
+      "last_update": "2027-01-01T01:29:26.141132",
       "history": {
         "dates": [
           "2026-12-22",
@@ -6159,7 +6192,7 @@
       "sector": "Consumer Defensive",
       "currency": "BRL",
       "last_price": 4.239999771118164,
-      "last_update": "2026-12-31T01:10:34.648900",
+      "last_update": "2027-01-01T01:29:26.648197",
       "history": {
         "dates": [
           "2026-12-22",
@@ -6216,7 +6249,7 @@
       "sector": "Healthcare",
       "currency": "BRL",
       "last_price": 4.869999885559082,
-      "last_update": "2026-12-31T01:10:35.051414",
+      "last_update": "2027-01-01T01:29:27.062115",
       "history": {
         "dates": [
           "2026-12-22",
@@ -6257,7 +6290,7 @@
       "sector": "Healthcare",
       "currency": "BRL",
       "last_price": 11.079999923706055,
-      "last_update": "2026-12-31T01:10:35.523203",
+      "last_update": "2027-01-01T01:29:27.541050",
       "history": {
         "dates": [
           "2026-12-22",
@@ -6344,7 +6377,7 @@
       "sector": "Financial Services",
       "currency": "BRL",
       "last_price": 42.880001068115234,
-      "last_update": "2026-12-31T01:10:36.031682",
+      "last_update": "2027-01-01T01:29:28.045741",
       "history": {
         "dates": [
           "2026-12-22",
@@ -6445,7 +6478,7 @@
       "sector": "Financial Services",
       "currency": "BRL",
       "last_price": 52.2599983215332,
-      "last_update": "2026-12-31T01:10:36.600008",
+      "last_update": "2027-01-01T01:29:28.531465",
       "history": {
         "dates": [
           "2026-12-22",
@@ -6544,7 +6577,7 @@
       "sector": "Financial Services",
       "currency": "BRL",
       "last_price": 4.820000171661377,
-      "last_update": "2026-12-31T01:10:38.557948",
+      "last_update": "2027-01-01T01:29:30.377554",
       "history": {
         "dates": [
           "2026-12-22",
@@ -6627,21 +6660,24 @@
       "sector": "Financial Services",
       "currency": "BRL",
       "last_price": 19.5,
-      "last_update": "2026-12-31T01:10:39.105467",
+      "last_update": "2027-01-01T01:29:30.903058",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
+          19.5,
           19.5,
           19.5,
           19.5,
           19.5
         ],
         "volumes": [
+          0,
           0,
           0,
           0,
@@ -6711,16 +6747,18 @@
       "sector": "Financial Services",
       "currency": "BRL",
       "last_price": 18.0,
-      "last_update": "2026-12-31T01:10:39.668656",
+      "last_update": "2027-01-01T01:29:31.362649",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
           19.02,
+          18.0,
           18.0,
           18.0,
           18.0
@@ -6728,6 +6766,7 @@
         "volumes": [
           0,
           200,
+          0,
           0,
           0
         ]
@@ -6783,10 +6822,10 @@
         ]
       },
       "stats": {
-        "avg_price": 18.255000114440918,
+        "avg_price": 18.204000091552736,
         "min_price": 18.0,
         "max_price": 19.020000457763672,
-        "volatility": 3.096201496793436
+        "volatility": 2.681389151458519
       }
     },
     "BMKS3.SA": {
@@ -6795,7 +6834,7 @@
       "sector": "Consumer Cyclical",
       "currency": "BRL",
       "last_price": 340.9800109863281,
-      "last_update": "2026-12-31T01:10:40.139762",
+      "last_update": "2027-01-01T01:29:31.870459",
       "history": {
         "dates": [
           "2026-12-22",
@@ -6878,7 +6917,7 @@
       "sector": "Communication Services",
       "currency": "BRL",
       "last_price": 26.1200008392334,
-      "last_update": "2026-12-31T01:10:40.559347",
+      "last_update": "2027-01-01T01:29:32.284167",
       "history": {
         "dates": [
           "2026-12-22",
@@ -6943,7 +6982,7 @@
       "sector": "Financial Services",
       "currency": "BRL",
       "last_price": 112.0,
-      "last_update": "2026-12-31T01:10:41.041800",
+      "last_update": "2027-01-01T01:29:32.763615",
       "history": {
         "dates": [
           "2026-12-22",
@@ -7056,7 +7095,7 @@
       "sector": "Consumer Defensive",
       "currency": "BRL",
       "last_price": 1.309999942779541,
-      "last_update": "2026-12-31T01:10:41.754409",
+      "last_update": "2027-01-01T01:29:33.503997",
       "history": {
         "dates": [
           "2026-12-22",
@@ -7097,7 +7136,7 @@
       "sector": "Financial Services",
       "currency": "BRL",
       "last_price": 19.520000457763672,
-      "last_update": "2026-12-31T01:10:42.294483",
+      "last_update": "2027-01-01T01:29:33.945092",
       "history": {
         "dates": [
           "2026-12-22",
@@ -7190,7 +7229,7 @@
       "sector": "Financial Services",
       "currency": "BRL",
       "last_price": 17.809999465942383,
-      "last_update": "2026-12-31T01:10:42.711796",
+      "last_update": "2027-01-01T01:29:34.375370",
       "history": {
         "dates": [
           "2026-12-22",
@@ -7283,7 +7322,7 @@
       "sector": "Financial Services",
       "currency": "BRL",
       "last_price": 54.79999923706055,
-      "last_update": "2026-12-31T01:10:43.433827",
+      "last_update": "2027-01-01T01:29:35.169532",
       "history": {
         "dates": [
           "2026-12-22",
@@ -7374,21 +7413,24 @@
       "sector": "Financial Services",
       "currency": "BRL",
       "last_price": 180.0,
-      "last_update": "2026-12-31T01:10:43.929851",
+      "last_update": "2027-01-01T01:29:35.628327",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
+          180.0,
           180.0,
           180.0,
           180.0,
           180.0
         ],
         "volumes": [
+          0,
           0,
           0,
           0,
@@ -7540,7 +7582,7 @@
       "sector": "Financial Services",
       "currency": "BRL",
       "last_price": 13.880000114440918,
-      "last_update": "2026-12-31T01:10:44.482692",
+      "last_update": "2027-01-01T01:29:36.152598",
       "history": {
         "dates": [
           "2026-12-22",
@@ -7647,7 +7689,7 @@
       "sector": "Financial Services",
       "currency": "BRL",
       "last_price": 14.880000114440918,
-      "last_update": "2026-12-31T01:10:44.965296",
+      "last_update": "2027-01-01T01:29:36.669079",
       "history": {
         "dates": [
           "2026-12-22",
@@ -7760,7 +7802,7 @@
       "sector": "Energy",
       "currency": "BRL",
       "last_price": 10.75,
-      "last_update": "2026-12-31T01:10:45.314383",
+      "last_update": "2027-01-01T01:29:37.026309",
       "history": {
         "dates": [
           "2026-12-22",
@@ -7807,7 +7849,7 @@
       "sector": "Financial Services",
       "currency": "BRL",
       "last_price": 9.680000305175781,
-      "last_update": "2026-12-31T01:10:46.437860",
+      "last_update": "2027-01-01T01:29:38.122858",
       "history": {
         "dates": [
           "2026-12-22",
@@ -7888,7 +7930,7 @@
       "sector": "Basic Materials",
       "currency": "BRL",
       "last_price": 3.259999990463257,
-      "last_update": "2026-12-31T01:10:46.954919",
+      "last_update": "2027-01-01T01:29:38.740661",
       "history": {
         "dates": [
           "2026-12-22",
@@ -7955,7 +7997,7 @@
       "sector": "Basic Materials",
       "currency": "BRL",
       "last_price": 1.6200000047683716,
-      "last_update": "2026-12-31T01:10:47.431199",
+      "last_update": "2027-01-01T01:29:39.251082",
       "history": {
         "dates": [
           "2026-12-22",
@@ -8030,7 +8072,7 @@
       "sector": "Basic Materials",
       "currency": "BRL",
       "last_price": 3.0899999141693115,
-      "last_update": "2026-12-31T01:10:47.873403",
+      "last_update": "2027-01-01T01:29:39.687338",
       "history": {
         "dates": [
           "2026-12-22",
@@ -8091,7 +8133,7 @@
       "sector": "Financial Services",
       "currency": "BRL",
       "last_price": 16.899999618530273,
-      "last_update": "2026-12-31T01:10:48.708984",
+      "last_update": "2027-01-01T01:29:40.533077",
       "history": {
         "dates": [
           "2026-12-22",
@@ -8331,8 +8373,8 @@
       "name": "Banco do Estado do Rio Grande do Sul S.A.",
       "sector": "Financial Services",
       "currency": "BRL",
-      "last_price": null,
-      "last_update": "2026-12-31T01:10:49.320657",
+      "last_price": 16.299999237060547,
+      "last_update": "2027-01-01T01:29:41.036319",
       "history": {
         "dates": [
           "2026-12-22",
@@ -8346,7 +8388,7 @@
           16.03,
           16.03,
           16.03,
-          null
+          16.3
         ],
         "volumes": [
           300,
@@ -8545,10 +8587,10 @@
         ]
       },
       "stats": {
-        "avg_price": 16.031034469604492,
+        "avg_price": 16.084827423095703,
         "min_price": 16.031034469604492,
-        "max_price": 16.031034469604492,
-        "volatility": 0.0
+        "max_price": 16.299999237060547,
+        "volatility": 0.8388877460341782
       }
     },
     "BRSR6.SA": {
@@ -8557,7 +8599,7 @@
       "sector": "Financial Services",
       "currency": "BRL",
       "last_price": 11.630000114440918,
-      "last_update": "2026-12-31T01:10:49.824206",
+      "last_update": "2027-01-01T01:29:41.625062",
       "history": {
         "dates": [
           "2026-12-22",
@@ -8784,7 +8826,7 @@
       "sector": "Communication Services",
       "currency": "BRL",
       "last_price": 2.450000047683716,
-      "last_update": "2026-12-31T01:10:50.193844",
+      "last_update": "2027-01-01T01:29:41.983943",
       "history": {
         "dates": [
           "2026-12-22",
@@ -8831,21 +8873,24 @@
       "sector": "Financial Services",
       "currency": "BRL",
       "last_price": 1.8899999856948853,
-      "last_update": "2026-12-31T01:10:50.645713",
+      "last_update": "2027-01-01T01:29:42.509966",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
+          1.89,
           1.89,
           1.89,
           1.89,
           1.89
         ],
         "volumes": [
+          0,
           0,
           0,
           0,
@@ -8989,21 +9034,24 @@
       "sector": "Financial Services",
       "currency": "BRL",
       "last_price": 1.9500000476837158,
-      "last_update": "2026-12-31T01:10:51.159158",
+      "last_update": "2027-01-01T01:29:42.986305",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
+          1.95,
           1.95,
           1.95,
           1.95,
           1.95
         ],
         "volumes": [
+          0,
           0,
           0,
           0,
@@ -9141,7 +9189,7 @@
       "sector": "Industrials",
       "currency": "BRL",
       "last_price": 26.0,
-      "last_update": "2026-12-31T01:10:51.630203",
+      "last_update": "2027-01-01T01:29:43.472848",
       "history": {
         "dates": [
           "2026-12-22",
@@ -9204,7 +9252,7 @@
       "sector": "Consumer Cyclical",
       "currency": "BRL",
       "last_price": 6.21999979019165,
-      "last_update": "2026-12-31T01:10:52.099011",
+      "last_update": "2027-01-01T01:29:43.928016",
       "history": {
         "dates": [
           "2026-12-22",
@@ -9293,7 +9341,7 @@
       "sector": "Consumer Defensive",
       "currency": "BRL",
       "last_price": 5.28000020980835,
-      "last_update": "2026-12-31T01:10:52.596591",
+      "last_update": "2027-01-01T01:29:44.334006",
       "history": {
         "dates": [
           "2026-12-22",
@@ -9412,7 +9460,7 @@
       "sector": "Communication Services",
       "currency": "BRL",
       "last_price": 3.630000114440918,
-      "last_update": "2026-12-31T01:10:53.022053",
+      "last_update": "2027-01-01T01:29:44.695886",
       "history": {
         "dates": [
           "2026-12-22",
@@ -9457,21 +9505,24 @@
       "sector": "Utilities",
       "currency": "BRL",
       "last_price": 4.639999866485596,
-      "last_update": "2026-12-31T01:10:53.412777",
+      "last_update": "2027-01-01T01:29:45.121643",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
+          4.64,
           4.64,
           4.64,
           4.64,
           4.64
         ],
         "volumes": [
+          0,
           0,
           0,
           0,
@@ -9541,21 +9592,24 @@
       "sector": "Utilities",
       "currency": "BRL",
       "last_price": 5.010000228881836,
-      "last_update": "2026-12-31T01:10:53.776252",
+      "last_update": "2027-01-01T01:29:45.532669",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
+          5.01,
           5.01,
           5.01,
           5.01,
           5.01
         ],
         "volumes": [
+          0,
           0,
           0,
           0,
@@ -9621,7 +9675,7 @@
       "sector": "Basic Materials",
       "currency": "BRL",
       "last_price": 11.5600004196167,
-      "last_update": "2026-12-31T01:10:54.769922",
+      "last_update": "2027-01-01T01:29:46.833365",
       "history": {
         "dates": [
           "2026-12-22",
@@ -9672,7 +9726,7 @@
       "sector": "Utilities",
       "currency": "BRL",
       "last_price": 7.0,
-      "last_update": "2026-12-31T01:10:55.244187",
+      "last_update": "2027-01-01T01:29:47.322519",
       "history": {
         "dates": [
           "2026-12-22",
@@ -9741,21 +9795,24 @@
       "sector": "Real Estate",
       "currency": "BRL",
       "last_price": 3.75,
-      "last_update": "2026-12-31T01:10:55.609854",
+      "last_update": "2027-01-01T01:29:47.711640",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
+          3.75,
           3.75,
           3.75,
           3.75,
           3.75
         ],
         "volumes": [
+          0,
           0,
           0,
           0,
@@ -9779,7 +9836,7 @@
       "sector": "Consumer Cyclical",
       "currency": "BRL",
       "last_price": 6.889999866485596,
-      "last_update": "2026-12-31T01:10:56.029514",
+      "last_update": "2027-01-01T01:29:48.096329",
       "history": {
         "dates": [
           "2026-12-22",
@@ -9830,7 +9887,7 @@
       "sector": "Utilities",
       "currency": "BRL",
       "last_price": 23.610000610351562,
-      "last_update": "2026-12-31T01:10:56.522800",
+      "last_update": "2027-01-01T01:29:48.559384",
       "history": {
         "dates": [
           "2026-12-22",
@@ -9907,7 +9964,7 @@
       "sector": "Utilities",
       "currency": "BRL",
       "last_price": 23.18000030517578,
-      "last_update": "2026-12-31T01:10:56.975481",
+      "last_update": "2027-01-01T01:29:49.030451",
       "history": {
         "dates": [
           "2026-12-22",
@@ -9984,7 +10041,7 @@
       "sector": "Utilities",
       "currency": "BRL",
       "last_price": 25.559999465942383,
-      "last_update": "2026-12-31T01:10:57.481217",
+      "last_update": "2027-01-01T01:29:49.595798",
       "history": {
         "dates": [
           "2026-12-22",
@@ -10061,21 +10118,24 @@
       "sector": "Consumer Cyclical",
       "currency": "BRL",
       "last_price": 7.0,
-      "last_update": "2026-12-31T01:10:57.947858",
+      "last_update": "2027-01-01T01:29:50.035969",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
+          7.0,
           7.0,
           7.0,
           7.0,
           7.0
         ],
         "volumes": [
+          0,
           0,
           0,
           0,
@@ -10125,7 +10185,7 @@
       "sector": "Consumer Cyclical",
       "currency": "BRL",
       "last_price": 4.5,
-      "last_update": "2026-12-31T01:10:58.387678",
+      "last_update": "2027-01-01T01:29:50.535960",
       "history": {
         "dates": [
           "2026-12-22",
@@ -10178,7 +10238,7 @@
       "sector": "Utilities",
       "currency": "BRL",
       "last_price": 45.119998931884766,
-      "last_update": "2026-12-31T01:10:58.883100",
+      "last_update": "2027-01-01T01:29:51.099698",
       "history": {
         "dates": [
           "2026-12-22",
@@ -10351,23 +10411,26 @@
       "sector": "Utilities",
       "currency": "BRL",
       "last_price": 36.599998474121094,
-      "last_update": "2026-12-31T01:10:59.353614",
+      "last_update": "2027-01-01T01:29:51.540914",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
           35.6,
           36.09,
+          36.6,
           36.6,
           36.6
         ],
         "volumes": [
           0,
           200,
+          0,
           0,
           0
         ]
@@ -10497,10 +10560,10 @@
         ]
       },
       "stats": {
-        "avg_price": 36.22411251068115,
+        "avg_price": 36.29928970336914,
         "min_price": 35.60167694091797,
         "max_price": 36.599998474121094,
-        "volatility": 0.8039230427099283
+        "volatility": 0.8039118954468725
       }
     },
     "CEED3.SA": {
@@ -10509,21 +10572,24 @@
       "sector": "Utilities",
       "currency": "BRL",
       "last_price": 9.0,
-      "last_update": "2026-12-31T01:10:59.990051",
+      "last_update": "2027-01-01T01:29:52.331368",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
+          9.0,
           9.0,
           9.0,
           9.0,
           9.0
         ],
         "volumes": [
+          0,
           0,
           0,
           0,
@@ -10547,21 +10613,24 @@
       "sector": "Utilities",
       "currency": "BRL",
       "last_price": 20.0,
-      "last_update": "2026-12-31T01:11:00.444089",
+      "last_update": "2027-01-01T01:29:52.737656",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
+          20.0,
           20.0,
           20.0,
           20.0,
           20.0
         ],
         "volumes": [
+          0,
           0,
           0,
           0,
@@ -10585,21 +10654,24 @@
       "sector": "Utilities",
       "currency": "BRL",
       "last_price": 95.5,
-      "last_update": "2026-12-31T01:11:00.889532",
+      "last_update": "2027-01-01T01:29:53.281008",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
+          95.5,
           95.5,
           95.5,
           95.5,
           95.5
         ],
         "volumes": [
+          0,
           0,
           0,
           0,
@@ -10701,7 +10773,7 @@
       "sector": "Utilities",
       "currency": "BRL",
       "last_price": 111.98999786376953,
-      "last_update": "2026-12-31T01:11:01.361033",
+      "last_update": "2027-01-01T01:29:53.864743",
       "history": {
         "dates": [
           "2026-12-22",
@@ -10840,7 +10912,7 @@
       "sector": "Utilities",
       "currency": "BRL",
       "last_price": 110.51000213623047,
-      "last_update": "2026-12-31T01:11:01.924173",
+      "last_update": "2027-01-01T01:29:54.360812",
       "history": {
         "dates": [
           "2026-12-22",
@@ -10977,7 +11049,7 @@
       "sector": "Consumer Cyclical",
       "currency": "BRL",
       "last_price": 19.989999771118164,
-      "last_update": "2026-12-31T01:11:02.392703",
+      "last_update": "2027-01-01T01:29:54.926882",
       "history": {
         "dates": [
           "2026-12-22",
@@ -11084,7 +11156,7 @@
       "sector": "Consumer Cyclical",
       "currency": "BRL",
       "last_price": 20.020000457763672,
-      "last_update": "2026-12-31T01:11:02.889326",
+      "last_update": "2027-01-01T01:29:55.451648",
       "history": {
         "dates": [
           "2026-12-22",
@@ -11189,7 +11261,7 @@
       "sector": "Utilities",
       "currency": "BRL",
       "last_price": 152.99000549316406,
-      "last_update": "2026-12-31T01:11:03.409843",
+      "last_update": "2027-01-01T01:29:55.952958",
       "history": {
         "dates": [
           "2026-12-22",
@@ -11318,7 +11390,7 @@
       "sector": "Utilities",
       "currency": "BRL",
       "last_price": 165.67999267578125,
-      "last_update": "2026-12-31T01:11:03.892579",
+      "last_update": "2027-01-01T01:29:56.394264",
       "history": {
         "dates": [
           "2026-12-22",
@@ -11433,7 +11505,7 @@
       "sector": "Utilities",
       "currency": "BRL",
       "last_price": 17.170000076293945,
-      "last_update": "2026-12-31T01:11:04.374310",
+      "last_update": "2027-01-01T01:29:56.880415",
       "history": {
         "dates": [
           "2026-12-22",
@@ -11590,7 +11662,7 @@
       "sector": "Utilities",
       "currency": "BRL",
       "last_price": 10.90999984741211,
-      "last_update": "2026-12-31T01:11:04.913978",
+      "last_update": "2027-01-01T01:29:57.403873",
       "history": {
         "dates": [
           "2026-12-22",
@@ -11741,7 +11813,7 @@
       "sector": "Basic Materials",
       "currency": "BRL",
       "last_price": 4.909999847412109,
-      "last_update": "2026-12-31T01:11:05.328219",
+      "last_update": "2027-01-01T01:29:57.845761",
       "history": {
         "dates": [
           "2026-12-22",
@@ -11818,7 +11890,7 @@
       "sector": "Utilities",
       "currency": "BRL",
       "last_price": 34.5,
-      "last_update": "2026-12-31T01:11:05.828492",
+      "last_update": "2027-01-01T01:29:58.322867",
       "history": {
         "dates": [
           "2026-12-22",
@@ -11903,7 +11975,7 @@
       "sector": "Utilities",
       "currency": "BRL",
       "last_price": 35.75,
-      "last_update": "2026-12-31T01:11:06.321623",
+      "last_update": "2027-01-01T01:29:59.152822",
       "history": {
         "dates": [
           "2026-12-22",
@@ -11986,7 +12058,7 @@
       "sector": "Consumer Defensive",
       "currency": "BRL",
       "last_price": 1.7000000476837158,
-      "last_update": "2026-12-31T01:11:07.156168",
+      "last_update": "2027-01-01T01:29:59.867066",
       "history": {
         "dates": [
           "2026-12-22",
@@ -12089,7 +12161,7 @@
       "sector": "Utilities",
       "currency": "BRL",
       "last_price": 42.7599983215332,
-      "last_update": "2026-12-31T01:11:08.451216",
+      "last_update": "2027-01-01T01:30:01.174166",
       "history": {
         "dates": [
           "2026-12-22",
@@ -12184,7 +12256,7 @@
       "sector": "Utilities",
       "currency": "BRL",
       "last_price": 15.260000228881836,
-      "last_update": "2026-12-31T01:11:08.978482",
+      "last_update": "2027-01-01T01:30:01.749760",
       "history": {
         "dates": [
           "2026-12-22",
@@ -12301,21 +12373,24 @@
       "sector": "Basic Materials",
       "currency": "BRL",
       "last_price": 17.0,
-      "last_update": "2026-12-31T01:11:09.427878",
+      "last_update": "2027-01-01T01:30:02.269496",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
+          17.0,
           17.0,
           17.0,
           17.0,
           17.0
         ],
         "volumes": [
+          0,
           0,
           0,
           0,
@@ -12389,7 +12464,7 @@
       "sector": "Basic Materials",
       "currency": "BRL",
       "last_price": 6.900000095367432,
-      "last_update": "2026-12-31T01:11:09.997293",
+      "last_update": "2027-01-01T01:30:02.822415",
       "history": {
         "dates": [
           "2026-12-22",
@@ -12480,21 +12555,24 @@
       "sector": "Basic Materials",
       "currency": "BRL",
       "last_price": 7.940000057220459,
-      "last_update": "2026-12-31T01:11:10.535785",
+      "last_update": "2027-01-01T01:30:03.342587",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
+          7.94,
           7.94,
           7.94,
           7.94,
           7.94
         ],
         "volumes": [
+          0,
           0,
           0,
           0,
@@ -12566,7 +12644,7 @@
       "sector": "Energy",
       "currency": "BRL",
       "last_price": 3.240000009536743,
-      "last_update": "2026-12-31T01:11:11.732594",
+      "last_update": "2027-01-01T01:30:04.631553",
       "history": {
         "dates": [
           "2026-12-22",
@@ -12653,7 +12731,7 @@
       "sector": "Consumer Defensive",
       "currency": "BRL",
       "last_price": 3.25,
-      "last_update": "2026-12-31T01:11:12.348241",
+      "last_update": "2027-01-01T01:30:05.040175",
       "history": {
         "dates": [
           "2026-12-22",
@@ -12712,7 +12790,7 @@
       "sector": "Utilities",
       "currency": "BRL",
       "last_price": 56.810001373291016,
-      "last_update": "2026-12-31T01:11:12.865940",
+      "last_update": "2027-01-01T01:30:05.580012",
       "history": {
         "dates": [
           "2026-12-22",
@@ -12891,7 +12969,7 @@
       "sector": "Basic Materials",
       "currency": "BRL",
       "last_price": 3.190000057220459,
-      "last_update": "2026-12-31T01:11:13.335282",
+      "last_update": "2027-01-01T01:30:06.093249",
       "history": {
         "dates": [
           "2026-12-22",
@@ -12990,7 +13068,7 @@
       "sector": "Technology",
       "currency": "BRL",
       "last_price": 14.010000228881836,
-      "last_update": "2026-12-31T01:11:13.915598",
+      "last_update": "2027-01-01T01:30:06.652823",
       "history": {
         "dates": [
           "2026-12-22",
@@ -13129,7 +13207,7 @@
       "sector": "Industrials",
       "currency": "BRL",
       "last_price": 1.1100000143051147,
-      "last_update": "2026-12-31T01:11:14.442143",
+      "last_update": "2027-01-01T01:30:07.261358",
       "history": {
         "dates": [
           "2026-12-22",
@@ -13192,15 +13270,17 @@
       "sector": "Consumer Cyclical",
       "currency": "BRL",
       "last_price": 34.15999984741211,
-      "last_update": "2026-12-31T01:11:15.318317",
+      "last_update": "2027-01-01T01:30:08.066878",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
+          34.16,
           34.16,
           34.16,
           34.16,
@@ -13210,6 +13290,7 @@
           0,
           0,
           500,
+          0,
           0
         ]
       },
@@ -13238,17 +13319,19 @@
       "sector": "Consumer Cyclical",
       "currency": "BRL",
       "last_price": 29.489999771118164,
-      "last_update": "2026-12-31T01:11:15.840015",
+      "last_update": "2027-01-01T01:30:08.546828",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
           28.24,
           28.24,
+          29.49,
           29.49,
           29.49
         ],
@@ -13256,6 +13339,7 @@
           100,
           0,
           800,
+          0,
           0
         ]
       },
@@ -13270,10 +13354,10 @@
         ]
       },
       "stats": {
-        "avg_price": 28.864999771118164,
+        "avg_price": 28.989999771118164,
         "min_price": 28.239999771118164,
         "max_price": 29.489999771118164,
-        "volatility": 2.555551849632526
+        "volatility": 2.213172822470077
       }
     },
     "CTSA3.SA": {
@@ -13282,21 +13366,24 @@
       "sector": "Consumer Cyclical",
       "currency": "BRL",
       "last_price": 2.0,
-      "last_update": "2026-12-31T01:11:16.330025",
+      "last_update": "2027-01-01T01:30:09.017000",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
+          2.0,
           2.0,
           2.0,
           2.0,
           2.0
         ],
         "volumes": [
+          0,
           0,
           0,
           0,
@@ -13364,21 +13451,24 @@
       "sector": "Consumer Cyclical",
       "currency": "BRL",
       "last_price": 1.2899999618530273,
-      "last_update": "2026-12-31T01:11:16.821687",
+      "last_update": "2027-01-01T01:30:09.530593",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
+          1.29,
           1.29,
           1.29,
           1.29,
           1.29
         ],
         "volumes": [
+          0,
           0,
           0,
           0,
@@ -13434,7 +13524,7 @@
       "sector": "Real Estate",
       "currency": "BRL",
       "last_price": 26.760000228881836,
-      "last_update": "2026-12-31T01:11:17.505357",
+      "last_update": "2027-01-01T01:30:10.002183",
       "history": {
         "dates": [
           "2026-12-22",
@@ -13515,7 +13605,7 @@
       "sector": "Consumer Cyclical",
       "currency": "BRL",
       "last_price": 0.6200000047683716,
-      "last_update": "2026-12-31T01:11:17.932215",
+      "last_update": "2027-01-01T01:30:10.537219",
       "history": {
         "dates": [
           "2026-12-22",
@@ -13584,7 +13674,7 @@
       "sector": "Financial Services",
       "currency": "BRL",
       "last_price": 19.149999618530273,
-      "last_update": "2026-12-31T01:11:18.434446",
+      "last_update": "2027-01-01T01:30:11.006818",
       "history": {
         "dates": [
           "2026-12-22",
@@ -13659,7 +13749,7 @@
       "sector": "Consumer Cyclical",
       "currency": "BRL",
       "last_price": 20.139999389648438,
-      "last_update": "2026-12-31T01:11:18.893824",
+      "last_update": "2027-01-01T01:30:11.613248",
       "history": {
         "dates": [
           "2026-12-22",
@@ -13744,7 +13834,7 @@
       "sector": "Consumer Cyclical",
       "currency": "BRL",
       "last_price": 19.110000610351562,
-      "last_update": "2026-12-31T01:11:19.313081",
+      "last_update": "2027-01-01T01:30:12.009438",
       "history": {
         "dates": [
           "2026-12-22",
@@ -13785,7 +13875,7 @@
       "sector": "Healthcare",
       "currency": "BRL",
       "last_price": 2.8399999141693115,
-      "last_update": "2026-12-31T01:11:19.803257",
+      "last_update": "2027-01-01T01:30:12.602365",
       "history": {
         "dates": [
           "2026-12-22",
@@ -13860,7 +13950,7 @@
       "sector": "Communication Services",
       "currency": "BRL",
       "last_price": 20.670000076293945,
-      "last_update": "2026-12-31T01:11:20.201104",
+      "last_update": "2027-01-01T01:30:13.163413",
       "history": {
         "dates": [
           "2026-12-22",
@@ -13917,7 +14007,7 @@
       "sector": "Basic Materials",
       "currency": "BRL",
       "last_price": 6.599999904632568,
-      "last_update": "2026-12-31T01:11:20.738966",
+      "last_update": "2027-01-01T01:30:13.667161",
       "history": {
         "dates": [
           "2026-12-22",
@@ -13982,7 +14072,7 @@
       "sector": "Basic Materials",
       "currency": "BRL",
       "last_price": 6.590000152587891,
-      "last_update": "2026-12-31T01:11:21.095059",
+      "last_update": "2027-01-01T01:30:14.158347",
       "history": {
         "dates": [
           "2026-12-22",
@@ -14043,7 +14133,7 @@
       "sector": "Real Estate",
       "currency": "BRL",
       "last_price": 8.890000343322754,
-      "last_update": "2026-12-31T01:11:21.554006",
+      "last_update": "2027-01-01T01:30:14.621512",
       "history": {
         "dates": [
           "2026-12-22",
@@ -14130,7 +14220,7 @@
       "sector": "Healthcare",
       "currency": "BRL",
       "last_price": 4.869999885559082,
-      "last_update": "2026-12-31T01:11:21.944101",
+      "last_update": "2027-01-01T01:30:14.991039",
       "history": {
         "dates": [
           "2026-12-22",
@@ -14171,21 +14261,24 @@
       "sector": "Consumer Cyclical",
       "currency": "BRL",
       "last_price": 6.170000076293945,
-      "last_update": "2026-12-31T01:11:22.386621",
+      "last_update": "2027-01-01T01:30:15.510218",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
+          6.17,
           6.17,
           6.17,
           6.17,
           6.17
         ],
         "volumes": [
+          0,
           0,
           0,
           0,
@@ -14249,7 +14342,7 @@
       "sector": "Consumer Cyclical",
       "currency": "BRL",
       "last_price": 3.5899999141693115,
-      "last_update": "2026-12-31T01:11:23.146357",
+      "last_update": "2027-01-01T01:30:16.054881",
       "history": {
         "dates": [
           "2026-12-22",
@@ -14324,7 +14417,7 @@
       "sector": "Communication Services",
       "currency": "BRL",
       "last_price": 6.0,
-      "last_update": "2026-12-31T01:11:23.479680",
+      "last_update": "2027-01-01T01:30:16.441859",
       "history": {
         "dates": [
           "2026-12-22",
@@ -14365,7 +14458,7 @@
       "sector": "Communication Services",
       "currency": "BRL",
       "last_price": 1.600000023841858,
-      "last_update": "2026-12-31T01:11:23.925692",
+      "last_update": "2027-01-01T01:30:16.868949",
       "history": {
         "dates": [
           "2026-12-22",
@@ -14406,7 +14499,7 @@
       "sector": "Basic Materials",
       "currency": "BRL",
       "last_price": 4.179999828338623,
-      "last_update": "2026-12-31T01:11:24.663169",
+      "last_update": "2027-01-01T01:30:17.895751",
       "history": {
         "dates": [
           "2026-12-22",
@@ -14509,7 +14602,7 @@
       "sector": "Industrials",
       "currency": "BRL",
       "last_price": 10.010000228881836,
-      "last_update": "2026-12-31T01:11:25.123001",
+      "last_update": "2027-01-01T01:30:18.375514",
       "history": {
         "dates": [
           "2026-12-22",
@@ -14590,7 +14683,7 @@
       "sector": "Industrials",
       "currency": "BRL",
       "last_price": 10.930000305175781,
-      "last_update": "2026-12-31T01:11:25.603755",
+      "last_update": "2027-01-01T01:30:18.899529",
       "history": {
         "dates": [
           "2026-12-22",
@@ -14673,7 +14766,7 @@
       "sector": "Industrials",
       "currency": "BRL",
       "last_price": 6.989999771118164,
-      "last_update": "2026-12-31T01:11:26.025479",
+      "last_update": "2027-01-01T01:30:19.374098",
       "history": {
         "dates": [
           "2026-12-22",
@@ -14758,21 +14851,24 @@
       "sector": "N/A",
       "currency": "BRL",
       "last_price": 0.17000000178813934,
-      "last_update": "2026-12-31T01:11:26.350164",
+      "last_update": "2027-01-01T01:30:19.762980",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
+          0.17,
           0.17,
           0.17,
           0.17,
           0.17
         ],
         "volumes": [
+          0,
           0,
           0,
           0,
@@ -14796,7 +14892,7 @@
       "sector": "Utilities",
       "currency": "BRL",
       "last_price": 26.34000015258789,
-      "last_update": "2026-12-31T01:11:26.868765",
+      "last_update": "2027-01-01T01:30:20.279583",
       "history": {
         "dates": [
           "2026-12-22",
@@ -14951,21 +15047,24 @@
       "sector": "Utilities",
       "currency": "BRL",
       "last_price": 51.52000045776367,
-      "last_update": "2026-12-31T01:11:27.341414",
+      "last_update": "2027-01-01T01:30:20.750952",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
+          51.52,
           51.52,
           51.52,
           51.52,
           51.52
         ],
         "volumes": [
+          0,
           0,
           0,
           0,
@@ -15109,17 +15208,19 @@
       "sector": "Utilities",
       "currency": "BRL",
       "last_price": 34.5,
-      "last_update": "2026-12-31T01:11:27.815779",
+      "last_update": "2027-01-01T01:30:21.213827",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
           32.0,
           32.0,
+          34.5,
           34.5,
           34.5
         ],
@@ -15127,6 +15228,7 @@
           0,
           0,
           200,
+          0,
           0
         ]
       },
@@ -15247,10 +15349,10 @@
         ]
       },
       "stats": {
-        "avg_price": 33.25,
+        "avg_price": 33.5,
         "min_price": 32.0,
         "max_price": 34.5,
-        "volatility": 4.510548978043951
+        "volatility": 3.90625
       }
     },
     "EMBJ3.SA": {
@@ -15259,7 +15361,7 @@
       "sector": "Industrials",
       "currency": "BRL",
       "last_price": 114.9800033569336,
-      "last_update": "2026-12-31T01:11:28.793680",
+      "last_update": "2027-01-01T01:30:22.269378",
       "history": {
         "dates": [
           "2026-12-22",
@@ -15400,7 +15502,7 @@
       "sector": "Utilities",
       "currency": "BRL",
       "last_price": 27.040000915527344,
-      "last_update": "2026-12-31T01:11:29.268940",
+      "last_update": "2027-01-01T01:30:22.734668",
       "history": {
         "dates": [
           "2026-12-22",
@@ -15445,7 +15547,7 @@
       "sector": "Utilities",
       "currency": "BRL",
       "last_price": 11.680000305175781,
-      "last_update": "2026-12-31T01:11:29.776347",
+      "last_update": "2027-01-01T01:30:23.232749",
       "history": {
         "dates": [
           "2026-12-22",
@@ -15568,7 +15670,7 @@
       "sector": "Utilities",
       "currency": "BRL",
       "last_price": 9.489999771118164,
-      "last_update": "2026-12-31T01:11:30.216303",
+      "last_update": "2027-01-01T01:30:23.781147",
       "history": {
         "dates": [
           "2026-12-22",
@@ -15687,7 +15789,7 @@
       "sector": "Utilities",
       "currency": "BRL",
       "last_price": 49.439998626708984,
-      "last_update": "2026-12-31T01:11:30.660606",
+      "last_update": "2027-01-01T01:30:24.281260",
       "history": {
         "dates": [
           "2026-12-22",
@@ -15802,7 +15904,7 @@
       "sector": "Consumer Cyclical",
       "currency": "BRL",
       "last_price": 6.650000095367432,
-      "last_update": "2026-12-31T01:11:31.070364",
+      "last_update": "2027-01-01T01:30:24.661527",
       "history": {
         "dates": [
           "2026-12-22",
@@ -15847,7 +15949,7 @@
       "sector": "Utilities",
       "currency": "BRL",
       "last_price": 25.670000076293945,
-      "last_update": "2026-12-31T01:11:31.579518",
+      "last_update": "2027-01-01T01:30:25.161924",
       "history": {
         "dates": [
           "2026-12-22",
@@ -15948,7 +16050,7 @@
       "sector": "Utilities",
       "currency": "BRL",
       "last_price": 25.489999771118164,
-      "last_update": "2026-12-31T01:11:32.049738",
+      "last_update": "2027-01-01T01:30:25.689381",
       "history": {
         "dates": [
           "2026-12-22",
@@ -16055,7 +16157,7 @@
       "sector": "Basic Materials",
       "currency": "BRL",
       "last_price": 1.0299999713897705,
-      "last_update": "2026-12-31T01:11:32.561845",
+      "last_update": "2027-01-01T01:30:26.228325",
       "history": {
         "dates": [
           "2026-12-22",
@@ -16116,7 +16218,7 @@
       "sector": "Utilities",
       "currency": "BRL",
       "last_price": 4.570000171661377,
-      "last_update": "2026-12-31T01:11:33.086976",
+      "last_update": "2027-01-01T01:30:26.684378",
       "history": {
         "dates": [
           "2026-12-22",
@@ -16205,21 +16307,24 @@
       "sector": "Utilities",
       "currency": "BRL",
       "last_price": 6.849999904632568,
-      "last_update": "2026-12-31T01:11:33.547130",
+      "last_update": "2027-01-01T01:30:27.147273",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
+          6.85,
           6.85,
           6.85,
           6.85,
           6.85
         ],
         "volumes": [
+          0,
           0,
           0,
           0,
@@ -16289,21 +16394,24 @@
       "sector": "Utilities",
       "currency": "BRL",
       "last_price": 6.5,
-      "last_update": "2026-12-31T01:11:33.972561",
+      "last_update": "2027-01-01T01:30:27.620436",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
+          6.5,
           6.5,
           6.5,
           6.5,
           6.5
         ],
         "volumes": [
+          0,
           0,
           0,
           0,
@@ -16373,21 +16481,24 @@
       "sector": "Utilities",
       "currency": "BRL",
       "last_price": 6.5,
-      "last_update": "2026-12-31T01:11:34.418218",
+      "last_update": "2027-01-01T01:30:28.132262",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
+          6.5,
           6.5,
           6.5,
           6.5,
           6.5
         ],
         "volumes": [
+          0,
           0,
           0,
           0,
@@ -16457,7 +16568,7 @@
       "sector": "Utilities",
       "currency": "BRL",
       "last_price": 34.720001220703125,
-      "last_update": "2026-12-31T01:11:34.923484",
+      "last_update": "2027-01-01T01:30:28.692172",
       "history": {
         "dates": [
           "2026-12-22",
@@ -16558,7 +16669,7 @@
       "sector": "Consumer Cyclical",
       "currency": "BRL",
       "last_price": 5.869999885559082,
-      "last_update": "2026-12-31T01:11:35.341758",
+      "last_update": "2027-01-01T01:30:29.168643",
       "history": {
         "dates": [
           "2026-12-22",
@@ -16611,21 +16722,24 @@
       "sector": "Consumer Cyclical",
       "currency": "BRL",
       "last_price": 3.009999990463257,
-      "last_update": "2026-12-31T01:11:36.122668",
+      "last_update": "2027-01-01T01:30:29.556497",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
+          3.01,
           3.01,
           3.01,
           3.01,
           3.01
         ],
         "volumes": [
+          0,
           0,
           0,
           0,
@@ -16649,16 +16763,18 @@
       "sector": "Consumer Cyclical",
       "currency": "BRL",
       "last_price": 1.7899999618530273,
-      "last_update": "2026-12-31T01:11:36.596862",
+      "last_update": "2027-01-01T01:30:29.997617",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
           1.5,
+          1.79,
           1.79,
           1.79,
           1.79
@@ -16666,6 +16782,7 @@
         "volumes": [
           0,
           100,
+          0,
           0,
           0
         ]
@@ -16675,10 +16792,10 @@
         "values": []
       },
       "stats": {
-        "avg_price": 1.7174999713897705,
+        "avg_price": 1.731999969482422,
         "min_price": 1.5,
         "max_price": 1.7899999618530273,
-        "volatility": 11.162103736055107
+        "volatility": 9.666665395100916
       }
     },
     "ETER3.SA": {
@@ -16687,7 +16804,7 @@
       "sector": "Industrials",
       "currency": "BRL",
       "last_price": 3.7899999618530273,
-      "last_update": "2026-12-31T01:11:37.107160",
+      "last_update": "2027-01-01T01:30:30.554695",
       "history": {
         "dates": [
           "2026-12-22",
@@ -16830,15 +16947,17 @@
       "sector": "Industrials",
       "currency": "BRL",
       "last_price": 17.75,
-      "last_update": "2026-12-31T01:11:37.663850",
+      "last_update": "2027-01-01T01:30:31.088188",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
+          17.75,
           17.75,
           17.75,
           17.75,
@@ -16846,6 +16965,7 @@
         ],
         "volumes": [
           100,
+          0,
           0,
           0,
           0
@@ -16906,7 +17026,7 @@
       "sector": "Industrials",
       "currency": "BRL",
       "last_price": 18.139999389648438,
-      "last_update": "2026-12-31T01:11:38.194255",
+      "last_update": "2027-01-01T01:30:31.593712",
       "history": {
         "dates": [
           "2026-12-22",
@@ -16985,7 +17105,7 @@
       "sector": "Real Estate",
       "currency": "BRL",
       "last_price": 2.609999895095825,
-      "last_update": "2026-12-31T01:11:38.962872",
+      "last_update": "2027-01-01T01:30:32.390671",
       "history": {
         "dates": [
           "2026-12-22",
@@ -17068,7 +17188,7 @@
       "sector": "Real Estate",
       "currency": "BRL",
       "last_price": 9.550000190734863,
-      "last_update": "2026-12-31T01:11:39.423727",
+      "last_update": "2027-01-01T01:30:32.875975",
       "history": {
         "dates": [
           "2026-12-22",
@@ -17179,25 +17299,28 @@
       "sector": "Basic Materials",
       "currency": "BRL",
       "last_price": 7.78000020980835,
-      "last_update": "2026-12-31T01:11:39.889979",
+      "last_update": "2027-01-01T01:30:33.356627",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
           8.0,
           8.0,
           8.0,
+          7.78,
           7.78
         ],
         "volumes": [
           500,
           200,
           0,
-          500
+          500,
+          0
         ]
       },
       "dividends": {
@@ -17317,10 +17440,10 @@
         ]
       },
       "stats": {
-        "avg_price": 7.945000052452087,
+        "avg_price": 7.91200008392334,
         "min_price": 7.78000020980835,
         "max_price": 8.0,
-        "volatility": 1.5877117261101317
+        "volatility": 1.374998688697815
       }
     },
     "FESA4.SA": {
@@ -17329,7 +17452,7 @@
       "sector": "Basic Materials",
       "currency": "BRL",
       "last_price": 4.46999979019165,
-      "last_update": "2026-12-31T01:11:40.449696",
+      "last_update": "2027-01-01T01:30:33.874193",
       "history": {
         "dates": [
           "2026-12-22",
@@ -17478,7 +17601,7 @@
       "sector": "Basic Materials",
       "currency": "BRL",
       "last_price": 2.490000009536743,
-      "last_update": "2026-12-31T01:11:40.850824",
+      "last_update": "2027-01-01T01:30:34.350173",
       "history": {
         "dates": [
           "2026-12-22",
@@ -17525,15 +17648,17 @@
       "sector": "Real Estate",
       "currency": "BRL",
       "last_price": 5.090000152587891,
-      "last_update": "2026-12-31T01:11:41.638843",
+      "last_update": "2027-01-01T01:30:35.267699",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
+          5.09,
           5.09,
           5.09,
           5.09,
@@ -17543,7 +17668,8 @@
           0,
           0,
           0,
-          400
+          400,
+          0
         ]
       },
       "dividends": {
@@ -17577,21 +17703,24 @@
       "sector": "Financial Services",
       "currency": "BRL",
       "last_price": 32.939998626708984,
-      "last_update": "2026-12-31T01:11:42.074573",
+      "last_update": "2027-01-01T01:30:35.757614",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
+          32.94,
           32.94,
           32.94,
           32.94,
           32.94
         ],
         "volumes": [
+          0,
           0,
           0,
           0,
@@ -17657,7 +17786,7 @@
       "sector": "Communication Services",
       "currency": "BRL",
       "last_price": 7.090000152587891,
-      "last_update": "2026-12-31T01:11:42.765174",
+      "last_update": "2027-01-01T01:30:36.488879",
       "history": {
         "dates": [
           "2026-12-22",
@@ -17724,7 +17853,7 @@
       "sector": "Healthcare",
       "currency": "BRL",
       "last_price": 21.899999618530273,
-      "last_update": "2026-12-31T01:11:43.260843",
+      "last_update": "2027-01-01T01:30:37.024855",
       "history": {
         "dates": [
           "2026-12-22",
@@ -17851,7 +17980,7 @@
       "sector": "Consumer Cyclical",
       "currency": "BRL",
       "last_price": 19.950000762939453,
-      "last_update": "2026-12-31T01:11:43.709342",
+      "last_update": "2027-01-01T01:30:37.486957",
       "history": {
         "dates": [
           "2026-12-22",
@@ -17994,21 +18123,24 @@
       "sector": "Consumer Cyclical",
       "currency": "BRL",
       "last_price": 205.0,
-      "last_update": "2026-12-31T01:11:44.208819",
+      "last_update": "2027-01-01T01:30:37.925621",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
+          205.0,
           205.0,
           205.0,
           205.0,
           205.0
         ],
         "volumes": [
+          0,
           0,
           0,
           0,
@@ -18042,15 +18174,17 @@
       "sector": "Utilities",
       "currency": "BRL",
       "last_price": 33.0,
-      "last_update": "2026-12-31T01:11:44.655588",
+      "last_update": "2027-01-01T01:30:38.395986",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
+          33.0,
           33.0,
           33.0,
           33.0,
@@ -18058,6 +18192,7 @@
         ],
         "volumes": [
           200,
+          0,
           0,
           0,
           0
@@ -18168,7 +18303,7 @@
       "sector": "Utilities",
       "currency": "BRL",
       "last_price": 32.5099983215332,
-      "last_update": "2026-12-31T01:11:45.205164",
+      "last_update": "2027-01-01T01:30:38.883810",
       "history": {
         "dates": [
           "2026-12-22",
@@ -18299,7 +18434,7 @@
       "sector": "Consumer Cyclical",
       "currency": "BRL",
       "last_price": 0.20000000298023224,
-      "last_update": "2026-12-31T01:11:45.686563",
+      "last_update": "2027-01-01T01:30:39.345270",
       "history": {
         "dates": [
           "2026-12-22",
@@ -18356,7 +18491,7 @@
       "sector": "Basic Materials",
       "currency": "BRL",
       "last_price": 21.989999771118164,
-      "last_update": "2026-12-31T01:11:46.195510",
+      "last_update": "2027-01-01T01:30:39.871081",
       "history": {
         "dates": [
           "2026-12-22",
@@ -18533,7 +18668,7 @@
       "sector": "Basic Materials",
       "currency": "BRL",
       "last_price": 25.40999984741211,
-      "last_update": "2026-12-31T01:11:46.755057",
+      "last_update": "2027-01-01T01:30:40.420505",
       "history": {
         "dates": [
           "2026-12-22",
@@ -18766,7 +18901,7 @@
       "sector": "Industrials",
       "currency": "BRL",
       "last_price": 10.470000267028809,
-      "last_update": "2026-12-31T01:11:47.119687",
+      "last_update": "2027-01-01T01:30:40.874753",
       "history": {
         "dates": [
           "2026-12-22",
@@ -18819,7 +18954,7 @@
       "sector": "Consumer Cyclical",
       "currency": "BRL",
       "last_price": 4.28000020980835,
-      "last_update": "2026-12-31T01:11:47.546079",
+      "last_update": "2027-01-01T01:30:41.386781",
       "history": {
         "dates": [
           "2026-12-22",
@@ -18878,7 +19013,7 @@
       "sector": "Basic Materials",
       "currency": "BRL",
       "last_price": 10.15999984741211,
-      "last_update": "2026-12-31T01:11:48.063353",
+      "last_update": "2027-01-01T01:30:41.908932",
       "history": {
         "dates": [
           "2026-12-22",
@@ -19049,7 +19184,7 @@
       "sector": "Basic Materials",
       "currency": "BRL",
       "last_price": 11.5,
-      "last_update": "2026-12-31T01:11:48.771599",
+      "last_update": "2027-01-01T01:30:42.461985",
       "history": {
         "dates": [
           "2026-12-22",
@@ -19276,21 +19411,24 @@
       "sector": "Utilities",
       "currency": "BRL",
       "last_price": 19.959999084472656,
-      "last_update": "2026-12-31T01:11:49.147408",
+      "last_update": "2027-01-01T01:30:43.006763",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
+          19.96,
           19.96,
           19.96,
           19.96,
           19.96
         ],
         "volumes": [
+          0,
           0,
           0,
           0,
@@ -19326,7 +19464,7 @@
       "sector": "Consumer Cyclical",
       "currency": "BRL",
       "last_price": 3.5,
-      "last_update": "2026-12-31T01:11:49.614142",
+      "last_update": "2027-01-01T01:30:43.499370",
       "history": {
         "dates": [
           "2026-12-22",
@@ -19517,7 +19655,7 @@
       "sector": "Real Estate",
       "currency": "BRL",
       "last_price": 2.609999895095825,
-      "last_update": "2026-12-31T01:11:50.072781",
+      "last_update": "2027-01-01T01:30:44.230432",
       "history": {
         "dates": [
           "2026-12-22",
@@ -19562,17 +19700,19 @@
       "sector": "Industrials",
       "currency": "BRL",
       "last_price": 2.4100000858306885,
-      "last_update": "2026-12-31T01:11:50.476374",
+      "last_update": "2027-01-01T01:30:44.661510",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
           2.36,
           2.35,
+          2.41,
           2.41,
           2.41
         ],
@@ -19580,6 +19720,7 @@
           400,
           900,
           100,
+          0,
           0
         ]
       },
@@ -19588,10 +19729,10 @@
         "values": []
       },
       "stats": {
-        "avg_price": 2.3824999928474426,
+        "avg_price": 2.388000011444092,
         "min_price": 2.3499999046325684,
         "max_price": 2.4100000858306885,
-        "volatility": 1.610407359699271
+        "volatility": 1.361948470927822
       }
     },
     "HAGA4.SA": {
@@ -19600,7 +19741,7 @@
       "sector": "Industrials",
       "currency": "BRL",
       "last_price": 1.659999966621399,
-      "last_update": "2026-12-31T01:11:50.866548",
+      "last_update": "2027-01-01T01:30:45.175697",
       "history": {
         "dates": [
           "2026-12-22",
@@ -19641,7 +19782,7 @@
       "sector": "Financial Services",
       "currency": "BRL",
       "last_price": 5.139999866485596,
-      "last_update": "2026-12-31T01:11:51.251218",
+      "last_update": "2027-01-01T01:30:45.631295",
       "history": {
         "dates": [
           "2026-12-22",
@@ -19706,7 +19847,7 @@
       "sector": "Real Estate",
       "currency": "BRL",
       "last_price": 1.190000057220459,
-      "last_update": "2026-12-31T01:11:51.742930",
+      "last_update": "2027-01-01T01:30:46.139759",
       "history": {
         "dates": [
           "2026-12-22",
@@ -19779,7 +19920,7 @@
       "sector": "Real Estate",
       "currency": "BRL",
       "last_price": 1.4800000190734863,
-      "last_update": "2026-12-31T01:11:52.161307",
+      "last_update": "2027-01-01T01:30:46.569754",
       "history": {
         "dates": [
           "2026-12-22",
@@ -19808,7 +19949,7 @@
           "2026-01-02"
         ],
         "values": [
-          0.4856
+          0.8741
         ]
       },
       "stats": {
@@ -19824,7 +19965,7 @@
       "sector": "Industrials",
       "currency": "BRL",
       "last_price": 3.509999990463257,
-      "last_update": "2026-12-31T01:11:52.521707",
+      "last_update": "2027-01-01T01:30:46.979943",
       "history": {
         "dates": [
           "2026-12-22",
@@ -19865,7 +20006,7 @@
       "sector": "Real Estate",
       "currency": "BRL",
       "last_price": 32.52000045776367,
-      "last_update": "2026-12-31T01:11:53.096854",
+      "last_update": "2027-01-01T01:30:47.536886",
       "history": {
         "dates": [
           "2026-12-22",
@@ -19938,21 +20079,24 @@
       "sector": "Consumer Defensive",
       "currency": "BRL",
       "last_price": 96.0,
-      "last_update": "2026-12-31T01:11:53.793511",
+      "last_update": "2027-01-01T01:30:48.251227",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
+          96.0,
           96.0,
           96.0,
           96.0,
           96.0
         ],
         "volumes": [
+          0,
           0,
           0,
           0,
@@ -19976,21 +20120,24 @@
       "sector": "Consumer Defensive",
       "currency": "BRL",
       "last_price": 5.989999771118164,
-      "last_update": "2026-12-31T01:11:54.220177",
+      "last_update": "2027-01-01T01:30:48.759600",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
+          5.99,
           5.99,
           5.99,
           5.99,
           5.99
         ],
         "volumes": [
+          0,
           0,
           0,
           0,
@@ -20014,21 +20161,24 @@
       "sector": "N/A",
       "currency": "BRL",
       "last_price": 3.299999952316284,
-      "last_update": "2026-12-31T01:11:55.000201",
+      "last_update": "2027-01-01T01:30:49.534444",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
+          3.3,
           3.3,
           3.3,
           3.3,
           3.3
         ],
         "volumes": [
+          0,
           0,
           0,
           0,
@@ -20052,7 +20202,7 @@
       "sector": "Consumer Cyclical",
       "currency": "BRL",
       "last_price": 7.889999866485596,
-      "last_update": "2026-12-31T01:11:55.440906",
+      "last_update": "2027-01-01T01:30:49.974072",
       "history": {
         "dates": [
           "2026-12-22",
@@ -20093,7 +20243,7 @@
       "sector": "Healthcare",
       "currency": "BRL",
       "last_price": 22.100000381469727,
-      "last_update": "2026-12-31T01:11:56.281489",
+      "last_update": "2027-01-01T01:30:50.826265",
       "history": {
         "dates": [
           "2026-12-22",
@@ -20234,7 +20384,7 @@
       "sector": "Industrials",
       "currency": "BRL",
       "last_price": 0.6700000166893005,
-      "last_update": "2026-12-31T01:11:56.655561",
+      "last_update": "2027-01-01T01:30:51.218484",
       "history": {
         "dates": [
           "2026-12-22",
@@ -20275,7 +20425,7 @@
       "sector": "Real Estate",
       "currency": "BRL",
       "last_price": 3.200000047683716,
-      "last_update": "2026-12-31T01:11:57.513699",
+      "last_update": "2027-01-01T01:30:52.078492",
       "history": {
         "dates": [
           "2026-12-22",
@@ -20362,7 +20512,7 @@
       "sector": "Real Estate",
       "currency": "BRL",
       "last_price": 9.850000381469727,
-      "last_update": "2026-12-31T01:11:57.897314",
+      "last_update": "2027-01-01T01:30:52.471448",
       "history": {
         "dates": [
           "2026-12-22",
@@ -20423,7 +20573,7 @@
       "sector": "Real Estate",
       "currency": "BRL",
       "last_price": 22.860000610351562,
-      "last_update": "2026-12-31T01:11:58.260829",
+      "last_update": "2027-01-01T01:30:52.930390",
       "history": {
         "dates": [
           "2026-12-22",
@@ -20488,7 +20638,7 @@
       "sector": "Industrials",
       "currency": "BRL",
       "last_price": 0.7799999713897705,
-      "last_update": "2026-12-31T01:11:58.653573",
+      "last_update": "2027-01-01T01:30:53.398190",
       "history": {
         "dates": [
           "2026-12-22",
@@ -20533,7 +20683,7 @@
       "sector": "Industrials",
       "currency": "BRL",
       "last_price": 0.8999999761581421,
-      "last_update": "2026-12-31T01:11:59.118402",
+      "last_update": "2027-01-01T01:30:53.940105",
       "history": {
         "dates": [
           "2026-12-22",
@@ -20578,7 +20728,7 @@
       "sector": "Industrials",
       "currency": "BRL",
       "last_price": 15.989999771118164,
-      "last_update": "2026-12-31T01:12:00.032051",
+      "last_update": "2027-01-01T01:30:54.673126",
       "history": {
         "dates": [
           "2026-12-22",
@@ -20655,7 +20805,7 @@
       "sector": "Financial Services",
       "currency": "BRL",
       "last_price": 58.95000076293945,
-      "last_update": "2026-12-31T01:12:00.505531",
+      "last_update": "2027-01-01T01:30:55.163159",
       "history": {
         "dates": [
           "2026-12-22",
@@ -20718,7 +20868,7 @@
       "sector": "Utilities",
       "currency": "BRL",
       "last_price": 35.27000045776367,
-      "last_update": "2026-12-31T01:12:01.110453",
+      "last_update": "2027-01-01T01:30:55.665639",
       "history": {
         "dates": [
           "2026-12-22",
@@ -20903,7 +21053,7 @@
       "sector": "Utilities",
       "currency": "BRL",
       "last_price": 26.100000381469727,
-      "last_update": "2026-12-31T01:12:01.669539",
+      "last_update": "2027-01-01T01:30:56.212987",
       "history": {
         "dates": [
           "2026-12-22",
@@ -21084,7 +21234,7 @@
       "sector": "Industrials",
       "currency": "BRL",
       "last_price": 13.289999961853027,
-      "last_update": "2026-12-31T01:12:02.240902",
+      "last_update": "2027-01-01T01:30:56.795553",
       "history": {
         "dates": [
           "2026-12-22",
@@ -21417,7 +21567,7 @@
       "sector": "Industrials",
       "currency": "BRL",
       "last_price": 12.9399995803833,
-      "last_update": "2026-12-31T01:12:02.841320",
+      "last_update": "2027-01-01T01:30:57.372892",
       "history": {
         "dates": [
           "2026-12-22",
@@ -21746,7 +21896,7 @@
       "sector": "Financial Services",
       "currency": "BRL",
       "last_price": 44.0,
-      "last_update": "2026-12-31T01:12:03.401767",
+      "last_update": "2027-01-01T01:30:57.999507",
       "history": {
         "dates": [
           "2026-12-22",
@@ -22355,7 +22505,7 @@
       "sector": "Financial Services",
       "currency": "BRL",
       "last_price": 39.470001220703125,
-      "last_update": "2026-12-31T01:12:04.020780",
+      "last_update": "2027-01-01T01:30:58.515041",
       "history": {
         "dates": [
           "2026-12-22",
@@ -22954,7 +23104,7 @@
       "sector": "Consumer Defensive",
       "currency": "BRL",
       "last_price": 2.1500000953674316,
-      "last_update": "2026-12-31T01:12:04.377307",
+      "last_update": "2027-01-01T01:30:58.984263",
       "history": {
         "dates": [
           "2026-12-22",
@@ -23009,7 +23159,7 @@
       "sector": "Real Estate",
       "currency": "BRL",
       "last_price": 2.740000009536743,
-      "last_update": "2026-12-31T01:12:04.909638",
+      "last_update": "2027-01-01T01:30:59.477510",
       "history": {
         "dates": [
           "2026-12-22",
@@ -23060,7 +23210,7 @@
       "sector": "Real Estate",
       "currency": "BRL",
       "last_price": 9.739999771118164,
-      "last_update": "2026-12-31T01:12:05.439075",
+      "last_update": "2027-01-01T01:30:59.966425",
       "history": {
         "dates": [
           "2026-12-22",
@@ -23231,21 +23381,24 @@
       "sector": "Consumer Defensive",
       "currency": "BRL",
       "last_price": 19.940000534057617,
-      "last_update": "2026-12-31T01:12:05.877536",
+      "last_update": "2027-01-01T01:31:00.450088",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
+          19.94,
           19.94,
           19.94,
           19.94,
           19.94
         ],
         "volumes": [
+          0,
           0,
           0,
           0,
@@ -23311,15 +23464,17 @@
       "sector": "Consumer Defensive",
       "currency": "BRL",
       "last_price": 18.0,
-      "last_update": "2026-12-31T01:12:06.402085",
+      "last_update": "2027-01-01T01:31:00.952116",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
+          18.0,
           18.0,
           18.0,
           18.0,
@@ -23327,6 +23482,7 @@
         ],
         "volumes": [
           500,
+          0,
           0,
           0,
           0
@@ -23397,7 +23553,7 @@
       "sector": "Industrials",
       "currency": "BRL",
       "last_price": 5.690000057220459,
-      "last_update": "2026-12-31T01:12:06.790599",
+      "last_update": "2027-01-01T01:31:01.395717",
       "history": {
         "dates": [
           "2026-12-22",
@@ -23458,7 +23614,7 @@
       "sector": "Industrials",
       "currency": "BRL",
       "last_price": 7.260000228881836,
-      "last_update": "2026-12-31T01:12:07.388960",
+      "last_update": "2027-01-01T01:31:01.917851",
       "history": {
         "dates": [
           "2026-12-22",
@@ -23555,7 +23711,7 @@
       "sector": "Basic Materials",
       "currency": "BRL",
       "last_price": 2.8299999237060547,
-      "last_update": "2026-12-31T01:12:08.346328",
+      "last_update": "2027-01-01T01:31:02.726810",
       "history": {
         "dates": [
           "2026-12-22",
@@ -23710,7 +23866,7 @@
       "sector": "Basic Materials",
       "currency": "BRL",
       "last_price": 2.8299999237060547,
-      "last_update": "2026-12-31T01:12:08.845599",
+      "last_update": "2027-01-01T01:31:03.279646",
       "history": {
         "dates": [
           "2026-12-22",
@@ -23869,7 +24025,7 @@
       "sector": "Basic Materials",
       "currency": "BRL",
       "last_price": 14.0600004196167,
-      "last_update": "2026-12-31T01:12:09.288918",
+      "last_update": "2027-01-01T01:31:03.718666",
       "history": {
         "dates": [
           "2026-12-22",
@@ -24006,7 +24162,7 @@
       "sector": "Real Estate",
       "currency": "BRL",
       "last_price": 9.399999618530273,
-      "last_update": "2026-12-31T01:12:09.692562",
+      "last_update": "2027-01-01T01:31:04.108540",
       "history": {
         "dates": [
           "2026-12-22",
@@ -24057,7 +24213,7 @@
       "sector": "Real Estate",
       "currency": "BRL",
       "last_price": 8.449999809265137,
-      "last_update": "2026-12-31T01:12:10.119468",
+      "last_update": "2027-01-01T01:31:04.489983",
       "history": {
         "dates": [
           "2026-12-22",
@@ -24140,7 +24296,7 @@
       "sector": "Consumer Cyclical",
       "currency": "BRL",
       "last_price": 32.02000045776367,
-      "last_update": "2026-12-31T01:12:10.654167",
+      "last_update": "2027-01-01T01:31:04.958643",
       "history": {
         "dates": [
           "2026-12-22",
@@ -24277,7 +24433,7 @@
       "sector": "Utilities",
       "currency": "BRL",
       "last_price": 2.259999990463257,
-      "last_update": "2026-12-31T01:12:11.344632",
+      "last_update": "2027-01-01T01:31:05.566218",
       "history": {
         "dates": [
           "2026-12-22",
@@ -24356,7 +24512,7 @@
       "sector": "Consumer Cyclical",
       "currency": "BRL",
       "last_price": 1.0399999618530273,
-      "last_update": "2026-12-31T01:12:11.710519",
+      "last_update": "2027-01-01T01:31:05.972784",
       "history": {
         "dates": [
           "2026-12-22",
@@ -24409,7 +24565,7 @@
       "sector": "Real Estate",
       "currency": "BRL",
       "last_price": 19.280000686645508,
-      "last_update": "2026-12-31T01:12:12.919801",
+      "last_update": "2027-01-01T01:31:07.167809",
       "history": {
         "dates": [
           "2026-12-22",
@@ -24482,7 +24638,7 @@
       "sector": "Industrials",
       "currency": "BRL",
       "last_price": 25.899999618530273,
-      "last_update": "2026-12-31T01:12:13.403120",
+      "last_update": "2027-01-01T01:31:07.614780",
       "history": {
         "dates": [
           "2026-12-22",
@@ -24529,7 +24685,7 @@
       "sector": "Real Estate",
       "currency": "BRL",
       "last_price": 0.9700000286102295,
-      "last_update": "2026-12-31T01:12:13.974605",
+      "last_update": "2027-01-01T01:31:08.183095",
       "history": {
         "dates": [
           "2026-12-22",
@@ -24596,7 +24752,7 @@
       "sector": "Consumer Cyclical",
       "currency": "BRL",
       "last_price": 8.579999923706055,
-      "last_update": "2026-12-31T01:12:14.553384",
+      "last_update": "2027-01-01T01:31:08.764988",
       "history": {
         "dates": [
           "2026-12-22",
@@ -24797,7 +24953,7 @@
       "sector": "Energy",
       "currency": "BRL",
       "last_price": 3.799999952316284,
-      "last_update": "2026-12-31T01:12:14.972076",
+      "last_update": "2027-01-01T01:31:09.194749",
       "history": {
         "dates": [
           "2026-12-22",
@@ -24838,7 +24994,7 @@
       "sector": "Industrials",
       "currency": "BRL",
       "last_price": 2.859999895095825,
-      "last_update": "2026-12-31T01:12:16.033818",
+      "last_update": "2027-01-01T01:31:10.877789",
       "history": {
         "dates": [
           "2026-12-22",
@@ -24921,7 +25077,7 @@
       "sector": "Technology",
       "currency": "BRL",
       "last_price": 3.069999933242798,
-      "last_update": "2026-12-31T01:12:16.461307",
+      "last_update": "2027-01-01T01:31:11.409897",
       "history": {
         "dates": [
           "2026-12-22",
@@ -24976,21 +25132,24 @@
       "sector": "Financial Services",
       "currency": "BRL",
       "last_price": 2.8499999046325684,
-      "last_update": "2026-12-31T01:12:16.971572",
+      "last_update": "2027-01-01T01:31:11.805405",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
+          2.85,
           2.85,
           2.85,
           2.85,
           2.85
         ],
         "volumes": [
+          0,
           0,
           0,
           0,
@@ -25014,7 +25173,7 @@
       "sector": "Financial Services",
       "currency": "BRL",
       "last_price": 2.0,
-      "last_update": "2026-12-31T01:12:17.455562",
+      "last_update": "2027-01-01T01:31:12.296115",
       "history": {
         "dates": [
           "2026-12-22",
@@ -25055,7 +25214,7 @@
       "sector": "Healthcare",
       "currency": "BRL",
       "last_price": 4.940000057220459,
-      "last_update": "2026-12-31T01:12:17.957084",
+      "last_update": "2027-01-01T01:31:12.685453",
       "history": {
         "dates": [
           "2026-12-22",
@@ -25108,7 +25267,7 @@
       "sector": "Consumer Defensive",
       "currency": "BRL",
       "last_price": 20.010000228881836,
-      "last_update": "2026-12-31T01:12:18.415465",
+      "last_update": "2027-01-01T01:31:13.214797",
       "history": {
         "dates": [
           "2026-12-22",
@@ -25173,7 +25332,7 @@
       "sector": "Consumer Defensive",
       "currency": "BRL",
       "last_price": 15.380000114440918,
-      "last_update": "2026-12-31T01:12:18.920447",
+      "last_update": "2027-01-01T01:31:13.755848",
       "history": {
         "dates": [
           "2026-12-22",
@@ -25334,7 +25493,7 @@
       "sector": "Real Estate",
       "currency": "BRL",
       "last_price": 16.040000915527344,
-      "last_update": "2026-12-31T01:12:19.464464",
+      "last_update": "2027-01-01T01:31:14.152227",
       "history": {
         "dates": [
           "2026-12-22",
@@ -25385,7 +25544,7 @@
       "sector": "Consumer Cyclical",
       "currency": "BRL",
       "last_price": 0.7699999809265137,
-      "last_update": "2026-12-31T01:12:19.855642",
+      "last_update": "2027-01-01T01:31:14.660014",
       "history": {
         "dates": [
           "2026-12-22",
@@ -25436,7 +25595,7 @@
       "sector": "Real Estate",
       "currency": "BRL",
       "last_price": 2.190000057220459,
-      "last_update": "2026-12-31T01:12:20.320556",
+      "last_update": "2027-01-01T01:31:15.086577",
       "history": {
         "dates": [
           "2026-12-22",
@@ -25513,7 +25672,7 @@
       "sector": "Basic Materials",
       "currency": "BRL",
       "last_price": 4.980000019073486,
-      "last_update": "2026-12-31T01:12:21.833939",
+      "last_update": "2027-01-01T01:31:16.586865",
       "history": {
         "dates": [
           "2026-12-22",
@@ -25558,7 +25717,7 @@
       "sector": "Consumer Cyclical",
       "currency": "BRL",
       "last_price": 8.289999961853027,
-      "last_update": "2026-12-31T01:12:22.345475",
+      "last_update": "2027-01-01T01:31:17.084466",
       "history": {
         "dates": [
           "2026-12-22",
@@ -25635,7 +25794,7 @@
       "sector": "Industrials",
       "currency": "BRL",
       "last_price": 16.75,
-      "last_update": "2026-12-31T01:12:22.839094",
+      "last_update": "2027-01-01T01:31:17.602068",
       "history": {
         "dates": [
           "2026-12-22",
@@ -25742,7 +25901,7 @@
       "sector": "Technology",
       "currency": "BRL",
       "last_price": 2.180000066757202,
-      "last_update": "2026-12-31T01:12:23.223853",
+      "last_update": "2027-01-01T01:31:18.015156",
       "history": {
         "dates": [
           "2026-12-22",
@@ -25789,21 +25948,24 @@
       "sector": "Consumer Cyclical",
       "currency": "BRL",
       "last_price": 2550.010009765625,
-      "last_update": "2026-12-31T01:12:23.688070",
+      "last_update": "2027-01-01T01:31:18.487130",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
+          2550.01,
           2550.01,
           2550.01,
           2550.01,
           2550.01
         ],
         "volumes": [
+          0,
           0,
           0,
           0,
@@ -25879,21 +26041,24 @@
       "sector": "Consumer Cyclical",
       "currency": "BRL",
       "last_price": 2550.010009765625,
-      "last_update": "2026-12-31T01:12:24.114989",
+      "last_update": "2027-01-01T01:31:19.022055",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
+          2550.01,
           2550.01,
           2550.01,
           2550.01,
           2550.01
         ],
         "volumes": [
+          0,
           0,
           0,
           0,
@@ -25957,17 +26122,19 @@
       "sector": "Consumer Defensive",
       "currency": "BRL",
       "last_price": 17.989999771118164,
-      "last_update": "2026-12-31T01:12:24.544675",
+      "last_update": "2027-01-01T01:31:19.487301",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
           17.99,
           17.6,
+          17.99,
           17.99,
           17.99
         ],
@@ -25975,7 +26142,8 @@
           200,
           300,
           300,
-          1800
+          1800,
+          0
         ]
       },
       "dividends": {
@@ -25995,10 +26163,10 @@
         ]
       },
       "stats": {
-        "avg_price": 17.892499923706055,
+        "avg_price": 17.911999893188476,
         "min_price": 17.600000381469727,
         "max_price": 17.989999771118164,
-        "volatility": 2.1919304912868256
+        "volatility": 1.7897216599787003
       }
     },
     "MNPR3.SA": {
@@ -26007,7 +26175,7 @@
       "sector": "Consumer Defensive",
       "currency": "BRL",
       "last_price": 3.890000104904175,
-      "last_update": "2026-12-31T01:12:25.012671",
+      "last_update": "2027-01-01T01:31:19.997015",
       "history": {
         "dates": [
           "2026-12-22",
@@ -26052,7 +26220,7 @@
       "sector": "Industrials",
       "currency": "BRL",
       "last_price": 15.920000076293945,
-      "last_update": "2026-12-31T01:12:25.512420",
+      "last_update": "2027-01-01T01:31:20.551123",
       "history": {
         "dates": [
           "2026-12-22",
@@ -26175,7 +26343,7 @@
       "sector": "Industrials",
       "currency": "BRL",
       "last_price": 5.570000171661377,
-      "last_update": "2026-12-31T01:12:25.979336",
+      "last_update": "2027-01-01T01:31:21.045575",
       "history": {
         "dates": [
           "2026-12-22",
@@ -26268,7 +26436,7 @@
       "sector": "Real Estate",
       "currency": "BRL",
       "last_price": 4.690000057220459,
-      "last_update": "2026-12-31T01:12:26.435850",
+      "last_update": "2027-01-01T01:31:21.557000",
       "history": {
         "dates": [
           "2026-12-22",
@@ -26359,21 +26527,24 @@
       "sector": "Basic Materials",
       "currency": "BRL",
       "last_price": 37.400001525878906,
-      "last_update": "2026-12-31T01:12:26.950890",
+      "last_update": "2027-01-01T01:31:21.985432",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
+          37.4,
           37.4,
           37.4,
           37.4,
           37.4
         ],
         "volumes": [
+          0,
           0,
           0,
           0,
@@ -26415,21 +26586,24 @@
       "sector": "Basic Materials",
       "currency": "BRL",
       "last_price": 32.0099983215332,
-      "last_update": "2026-12-31T01:12:27.393469",
+      "last_update": "2027-01-01T01:31:22.460362",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
+          32.01,
           32.01,
           32.01,
           32.01,
           32.01
         ],
         "volumes": [
+          0,
           0,
           0,
           0,
@@ -26471,7 +26645,7 @@
       "sector": "Real Estate",
       "currency": "BRL",
       "last_price": 3.180000066757202,
-      "last_update": "2026-12-31T01:12:27.766728",
+      "last_update": "2027-01-01T01:31:22.874570",
       "history": {
         "dates": [
           "2026-12-22",
@@ -26594,21 +26768,24 @@
       "sector": "Industrials",
       "currency": "BRL",
       "last_price": 76.0,
-      "last_update": "2026-12-31T01:12:28.238343",
+      "last_update": "2027-01-01T01:31:23.380507",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
+          76.0,
           76.0,
           76.0,
           76.0,
           76.0
         ],
         "volumes": [
+          0,
           0,
           0,
           0,
@@ -26720,7 +26897,7 @@
       "sector": "Industrials",
       "currency": "BRL",
       "last_price": 40.970001220703125,
-      "last_update": "2026-12-31T01:12:28.691010",
+      "last_update": "2027-01-01T01:31:23.888627",
       "history": {
         "dates": [
           "2026-12-22",
@@ -26841,7 +27018,7 @@
       "sector": "Real Estate",
       "currency": "BRL",
       "last_price": 27.899999618530273,
-      "last_update": "2026-12-31T01:12:29.227957",
+      "last_update": "2027-01-01T01:31:24.414721",
       "history": {
         "dates": [
           "2026-12-22",
@@ -26976,21 +27153,24 @@
       "sector": "Consumer Cyclical",
       "currency": "BRL",
       "last_price": 24.5,
-      "last_update": "2026-12-31T01:12:29.721026",
+      "last_update": "2027-01-01T01:31:24.923484",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
+          24.5,
           24.5,
           24.5,
           24.5,
           24.5
         ],
         "volumes": [
+          0,
           0,
           0,
           0,
@@ -27014,21 +27194,24 @@
       "sector": "Consumer Cyclical",
       "currency": "BRL",
       "last_price": 19.0,
-      "last_update": "2026-12-31T01:12:30.375533",
+      "last_update": "2027-01-01T01:31:25.366217",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
+          19.0,
           19.0,
           19.0,
           19.0,
           19.0
         ],
         "volumes": [
+          0,
           0,
           0,
           0,
@@ -27052,7 +27235,7 @@
       "sector": "Consumer Cyclical",
       "currency": "BRL",
       "last_price": 10.270000457763672,
-      "last_update": "2026-12-31T01:12:30.900902",
+      "last_update": "2027-01-01T01:31:25.865644",
       "history": {
         "dates": [
           "2026-12-22",
@@ -27153,7 +27336,7 @@
       "sector": "Consumer Defensive",
       "currency": "BRL",
       "last_price": 3.8499999046325684,
-      "last_update": "2026-12-31T01:12:31.433034",
+      "last_update": "2027-01-01T01:31:26.331134",
       "history": {
         "dates": [
           "2026-12-22",
@@ -27244,7 +27427,7 @@
       "sector": "Real Estate",
       "currency": "BRL",
       "last_price": 1.3300000429153442,
-      "last_update": "2026-12-31T01:12:33.075295",
+      "last_update": "2027-01-01T01:31:28.259176",
       "history": {
         "dates": [
           "2026-12-22",
@@ -27301,7 +27484,7 @@
       "sector": "Financial Services",
       "currency": "BRL",
       "last_price": 1.059999942779541,
-      "last_update": "2026-12-31T01:12:33.922522",
+      "last_update": "2027-01-01T01:31:29.040242",
       "history": {
         "dates": [
           "2026-12-22",
@@ -27342,7 +27525,7 @@
       "sector": "Basic Materials",
       "currency": "BRL",
       "last_price": 2.7100000381469727,
-      "last_update": "2026-12-31T01:12:34.321034",
+      "last_update": "2027-01-01T01:31:29.576976",
       "history": {
         "dates": [
           "2026-12-22",
@@ -27383,7 +27566,7 @@
       "sector": "Consumer Defensive",
       "currency": "BRL",
       "last_price": 3.7899999618530273,
-      "last_update": "2026-12-31T01:12:34.726368",
+      "last_update": "2027-01-01T01:31:29.964832",
       "history": {
         "dates": [
           "2026-12-22",
@@ -27424,21 +27607,24 @@
       "sector": "Consumer Defensive",
       "currency": "BRL",
       "last_price": 100.0,
-      "last_update": "2026-12-31T01:12:35.868144",
+      "last_update": "2027-01-01T01:31:31.051713",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
+          100.0,
           100.0,
           100.0,
           100.0,
           100.0
         ],
         "volumes": [
+          0,
           0,
           0,
           0,
@@ -27502,7 +27688,7 @@
       "sector": "Healthcare",
       "currency": "BRL",
       "last_price": 25.0,
-      "last_update": "2026-12-31T01:12:36.664117",
+      "last_update": "2027-01-01T01:31:31.856809",
       "history": {
         "dates": [
           "2026-12-22",
@@ -27591,7 +27777,7 @@
       "sector": "Healthcare",
       "currency": "BRL",
       "last_price": 0.5099999904632568,
-      "last_update": "2026-12-31T01:12:37.357807",
+      "last_update": "2027-01-01T01:31:32.509202",
       "history": {
         "dates": [
           "2026-12-22",
@@ -27632,7 +27818,7 @@
       "sector": "Industrials",
       "currency": "BRL",
       "last_price": 8.420000076293945,
-      "last_update": "2026-12-31T01:12:37.704583",
+      "last_update": "2027-01-01T01:31:33.088239",
       "history": {
         "dates": [
           "2026-12-22",
@@ -27677,7 +27863,7 @@
       "sector": "Industrials",
       "currency": "BRL",
       "last_price": 17.959999084472656,
-      "last_update": "2026-12-31T01:12:39.129330",
+      "last_update": "2027-01-01T01:31:34.464220",
       "history": {
         "dates": [
           "2026-12-22",
@@ -27718,7 +27904,7 @@
       "sector": "Energy",
       "currency": "BRL",
       "last_price": 0.1899999976158142,
-      "last_update": "2026-12-31T01:12:39.543306",
+      "last_update": "2027-01-01T01:31:34.876613",
       "history": {
         "dates": [
           "2026-12-22",
@@ -27753,7 +27939,7 @@
       "sector": "Utilities",
       "currency": "BRL",
       "last_price": 21.469999313354492,
-      "last_update": "2026-12-31T01:12:39.882677",
+      "last_update": "2027-01-01T01:31:35.253653",
       "history": {
         "dates": [
           "2026-12-22",
@@ -27798,15 +27984,17 @@
       "sector": "Basic Materials",
       "currency": "BRL",
       "last_price": 28.0,
-      "last_update": "2026-12-31T01:12:41.185177",
+      "last_update": "2027-01-01T01:31:36.579898",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
+          28.0,
           28.0,
           28.0,
           28.0,
@@ -27814,6 +28002,7 @@
         ],
         "volumes": [
           300,
+          0,
           0,
           0,
           0
@@ -27880,25 +28069,28 @@
       "sector": "Basic Materials",
       "currency": "BRL",
       "last_price": 33.97999954223633,
-      "last_update": "2026-12-31T01:12:41.660794",
+      "last_update": "2027-01-01T01:31:37.083741",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
           31.47,
           31.47,
           31.47,
+          33.98,
           33.98
         ],
         "volumes": [
           0,
           0,
           0,
-          100
+          100,
+          0
         ]
       },
       "dividends": {
@@ -27948,10 +28140,10 @@
         ]
       },
       "stats": {
-        "avg_price": 32.09749937057495,
+        "avg_price": 32.473999404907225,
         "min_price": 31.469999313354492,
         "max_price": 33.97999954223633,
-        "volatility": 4.604859674070583
+        "volatility": 3.987925458607655
       }
     },
     "PCAR3.SA": {
@@ -27960,7 +28152,7 @@
       "sector": "Consumer Cyclical",
       "currency": "BRL",
       "last_price": 4.150000095367432,
-      "last_update": "2026-12-31T01:12:42.187404",
+      "last_update": "2027-01-01T01:31:37.577751",
       "history": {
         "dates": [
           "2026-12-22",
@@ -28081,7 +28273,7 @@
       "sector": "Real Estate",
       "currency": "BRL",
       "last_price": 0.11999999731779099,
-      "last_update": "2026-12-31T01:12:42.572390",
+      "last_update": "2027-01-01T01:31:38.019184",
       "history": {
         "dates": [
           "2026-12-22",
@@ -28134,7 +28326,7 @@
       "sector": "Technology",
       "currency": "BRL",
       "last_price": 1.7999999523162842,
-      "last_update": "2026-12-31T01:12:43.039398",
+      "last_update": "2027-01-01T01:31:38.478927",
       "history": {
         "dates": [
           "2026-12-22",
@@ -28179,16 +28371,18 @@
       "sector": "Financial Services",
       "currency": "BRL",
       "last_price": 31.5,
-      "last_update": "2026-12-31T01:12:43.522747",
+      "last_update": "2027-01-01T01:31:38.968127",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
           33.18,
+          31.5,
           31.5,
           31.5,
           31.5
@@ -28196,6 +28390,7 @@
         "volumes": [
           0,
           400,
+          0,
           0,
           0
         ]
@@ -28269,10 +28464,10 @@
         ]
       },
       "stats": {
-        "avg_price": 31.920000076293945,
+        "avg_price": 31.836000061035158,
         "min_price": 31.5,
         "max_price": 33.18000030517578,
-        "volatility": 2.9232930063613853
+        "volatility": 2.531646006214344
       }
     },
     "PEAB4.SA": {
@@ -28281,21 +28476,24 @@
       "sector": "Financial Services",
       "currency": "BRL",
       "last_price": 32.18000030517578,
-      "last_update": "2026-12-31T01:12:43.959098",
+      "last_update": "2027-01-01T01:31:39.529318",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
+          32.18,
           32.18,
           32.18,
           32.18,
           32.18
         ],
         "volumes": [
+          0,
           0,
           0,
           0,
@@ -28375,7 +28573,7 @@
       "sector": "Energy",
       "currency": "BRL",
       "last_price": 47.130001068115234,
-      "last_update": "2026-12-31T01:12:44.435019",
+      "last_update": "2027-01-01T01:31:40.097206",
       "history": {
         "dates": [
           "2026-12-22",
@@ -28524,7 +28722,7 @@
       "sector": "Energy",
       "currency": "BRL",
       "last_price": 41.79999923706055,
-      "last_update": "2026-12-31T01:12:44.947354",
+      "last_update": "2027-01-01T01:31:40.608768",
       "history": {
         "dates": [
           "2026-12-22",
@@ -28695,7 +28893,7 @@
       "sector": "Healthcare",
       "currency": "BRL",
       "last_price": 8.149999618530273,
-      "last_update": "2026-12-31T01:12:45.450909",
+      "last_update": "2027-01-01T01:31:41.163402",
       "history": {
         "dates": [
           "2026-12-22",
@@ -28770,7 +28968,7 @@
       "sector": "Healthcare",
       "currency": "BRL",
       "last_price": 2.369999885559082,
-      "last_update": "2026-12-31T01:12:45.851592",
+      "last_update": "2027-01-01T01:31:41.601692",
       "history": {
         "dates": [
           "2026-12-22",
@@ -28823,7 +29021,7 @@
       "sector": "Financial Services",
       "currency": "BRL",
       "last_price": 11.0,
-      "last_update": "2026-12-31T01:12:46.360872",
+      "last_update": "2027-01-01T01:31:42.102460",
       "history": {
         "dates": [
           "2026-12-22",
@@ -28926,7 +29124,7 @@
       "sector": "Financial Services",
       "currency": "BRL",
       "last_price": 11.25,
-      "last_update": "2026-12-31T01:12:46.856746",
+      "last_update": "2027-01-01T01:31:42.646262",
       "history": {
         "dates": [
           "2026-12-22",
@@ -29053,25 +29251,28 @@
       "sector": "Consumer Cyclical",
       "currency": "BRL",
       "last_price": 3.0199999809265137,
-      "last_update": "2026-12-31T01:12:47.320923",
+      "last_update": "2027-01-01T01:31:43.175910",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
           3.2,
           3.2,
           3.2,
+          3.02,
           3.02
         ],
         "volumes": [
           0,
           0,
           0,
-          100
+          100,
+          0
         ]
       },
       "dividends": {
@@ -29083,10 +29284,10 @@
         ]
       },
       "stats": {
-        "avg_price": 3.1550000309944153,
+        "avg_price": 3.128000020980835,
         "min_price": 3.0199999809265137,
         "max_price": 3.200000047683716,
-        "volatility": 3.2475964202452063
+        "volatility": 2.812501001171752
       }
     },
     "PLPL3.SA": {
@@ -29095,7 +29296,7 @@
       "sector": "Real Estate",
       "currency": "BRL",
       "last_price": 4.309999942779541,
-      "last_update": "2026-12-31T01:12:47.723355",
+      "last_update": "2027-01-01T01:31:43.699312",
       "history": {
         "dates": [
           "2026-12-22",
@@ -29150,7 +29351,7 @@
       "sector": "Basic Materials",
       "currency": "BRL",
       "last_price": 0.10999999940395355,
-      "last_update": "2026-12-31T01:12:48.473869",
+      "last_update": "2027-01-01T01:31:44.575902",
       "history": {
         "dates": [
           "2026-12-22",
@@ -29197,7 +29398,7 @@
       "sector": "Healthcare",
       "currency": "BRL",
       "last_price": 11.34000015258789,
-      "last_update": "2026-12-31T01:12:49.042958",
+      "last_update": "2027-01-01T01:31:45.098293",
       "history": {
         "dates": [
           "2026-12-22",
@@ -29334,7 +29535,7 @@
       "sector": "Industrials",
       "currency": "BRL",
       "last_price": 2.9200000762939453,
-      "last_update": "2026-12-31T01:12:49.610205",
+      "last_update": "2027-01-01T01:31:45.629405",
       "history": {
         "dates": [
           "2026-12-22",
@@ -29479,7 +29680,7 @@
       "sector": "Industrials",
       "currency": "BRL",
       "last_price": 3.0999999046325684,
-      "last_update": "2026-12-31T01:12:50.138127",
+      "last_update": "2027-01-01T01:31:46.166572",
       "history": {
         "dates": [
           "2026-12-22",
@@ -29618,7 +29819,7 @@
       "sector": "Technology",
       "currency": "BRL",
       "last_price": 3.319999933242798,
-      "last_update": "2026-12-31T01:12:50.645848",
+      "last_update": "2027-01-01T01:31:46.665190",
       "history": {
         "dates": [
           "2026-12-22",
@@ -29693,21 +29894,24 @@
       "sector": "N/A",
       "currency": "BRL",
       "last_price": 83.33999633789062,
-      "last_update": "2026-12-31T01:12:51.087683",
+      "last_update": "2027-01-01T01:31:47.133259",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
+          83.34,
           83.34,
           83.34,
           83.34,
           83.34
         ],
         "volumes": [
+          0,
           0,
           0,
           0,
@@ -29779,7 +29983,7 @@
       "sector": "Energy",
       "currency": "BRL",
       "last_price": 59.90999984741211,
-      "last_update": "2026-12-31T01:12:51.836529",
+      "last_update": "2027-01-01T01:31:47.923366",
       "history": {
         "dates": [
           "2026-12-22",
@@ -29824,7 +30028,7 @@
       "sector": "Industrials",
       "currency": "BRL",
       "last_price": 10.449999809265137,
-      "last_update": "2026-12-31T01:12:52.267018",
+      "last_update": "2027-01-01T01:31:48.412051",
       "history": {
         "dates": [
           "2026-12-22",
@@ -29877,7 +30081,7 @@
       "sector": "Financial Services",
       "currency": "BRL",
       "last_price": 40.779998779296875,
-      "last_update": "2026-12-31T01:12:53.043009",
+      "last_update": "2027-01-01T01:31:49.280401",
       "history": {
         "dates": [
           "2026-12-22",
@@ -30030,7 +30234,7 @@
       "sector": "Industrials",
       "currency": "BRL",
       "last_price": 1.2300000190734863,
-      "last_update": "2026-12-31T01:12:53.479805",
+      "last_update": "2027-01-01T01:31:49.748055",
       "history": {
         "dates": [
           "2026-12-22",
@@ -30115,7 +30319,7 @@
       "sector": "Healthcare",
       "currency": "BRL",
       "last_price": 1.6399999856948853,
-      "last_update": "2026-12-31T01:12:54.889601",
+      "last_update": "2027-01-01T01:31:51.435632",
       "history": {
         "dates": [
           "2026-12-22",
@@ -30198,7 +30402,7 @@
       "sector": "Healthcare",
       "currency": "BRL",
       "last_price": 15.960000038146973,
-      "last_update": "2026-12-31T01:12:56.141767",
+      "last_update": "2027-01-01T01:31:52.586090",
       "history": {
         "dates": [
           "2026-12-22",
@@ -30411,7 +30615,7 @@
       "sector": "Industrials",
       "currency": "BRL",
       "last_price": 16.06999969482422,
-      "last_update": "2026-12-31T01:12:56.576314",
+      "last_update": "2027-01-01T01:31:53.016352",
       "history": {
         "dates": [
           "2026-12-22",
@@ -30463,26 +30667,29 @@
       "name": "Raizen SA",
       "sector": "Utilities",
       "currency": "BRL",
-      "last_price": 11.350000381469727,
-      "last_update": "2026-12-31T01:12:57.221573",
+      "last_price": 10.699999809265137,
+      "last_update": "2027-01-01T01:31:53.836761",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
           12.21,
           12.39,
           12.2,
-          11.35
+          11.35,
+          10.7
         ],
         "volumes": [
           12242200,
           5693000,
           38825100,
-          36458100
+          36458100,
+          18304900
         ]
       },
       "dividends": {
@@ -30490,10 +30697,10 @@
         "values": []
       },
       "stats": {
-        "avg_price": 12.037500143051147,
-        "min_price": 11.350000381469727,
+        "avg_price": 11.770000076293945,
+        "min_price": 10.699999809265137,
         "max_price": 12.390000343322754,
-        "volatility": 4.278413284057575
+        "volatility": 3.8816591343298534
       }
     },
     "RANI3.SA": {
@@ -30502,7 +30709,7 @@
       "sector": "Consumer Cyclical",
       "currency": "BRL",
       "last_price": 7.110000133514404,
-      "last_update": "2026-12-31T01:12:57.863837",
+      "last_update": "2027-01-01T01:31:54.346294",
       "history": {
         "dates": [
           "2026-12-22",
@@ -30643,7 +30850,7 @@
       "sector": "Industrials",
       "currency": "BRL",
       "last_price": 4.099999904632568,
-      "last_update": "2026-12-31T01:12:58.388793",
+      "last_update": "2027-01-01T01:31:54.864331",
       "history": {
         "dates": [
           "2026-12-22",
@@ -30764,7 +30971,7 @@
       "sector": "Industrials",
       "currency": "BRL",
       "last_price": 3.809999942779541,
-      "last_update": "2026-12-31T01:12:58.906079",
+      "last_update": "2027-01-01T01:31:55.354826",
       "history": {
         "dates": [
           "2026-12-22",
@@ -30873,7 +31080,7 @@
       "sector": "Industrials",
       "currency": "BRL",
       "last_price": 1.559999942779541,
-      "last_update": "2026-12-31T01:13:00.264551",
+      "last_update": "2027-01-01T01:31:56.756835",
       "history": {
         "dates": [
           "2026-12-22",
@@ -30914,7 +31121,7 @@
       "sector": "Industrials",
       "currency": "BRL",
       "last_price": 0.4399999976158142,
-      "last_update": "2026-12-31T01:13:00.744721",
+      "last_update": "2027-01-01T01:31:57.201225",
       "history": {
         "dates": [
           "2026-12-22",
@@ -30955,7 +31162,7 @@
       "sector": "Healthcare",
       "currency": "BRL",
       "last_price": 37.150001525878906,
-      "last_update": "2026-12-31T01:13:01.170515",
+      "last_update": "2027-01-01T01:31:57.606230",
       "history": {
         "dates": [
           "2026-12-22",
@@ -31044,7 +31251,7 @@
       "sector": "Energy",
       "currency": "BRL",
       "last_price": 10.050000190734863,
-      "last_update": "2026-12-31T01:13:01.587657",
+      "last_update": "2027-01-01T01:31:58.065164",
       "history": {
         "dates": [
           "2026-12-22",
@@ -31109,7 +31316,7 @@
       "sector": "Utilities",
       "currency": "BRL",
       "last_price": 5.010000228881836,
-      "last_update": "2026-12-31T01:13:02.086738",
+      "last_update": "2027-01-01T01:31:58.531103",
       "history": {
         "dates": [
           "2026-12-22",
@@ -31208,7 +31415,7 @@
       "sector": "Industrials",
       "currency": "BRL",
       "last_price": 28.110000610351562,
-      "last_update": "2026-12-31T01:13:02.699542",
+      "last_update": "2027-01-01T01:31:59.082961",
       "history": {
         "dates": [
           "2026-12-22",
@@ -31429,7 +31636,7 @@
       "sector": "Industrials",
       "currency": "BRL",
       "last_price": 27.5,
-      "last_update": "2026-12-31T01:13:03.075943",
+      "last_update": "2027-01-01T01:31:59.463391",
       "history": {
         "dates": [
           "2026-12-22",
@@ -31480,7 +31687,7 @@
       "sector": "Consumer Cyclical",
       "currency": "BRL",
       "last_price": 5.239999771118164,
-      "last_update": "2026-12-31T01:13:03.732508",
+      "last_update": "2027-01-01T01:32:00.236963",
       "history": {
         "dates": [
           "2026-12-22",
@@ -31611,7 +31818,7 @@
       "sector": "Utilities",
       "currency": "BRL",
       "last_price": 0.6399999856948853,
-      "last_update": "2026-12-31T01:13:04.468553",
+      "last_update": "2027-01-01T01:32:00.999847",
       "history": {
         "dates": [
           "2026-12-22",
@@ -31656,7 +31863,7 @@
       "sector": "Utilities",
       "currency": "BRL",
       "last_price": 0.6299999952316284,
-      "last_update": "2026-12-31T01:13:04.843856",
+      "last_update": "2027-01-01T01:32:01.381238",
       "history": {
         "dates": [
           "2026-12-22",
@@ -31697,7 +31904,7 @@
       "sector": "Industrials",
       "currency": "BRL",
       "last_price": 5.610000133514404,
-      "last_update": "2026-12-31T01:13:05.397743",
+      "last_update": "2027-01-01T01:32:01.962328",
       "history": {
         "dates": [
           "2026-12-22",
@@ -31842,7 +32049,7 @@
       "sector": "Industrials",
       "currency": "BRL",
       "last_price": 8.899999618530273,
-      "last_update": "2026-12-31T01:13:05.859230",
+      "last_update": "2027-01-01T01:32:03.893585",
       "history": {
         "dates": [
           "2026-12-22",
@@ -31913,16 +32120,18 @@
       "sector": "Industrials",
       "currency": "BRL",
       "last_price": 9.0,
-      "last_update": "2026-12-31T01:13:06.285650",
+      "last_update": "2027-01-01T01:32:04.390892",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
           8.75,
+          9.0,
           9.0,
           9.0,
           9.0
@@ -31930,6 +32139,7 @@
         "volumes": [
           100,
           200,
+          0,
           0,
           0
         ]
@@ -32005,10 +32215,10 @@
         ]
       },
       "stats": {
-        "avg_price": 8.9375,
+        "avg_price": 8.95,
         "min_price": 8.75,
         "max_price": 9.0,
-        "volatility": 1.649572197684639
+        "volatility": 1.4285714285714235
       }
     },
     "RPAD6.SA": {
@@ -32017,21 +32227,24 @@
       "sector": "Industrials",
       "currency": "BRL",
       "last_price": 7.5,
-      "last_update": "2026-12-31T01:13:06.785093",
+      "last_update": "2027-01-01T01:32:04.904232",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
+          7.5,
           7.5,
           7.5,
           7.5,
           7.5
         ],
         "volumes": [
+          0,
           0,
           0,
           0,
@@ -32073,7 +32286,7 @@
       "sector": "Consumer Cyclical",
       "currency": "BRL",
       "last_price": 1.7100000381469727,
-      "last_update": "2026-12-31T01:13:07.342470",
+      "last_update": "2027-01-01T01:32:05.485513",
       "history": {
         "dates": [
           "2026-12-22",
@@ -32126,7 +32339,7 @@
       "sector": "Consumer Cyclical",
       "currency": "BRL",
       "last_price": 42.0,
-      "last_update": "2026-12-31T01:13:08.130498",
+      "last_update": "2027-01-01T01:32:06.324621",
       "history": {
         "dates": [
           "2026-12-22",
@@ -32179,7 +32392,7 @@
       "sector": "Industrials",
       "currency": "BRL",
       "last_price": 0.46000000834465027,
-      "last_update": "2026-12-31T01:13:08.438940",
+      "last_update": "2027-01-01T01:32:06.665312",
       "history": {
         "dates": [
           "2026-12-22",
@@ -32220,7 +32433,7 @@
       "sector": "Financial Services",
       "currency": "BRL",
       "last_price": 13.699999809265137,
-      "last_update": "2026-12-31T01:13:09.894413",
+      "last_update": "2027-01-01T01:32:09.389575",
       "history": {
         "dates": [
           "2026-12-22",
@@ -32407,7 +32620,7 @@
       "sector": "Financial Services",
       "currency": "BRL",
       "last_price": 13.489999771118164,
-      "last_update": "2026-12-31T01:13:10.439577",
+      "last_update": "2027-01-01T01:32:09.894924",
       "history": {
         "dates": [
           "2026-12-22",
@@ -32600,7 +32813,7 @@
       "sector": "Financial Services",
       "currency": "BRL",
       "last_price": 27.399999618530273,
-      "last_update": "2026-12-31T01:13:10.895906",
+      "last_update": "2027-01-01T01:32:10.363699",
       "history": {
         "dates": [
           "2026-12-22",
@@ -32781,7 +32994,7 @@
       "sector": "Utilities",
       "currency": "BRL",
       "last_price": 7.679999828338623,
-      "last_update": "2026-12-31T01:13:11.381903",
+      "last_update": "2027-01-01T01:32:10.875004",
       "history": {
         "dates": [
           "2026-12-22",
@@ -32898,7 +33111,7 @@
       "sector": "Utilities",
       "currency": "BRL",
       "last_price": 6.630000114440918,
-      "last_update": "2026-12-31T01:13:11.864362",
+      "last_update": "2027-01-01T01:32:11.373179",
       "history": {
         "dates": [
           "2026-12-22",
@@ -33017,7 +33230,7 @@
       "sector": "Utilities",
       "currency": "BRL",
       "last_price": 34.09000015258789,
-      "last_update": "2026-12-31T01:13:12.321079",
+      "last_update": "2027-01-01T01:32:11.827192",
       "history": {
         "dates": [
           "2026-12-22",
@@ -33100,7 +33313,7 @@
       "sector": "Consumer Cyclical",
       "currency": "BRL",
       "last_price": 3.7799999713897705,
-      "last_update": "2026-12-31T01:13:12.715268",
+      "last_update": "2027-01-01T01:32:12.243298",
       "history": {
         "dates": [
           "2026-12-22",
@@ -33153,7 +33366,7 @@
       "sector": "Utilities",
       "currency": "BRL",
       "last_price": 27.670000076293945,
-      "last_update": "2026-12-31T01:13:13.290283",
+      "last_update": "2027-01-01T01:32:12.872083",
       "history": {
         "dates": [
           "2026-12-22",
@@ -33248,7 +33461,7 @@
       "sector": "Real Estate",
       "currency": "BRL",
       "last_price": 11.0,
-      "last_update": "2026-12-31T01:13:13.955886",
+      "last_update": "2027-01-01T01:32:13.370065",
       "history": {
         "dates": [
           "2026-12-22",
@@ -33339,7 +33552,7 @@
       "sector": "Consumer Defensive",
       "currency": "BRL",
       "last_price": 11.720000267028809,
-      "last_update": "2026-12-31T01:13:14.367165",
+      "last_update": "2027-01-01T01:32:13.885780",
       "history": {
         "dates": [
           "2026-12-22",
@@ -33424,7 +33637,7 @@
       "sector": "Industrials",
       "currency": "BRL",
       "last_price": 5.050000190734863,
-      "last_update": "2026-12-31T01:13:14.749511",
+      "last_update": "2027-01-01T01:32:14.278244",
       "history": {
         "dates": [
           "2026-12-22",
@@ -33465,21 +33678,24 @@
       "sector": "Consumer Cyclical",
       "currency": "BRL",
       "last_price": 30.0,
-      "last_update": "2026-12-31T01:13:15.516292",
+      "last_update": "2027-01-01T01:32:15.027364",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
           29.93,
           29.93,
           29.93,
+          30.0,
           30.0
         ],
         "volumes": [
+          0,
           0,
           0,
           0,
@@ -33569,10 +33785,10 @@
         ]
       },
       "stats": {
-        "avg_price": 29.950256824493408,
+        "avg_price": 29.960205459594725,
         "min_price": 29.93367576599121,
         "max_price": 30.0,
-        "volatility": 0.12792386293659516
+        "volatility": 0.11078531505333003
       }
     },
     "SHUL4.SA": {
@@ -33581,7 +33797,7 @@
       "sector": "Consumer Cyclical",
       "currency": "BRL",
       "last_price": 3.7899999618530273,
-      "last_update": "2026-12-31T01:13:16.055614",
+      "last_update": "2027-01-01T01:32:15.660729",
       "history": {
         "dates": [
           "2026-12-22",
@@ -33720,7 +33936,7 @@
       "sector": "Industrials",
       "currency": "BRL",
       "last_price": 5.539999961853027,
-      "last_update": "2026-12-31T01:13:16.465867",
+      "last_update": "2027-01-01T01:32:16.141588",
       "history": {
         "dates": [
           "2026-12-22",
@@ -33779,7 +33995,7 @@
       "sector": "Consumer Defensive",
       "currency": "BRL",
       "last_price": 17.260000228881836,
-      "last_update": "2026-12-31T01:13:17.051093",
+      "last_update": "2027-01-01T01:32:16.590014",
       "history": {
         "dates": [
           "2026-12-22",
@@ -33864,7 +34080,7 @@
       "sector": "Consumer Cyclical",
       "currency": "BRL",
       "last_price": 20.100000381469727,
-      "last_update": "2026-12-31T01:13:17.463047",
+      "last_update": "2027-01-01T01:32:17.122092",
       "history": {
         "dates": [
           "2026-12-22",
@@ -33931,7 +34147,7 @@
       "sector": "Basic Materials",
       "currency": "BRL",
       "last_price": 16.799999237060547,
-      "last_update": "2026-12-31T01:13:17.949838",
+      "last_update": "2027-01-01T01:32:17.705454",
       "history": {
         "dates": [
           "2026-12-22",
@@ -34028,21 +34244,24 @@
       "sector": "Consumer Cyclical",
       "currency": "BRL",
       "last_price": 9.890000343322754,
-      "last_update": "2026-12-31T01:13:18.322224",
+      "last_update": "2027-01-01T01:32:18.099034",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
+          9.89,
           9.89,
           9.89,
           9.89,
           9.89
         ],
         "volumes": [
+          0,
           0,
           0,
           0,
@@ -34066,17 +34285,19 @@
       "sector": "Consumer Cyclical",
       "currency": "BRL",
       "last_price": 2.180000066757202,
-      "last_update": "2026-12-31T01:13:18.754762",
+      "last_update": "2027-01-01T01:32:18.617327",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
           2.17,
           2.16,
+          2.18,
           2.18,
           2.18
         ],
@@ -34084,7 +34305,8 @@
           5800,
           3100,
           100,
-          300
+          300,
+          0
         ]
       },
       "dividends": {
@@ -34092,10 +34314,10 @@
         "values": []
       },
       "stats": {
-        "avg_price": 2.1725000739097595,
+        "avg_price": 2.174000072479248,
         "min_price": 2.1600000858306885,
         "max_price": 2.180000066757202,
-        "volatility": 0.7062562443166048
+        "volatility": 0.5818424625314267
       }
     },
     "SNSY6.SA": {
@@ -34104,21 +34326,24 @@
       "sector": "Consumer Cyclical",
       "currency": "BRL",
       "last_price": 11.510000228881836,
-      "last_update": "2026-12-31T01:13:19.173935",
+      "last_update": "2027-01-01T01:32:19.034918",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
+          11.51,
           11.51,
           11.51,
           11.51,
           11.51
         ],
         "volumes": [
+          0,
           0,
           0,
           0,
@@ -34142,7 +34367,7 @@
       "sector": "Basic Materials",
       "currency": "BRL",
       "last_price": 4.079999923706055,
-      "last_update": "2026-12-31T01:13:19.546580",
+      "last_update": "2027-01-01T01:32:19.413561",
       "history": {
         "dates": [
           "2026-12-22",
@@ -34201,21 +34426,24 @@
       "sector": "Industrials",
       "currency": "BRL",
       "last_price": 38.65999984741211,
-      "last_update": "2026-12-31T01:13:20.078396",
+      "last_update": "2027-01-01T01:32:19.881742",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
+          38.66,
           38.66,
           38.66,
           38.66,
           38.66
         ],
         "volumes": [
+          0,
           0,
           0,
           0,
@@ -34287,15 +34515,17 @@
       "sector": "Industrials",
       "currency": "BRL",
       "last_price": 79.0,
-      "last_update": "2026-12-31T01:13:20.552612",
+      "last_update": "2027-01-01T01:32:20.375724",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
+          79.0,
           79.0,
           79.0,
           79.0,
@@ -34305,6 +34535,7 @@
           0,
           0,
           300,
+          0,
           0
         ]
       },
@@ -34371,17 +34602,19 @@
       "sector": "Industrials",
       "currency": "BRL",
       "last_price": 70.0,
-      "last_update": "2026-12-31T01:13:20.960057",
+      "last_update": "2027-01-01T01:32:20.884629",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
           77.0,
           77.0,
+          70.0,
           70.0,
           70.0
         ],
@@ -34389,6 +34622,7 @@
           0,
           0,
           800,
+          0,
           0
         ]
       },
@@ -34443,10 +34677,10 @@
         ]
       },
       "stats": {
-        "avg_price": 73.5,
+        "avg_price": 72.8,
         "min_price": 70.0,
         "max_price": 77.0,
-        "volatility": 5.248638810814781
+        "volatility": 4.545454545454546
       }
     },
     "SUZB3.SA": {
@@ -34455,7 +34689,7 @@
       "sector": "Basic Materials",
       "currency": "BRL",
       "last_price": 48.689998626708984,
-      "last_update": "2026-12-31T01:13:21.489935",
+      "last_update": "2027-01-01T01:32:21.371641",
       "history": {
         "dates": [
           "2026-12-22",
@@ -34544,7 +34778,7 @@
       "sector": "Real Estate",
       "currency": "BRL",
       "last_price": 2.640000104904175,
-      "last_update": "2026-12-31T01:13:22.006307",
+      "last_update": "2027-01-01T01:32:21.857144",
       "history": {
         "dates": [
           "2026-12-22",
@@ -34627,7 +34861,7 @@
       "sector": "Utilities",
       "currency": "BRL",
       "last_price": 13.050000190734863,
-      "last_update": "2026-12-31T01:13:22.472956",
+      "last_update": "2027-01-01T01:32:22.314911",
       "history": {
         "dates": [
           "2026-12-22",
@@ -34786,7 +35020,7 @@
       "sector": "Utilities",
       "currency": "BRL",
       "last_price": 13.130000114440918,
-      "last_update": "2026-12-31T01:13:22.930182",
+      "last_update": "2027-01-01T01:32:22.767648",
       "history": {
         "dates": [
           "2026-12-22",
@@ -34913,7 +35147,7 @@
       "sector": "Utilities",
       "currency": "BRL",
       "last_price": 39.11000061035156,
-      "last_update": "2026-12-31T01:13:23.480963",
+      "last_update": "2027-01-01T01:32:23.271911",
       "history": {
         "dates": [
           "2026-12-22",
@@ -35078,7 +35312,7 @@
       "sector": "Industrials",
       "currency": "BRL",
       "last_price": 4.769999980926514,
-      "last_update": "2026-12-31T01:13:24.019905",
+      "last_update": "2027-01-01T01:32:23.844411",
       "history": {
         "dates": [
           "2026-12-22",
@@ -35155,7 +35389,7 @@
       "sector": "Industrials",
       "currency": "BRL",
       "last_price": 4.329999923706055,
-      "last_update": "2026-12-31T01:13:24.552887",
+      "last_update": "2027-01-01T01:32:24.351241",
       "history": {
         "dates": [
           "2026-12-22",
@@ -35228,7 +35462,7 @@
       "sector": "Real Estate",
       "currency": "BRL",
       "last_price": 5.840000152587891,
-      "last_update": "2026-12-31T01:13:25.080877",
+      "last_update": "2027-01-01T01:32:24.931102",
       "history": {
         "dates": [
           "2026-12-22",
@@ -35287,7 +35521,7 @@
       "sector": "Consumer Cyclical",
       "currency": "BRL",
       "last_price": 8.600000381469727,
-      "last_update": "2026-12-31T01:13:25.620831",
+      "last_update": "2027-01-01T01:32:25.378442",
       "history": {
         "dates": [
           "2026-12-22",
@@ -35354,7 +35588,7 @@
       "sector": "Communication Services",
       "currency": "BRL",
       "last_price": 11.0,
-      "last_update": "2026-12-31T01:13:26.058531",
+      "last_update": "2027-01-01T01:32:25.845553",
       "history": {
         "dates": [
           "2026-12-22",
@@ -35395,7 +35629,7 @@
       "sector": "Communication Services",
       "currency": "BRL",
       "last_price": 7.039999961853027,
-      "last_update": "2026-12-31T01:13:26.470348",
+      "last_update": "2027-01-01T01:32:26.241549",
       "history": {
         "dates": [
           "2026-12-22",
@@ -35436,7 +35670,7 @@
       "sector": "Real Estate",
       "currency": "BRL",
       "last_price": 16.260000228881836,
-      "last_update": "2026-12-31T01:13:26.991323",
+      "last_update": "2027-01-01T01:32:26.987348",
       "history": {
         "dates": [
           "2026-12-22",
@@ -35505,7 +35739,7 @@
       "sector": "Consumer Cyclical",
       "currency": "BRL",
       "last_price": 9.0,
-      "last_update": "2026-12-31T01:13:27.746966",
+      "last_update": "2027-01-01T01:32:27.770228",
       "history": {
         "dates": [
           "2026-12-22",
@@ -35598,7 +35832,7 @@
       "sector": "Industrials",
       "currency": "BRL",
       "last_price": 31.610000610351562,
-      "last_update": "2026-12-31T01:13:28.241441",
+      "last_update": "2027-01-01T01:32:28.225864",
       "history": {
         "dates": [
           "2026-12-22",
@@ -35729,7 +35963,7 @@
       "sector": "Communication Services",
       "currency": "BRL",
       "last_price": 21.8799991607666,
-      "last_update": "2026-12-31T01:13:28.736456",
+      "last_update": "2027-01-01T01:32:28.778808",
       "history": {
         "dates": [
           "2026-12-22",
@@ -35866,7 +36100,7 @@
       "sector": "Consumer Cyclical",
       "currency": "BRL",
       "last_price": 4.829999923706055,
-      "last_update": "2026-12-31T01:13:29.792393",
+      "last_update": "2027-01-01T01:32:29.878501",
       "history": {
         "dates": [
           "2026-12-22",
@@ -35887,7 +36121,7 @@
           10900,
           3500,
           2400,
-          6200
+          6600
         ]
       },
       "dividends": {
@@ -35907,7 +36141,7 @@
       "sector": "Technology",
       "currency": "BRL",
       "last_price": 31.6299991607666,
-      "last_update": "2026-12-31T01:13:30.266277",
+      "last_update": "2027-01-01T01:32:30.465755",
       "history": {
         "dates": [
           "2026-12-22",
@@ -36050,7 +36284,7 @@
       "sector": "Industrials",
       "currency": "BRL",
       "last_price": 17.0,
-      "last_update": "2026-12-31T01:13:30.724045",
+      "last_update": "2027-01-01T01:32:30.961355",
       "history": {
         "dates": [
           "2026-12-22",
@@ -36129,7 +36363,7 @@
       "sector": "Real Estate",
       "currency": "BRL",
       "last_price": 4.730000019073486,
-      "last_update": "2026-12-31T01:13:31.526611",
+      "last_update": "2027-01-01T01:32:31.812637",
       "history": {
         "dates": [
           "2026-12-22",
@@ -36208,7 +36442,7 @@
       "sector": "Basic Materials",
       "currency": "BRL",
       "last_price": 11.5,
-      "last_update": "2026-12-31T01:13:31.957153",
+      "last_update": "2027-01-01T01:32:32.268770",
       "history": {
         "dates": [
           "2026-12-22",
@@ -36261,7 +36495,7 @@
       "sector": "Industrials",
       "currency": "BRL",
       "last_price": 20.899999618530273,
-      "last_update": "2026-12-31T01:13:32.453097",
+      "last_update": "2027-01-01T01:32:32.894623",
       "history": {
         "dates": [
           "2026-12-22",
@@ -36368,21 +36602,24 @@
       "sector": "Consumer Cyclical",
       "currency": "BRL",
       "last_price": 6.5,
-      "last_update": "2026-12-31T01:13:32.899568",
+      "last_update": "2027-01-01T01:32:33.319448",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
+          6.5,
           6.5,
           6.5,
           6.5,
           6.5
         ],
         "volumes": [
+          0,
           0,
           0,
           0,
@@ -36406,21 +36643,24 @@
       "sector": "Consumer Cyclical",
       "currency": "BRL",
       "last_price": 1.75,
-      "last_update": "2026-12-31T01:13:33.521943",
+      "last_update": "2027-01-01T01:32:33.738142",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
+          1.75,
           1.75,
           1.75,
           1.75,
           1.75
         ],
         "volumes": [
+          0,
           0,
           0,
           0,
@@ -36444,7 +36684,7 @@
       "sector": "Consumer Cyclical",
       "currency": "BRL",
       "last_price": 0.8999999761581421,
-      "last_update": "2026-12-31T01:13:33.920838",
+      "last_update": "2027-01-01T01:32:34.159381",
       "history": {
         "dates": [
           "2026-12-22",
@@ -36515,7 +36755,7 @@
       "sector": "Energy",
       "currency": "BRL",
       "last_price": 33.099998474121094,
-      "last_update": "2026-12-31T01:13:34.511886",
+      "last_update": "2027-01-01T01:32:34.678619",
       "history": {
         "dates": [
           "2026-12-22",
@@ -36634,7 +36874,7 @@
       "sector": "Basic Materials",
       "currency": "BRL",
       "last_price": 41.41999816894531,
-      "last_update": "2026-12-31T01:13:34.981891",
+      "last_update": "2027-01-01T01:32:35.194669",
       "history": {
         "dates": [
           "2026-12-22",
@@ -36747,15 +36987,17 @@
       "sector": "Basic Materials",
       "currency": "BRL",
       "last_price": 41.20000076293945,
-      "last_update": "2026-12-31T01:13:35.478099",
+      "last_update": "2027-01-01T01:32:35.715576",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
+          41.2,
           41.2,
           41.2,
           41.2,
@@ -36764,6 +37006,7 @@
         "volumes": [
           0,
           400,
+          0,
           0,
           0
         ]
@@ -36843,7 +37086,7 @@
       "sector": "Basic Materials",
       "currency": "BRL",
       "last_price": 41.81999969482422,
-      "last_update": "2026-12-31T01:13:35.997774",
+      "last_update": "2027-01-01T01:32:36.181878",
       "history": {
         "dates": [
           "2026-12-22",
@@ -36944,7 +37187,7 @@
       "sector": "Basic Materials",
       "currency": "BRL",
       "last_price": 4.5,
-      "last_update": "2026-12-31T01:13:36.481342",
+      "last_update": "2027-01-01T01:32:36.753859",
       "history": {
         "dates": [
           "2026-12-22",
@@ -37033,7 +37276,7 @@
       "sector": "Basic Materials",
       "currency": "BRL",
       "last_price": 4.630000114440918,
-      "last_update": "2026-12-31T01:13:37.012908",
+      "last_update": "2027-01-01T01:32:37.303377",
       "history": {
         "dates": [
           "2026-12-22",
@@ -37124,21 +37367,24 @@
       "sector": "Basic Materials",
       "currency": "BRL",
       "last_price": 5.5,
-      "last_update": "2026-12-31T01:13:37.417533",
+      "last_update": "2027-01-01T01:32:37.774643",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
+          5.5,
           5.5,
           5.5,
           5.5,
           5.5
         ],
         "volumes": [
+          0,
           0,
           0,
           0,
@@ -37198,7 +37444,7 @@
       "sector": "Basic Materials",
       "currency": "BRL",
       "last_price": 54.060001373291016,
-      "last_update": "2026-12-31T01:13:38.072409",
+      "last_update": "2027-01-01T01:32:38.313636",
       "history": {
         "dates": [
           "2026-12-22",
@@ -37267,7 +37513,7 @@
         "values": [
           0.4366,
           0.6533,
-          2.9931,
+          2.9988,
           0.492,
           0.4217,
           0.32,
@@ -37319,7 +37565,7 @@
       "sector": "Industrials",
       "currency": "BRL",
       "last_price": 2.7799999713897705,
-      "last_update": "2026-12-31T01:13:38.509858",
+      "last_update": "2027-01-01T01:32:38.729586",
       "history": {
         "dates": [
           "2026-12-22",
@@ -37376,7 +37622,7 @@
       "sector": "Consumer Cyclical",
       "currency": "BRL",
       "last_price": 33.54999923706055,
-      "last_update": "2026-12-31T01:13:38.957359",
+      "last_update": "2027-01-01T01:32:39.193212",
       "history": {
         "dates": [
           "2026-12-22",
@@ -37467,7 +37713,7 @@
       "sector": "Basic Materials",
       "currency": "BRL",
       "last_price": 2.549999952316284,
-      "last_update": "2026-12-31T01:13:39.382340",
+      "last_update": "2027-01-01T01:32:39.621641",
       "history": {
         "dates": [
           "2026-12-22",
@@ -37536,7 +37782,7 @@
       "sector": "Consumer Cyclical",
       "currency": "BRL",
       "last_price": 14.170000076293945,
-      "last_update": "2026-12-31T01:13:39.799370",
+      "last_update": "2027-01-01T01:32:40.055152",
       "history": {
         "dates": [
           "2026-12-22",
@@ -37597,7 +37843,7 @@
       "sector": "Real Estate",
       "currency": "BRL",
       "last_price": 2.5199999809265137,
-      "last_update": "2026-12-31T01:13:40.264599",
+      "last_update": "2027-01-01T01:32:40.525411",
       "history": {
         "dates": [
           "2026-12-22",
@@ -37638,7 +37884,7 @@
       "sector": "Communication Services",
       "currency": "BRL",
       "last_price": 35.66999816894531,
-      "last_update": "2026-12-31T01:13:40.829775",
+      "last_update": "2027-01-01T01:32:41.012424",
       "history": {
         "dates": [
           "2026-12-22",
@@ -37919,7 +38165,7 @@
       "sector": "Industrials",
       "currency": "BRL",
       "last_price": 15.640000343322754,
-      "last_update": "2026-12-31T01:13:41.295959",
+      "last_update": "2027-01-01T01:32:41.541334",
       "history": {
         "dates": [
           "2026-12-22",
@@ -38076,7 +38322,7 @@
       "sector": "N/A",
       "currency": "BRL",
       "last_price": 2.630000114440918,
-      "last_update": "2026-12-31T01:13:42.239661",
+      "last_update": "2027-01-01T01:32:42.470944",
       "history": {
         "dates": [
           "2026-12-22",
@@ -38147,7 +38393,7 @@
       "sector": "Consumer Defensive",
       "currency": "BRL",
       "last_price": 13.9399995803833,
-      "last_update": "2026-12-31T01:13:42.614298",
+      "last_update": "2027-01-01T01:32:42.843518",
       "history": {
         "dates": [
           "2026-12-22",
@@ -38196,7 +38442,7 @@
       "sector": "Consumer Cyclical",
       "currency": "BRL",
       "last_price": 8.529999732971191,
-      "last_update": "2026-12-31T01:13:43.136067",
+      "last_update": "2027-01-01T01:32:43.511196",
       "history": {
         "dates": [
           "2026-12-22",
@@ -38217,7 +38463,7 @@
           2109100,
           4339400,
           1390900,
-          1529700
+          1559600
         ]
       },
       "dividends": {
@@ -38311,7 +38557,7 @@
       "sector": "Healthcare",
       "currency": "BRL",
       "last_price": 0.46000000834465027,
-      "last_update": "2026-12-31T01:13:43.553863",
+      "last_update": "2027-01-01T01:32:43.899181",
       "history": {
         "dates": [
           "2026-12-22",
@@ -38362,7 +38608,7 @@
       "sector": "Communication Services",
       "currency": "BRL",
       "last_price": 2.2200000286102295,
-      "last_update": "2026-12-31T01:13:43.928964",
+      "last_update": "2027-01-01T01:32:44.352825",
       "history": {
         "dates": [
           "2026-12-22",
@@ -38411,7 +38657,7 @@
       "sector": "Industrials",
       "currency": "BRL",
       "last_price": 47.27000045776367,
-      "last_update": "2026-12-31T01:13:44.484158",
+      "last_update": "2027-01-01T01:32:44.952782",
       "history": {
         "dates": [
           "2026-12-22",
@@ -38674,25 +38920,28 @@
       "sector": "Consumer Cyclical",
       "currency": "BRL",
       "last_price": 3.4000000953674316,
-      "last_update": "2026-12-31T01:13:44.946699",
+      "last_update": "2027-01-01T01:32:45.383661",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
           3.39,
           3.36,
           3.3,
+          3.4,
           3.4
         ],
         "volumes": [
           600,
           200,
           1300,
-          300
+          300,
+          0
         ]
       },
       "dividends": {
@@ -38704,10 +38953,10 @@
         ]
       },
       "stats": {
-        "avg_price": 3.362500011920929,
+        "avg_price": 3.3700000286102294,
         "min_price": 3.299999952316284,
         "max_price": 3.4000000953674316,
-        "volatility": 2.5604275305659616
+        "volatility": 2.091439397575347
       }
     },
     "WHRL3.SA": {
@@ -38716,7 +38965,7 @@
       "sector": "Consumer Cyclical",
       "currency": "BRL",
       "last_price": 2.390000104904175,
-      "last_update": "2026-12-31T01:13:45.458235",
+      "last_update": "2027-01-01T01:32:45.883591",
       "history": {
         "dates": [
           "2026-12-22",
@@ -38825,7 +39074,7 @@
       "sector": "Consumer Cyclical",
       "currency": "BRL",
       "last_price": 2.690000057220459,
-      "last_update": "2026-12-31T01:13:45.932444",
+      "last_update": "2027-01-01T01:32:46.356158",
       "history": {
         "dates": [
           "2026-12-22",
@@ -38922,7 +39171,7 @@
       "sector": "Financial Services",
       "currency": "BRL",
       "last_price": 5.849999904632568,
-      "last_update": "2026-12-31T01:13:46.322663",
+      "last_update": "2027-01-01T01:32:46.843240",
       "history": {
         "dates": [
           "2026-12-22",
@@ -39005,21 +39254,24 @@
       "sector": "Consumer Cyclical",
       "currency": "BRL",
       "last_price": 16.260000228881836,
-      "last_update": "2026-12-31T01:13:46.734868",
+      "last_update": "2027-01-01T01:32:47.267874",
       "history": {
         "dates": [
           "2026-12-22",
           "2026-12-23",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "closes": [
+          16.26,
           16.26,
           16.26,
           16.26,
           16.26
         ],
         "volumes": [
+          0,
           0,
           0,
           0,
@@ -39101,7 +39353,7 @@
       "sector": "Consumer Cyclical",
       "currency": "BRL",
       "last_price": 16.100000381469727,
-      "last_update": "2026-12-31T01:13:47.304492",
+      "last_update": "2027-01-01T01:32:47.743820",
       "history": {
         "dates": [
           "2026-12-22",
@@ -39220,7 +39472,7 @@
       "sector": "Consumer Defensive",
       "currency": "BRL",
       "last_price": 9.949999809265137,
-      "last_update": "2026-12-31T01:13:47.822713",
+      "last_update": "2027-01-01T01:32:48.245688",
       "history": {
         "dates": [
           "2026-12-22",

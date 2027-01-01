@@ -18,4 +18,4 @@
 | BRKM6.SA | Braskem S.A. | R$ 3.09 | R$ 3.50 | **-11.71%** 📉 | -45.77% ⬇️ |
 | AGXY3.SA | AgroGalaxy Participações S.A. | R$ 0.11 | R$ 0.12 | **-8.33%** 📉 | -21.97% ⬇️ |
 | JFEN3.SA | João Fortes Engenharia S.A. | R$ 2.74 | R$ 2.93 | **-6.48%** 📉 | -94.79% ⬇️ |
-| GSHP3.SA | General Shopping e Outlets do Brasil S.A. | R$ 2.61 | R$ 2.76 | **-5.43%** 📉 | -60.99% ⬇️ |
+| RAIZ4.SA | Raizen SA | R$ 10.70 | R$ 11.35 | **-5.73%** 📉 | -23.01% ⬇️ |
