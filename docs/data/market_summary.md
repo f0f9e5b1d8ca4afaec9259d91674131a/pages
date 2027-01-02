@@ -4,11 +4,11 @@
 
 | Ativo | Nome | Fechamento | Anterior | Variação | DeltaVolume |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| BIED3.SA | Bioma Educação S.A. | R$ 4.24 | R$ 2.47 | **+71.66%** 🚀 | +175.95% ⬆️ |
+| BIED3.SA | Bioma Educação S.A. | R$ 4.24 | R$ 2.47 | **+71.66%** 🚀 | +262.18% ⬆️ |
 | ONCO3.SA | Oncoclínicas do Brasil Serviços Médicos S.A. | R$ 0.51 | R$ 0.45 | **+13.33%** 🚀 | +13.05% ⬆️ |
 | INEP4.SA | Inepar S.A. Indústria e Construções | R$ 0.90 | R$ 0.81 | **+11.11%** 🚀 | -67.66% ⬇️ |
 | PDTC3.SA | Padtec Holding S.A. | R$ 1.80 | R$ 1.65 | **+9.09%** 🚀 | -57.37% ⬇️ |
-| MBRF3.SA | MBRF Global Foods Company S.A. | R$ 20.01 | R$ 18.54 | **+7.93%** 🚀 | -9.18% ⬇️ |
+| MBRF3.SA | MBRF Global Foods Company S.A. | R$ 20.01 | R$ 18.54 | **+7.93%** 🚀 | -8.98% ⬇️ |
 
 ### 📉 Maiores Baixas (Dia - Geral)
 

@@ -1,5 +1,5 @@
 {
-  "last_update": "2027-01-01T01:28:57.341249",
+  "last_update": "2027-01-02T01:21:24.616721",
   "date": "2026-12-30",
   "ibov": {
     "ticker": "^BVSP",
@@ -49,7 +49,7 @@
       "daily_delta": -0.016881386050644265,
       "monthly_delta": -0.25059261767693874,
       "yearly_delta": -0.02122954444935876,
-      "delta_volume": -0.14330077861289892,
+      "delta_volume": -0.14307574598316752,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 22.51
@@ -62,7 +62,7 @@
       "daily_delta": 0.0,
       "monthly_delta": -0.09946075494307982,
       "yearly_delta": 0.09229651162790686,
-      "delta_volume": -0.40654513188087993,
+      "delta_volume": -0.40651436074789515,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 15.03
@@ -205,7 +205,7 @@
       "daily_delta": 0.009394572025052117,
       "monthly_delta": -0.4442528735632183,
       "yearly_delta": -0.1901172529313233,
-      "delta_volume": -0.3459947752708985,
+      "delta_volume": -0.3454816035973335,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 9.58
@@ -270,7 +270,7 @@
       "daily_delta": -0.01754385964912264,
       "monthly_delta": -0.2911392405063291,
       "yearly_delta": -0.4455445544554455,
-      "delta_volume": -0.8362072887756495,
+      "delta_volume": -0.8359039689400488,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 0.57
@@ -296,7 +296,7 @@
       "daily_delta": -0.009036144578313143,
       "monthly_delta": -0.4859375,
       "yearly_delta": -0.3586744639376218,
-      "delta_volume": -0.6357255017955656,
+      "delta_volume": -0.6352093635419789,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 3.32
@@ -348,7 +348,7 @@
       "daily_delta": 0.008754863813229541,
       "monthly_delta": -0.25072254335260125,
       "yearly_delta": 0.4442896935933147,
-      "delta_volume": -0.23373706009466388,
+      "delta_volume": -0.23363416938003645,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 10.28
@@ -387,7 +387,7 @@
       "daily_delta": 0.006751054852320637,
       "monthly_delta": -0.21667760998030205,
       "yearly_delta": 0.005054759898904804,
-      "delta_volume": -0.7501952495801059,
+      "delta_volume": -0.7498893506051543,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 11.85
@@ -413,7 +413,7 @@
       "daily_delta": -0.005435876786792915,
       "monthly_delta": -0.1567087743257084,
       "yearly_delta": -0.02390831851412767,
-      "delta_volume": -0.6632866468857087,
+      "delta_volume": -0.6626624943602497,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 49.67
@@ -426,7 +426,7 @@
       "daily_delta": 0.006965174129353047,
       "monthly_delta": -0.39401197604790417,
       "yearly_delta": 1.024,
-      "delta_volume": 0.5988186972856178,
+      "delta_volume": 0.6030455808210722,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 10.05
@@ -439,7 +439,7 @@
       "daily_delta": 0.06557377049180335,
       "monthly_delta": -0.45378151260504196,
       "yearly_delta": -0.8452380952380952,
-      "delta_volume": -0.19678224717372095,
+      "delta_volume": -0.19651693114253044,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 0.61
@@ -452,7 +452,7 @@
       "daily_delta": 0.0,
       "monthly_delta": -0.532258064516129,
       "yearly_delta": -0.8585365853658536,
-      "delta_volume": -0.7949112021857924,
+      "delta_volume": -0.7814207650273224,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 0.58
@@ -465,7 +465,7 @@
       "daily_delta": 0.029787234042553123,
       "monthly_delta": -0.4372093023255814,
       "yearly_delta": -0.42289348171701113,
-      "delta_volume": -0.6171985507136752,
+      "delta_volume": -0.6171229094649895,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 14.1
@@ -478,7 +478,7 @@
       "daily_delta": 0.005859375,
       "monthly_delta": -0.34283283709059986,
       "yearly_delta": 0.18029029793735663,
-      "delta_volume": -0.761803771362651,
+      "delta_volume": -0.7618019797669725,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 15.36
@@ -543,7 +543,7 @@
       "daily_delta": -0.006702412868632712,
       "monthly_delta": -0.3850622406639005,
       "yearly_delta": -0.3081232492997199,
-      "delta_volume": -0.40631492540465264,
+      "delta_volume": -0.4062651103430688,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 14.92
@@ -556,7 +556,7 @@
       "daily_delta": 0.0046511627906977715,
       "monthly_delta": -0.29064039408866993,
       "yearly_delta": -0.114149008885851,
-      "delta_volume": -0.7838971284024459,
+      "delta_volume": -0.7832210400692514,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 12.9
@@ -569,7 +569,7 @@
       "daily_delta": -0.0007132667617688604,
       "monthly_delta": -0.32154963680387405,
       "yearly_delta": -0.18118059614260662,
-      "delta_volume": -0.7584207766371756,
+      "delta_volume": -0.7583689082527564,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 14.02
@@ -582,7 +582,7 @@
       "daily_delta": 0.0,
       "monthly_delta": -0.11634479510127171,
       "yearly_delta": 0.1717676452217365,
-      "delta_volume": -0.47099876656934536,
+      "delta_volume": -0.47096754047682243,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 37.52
@@ -621,7 +621,7 @@
       "daily_delta": 0.046961325966850875,
       "monthly_delta": -0.1165501165501166,
       "yearly_delta": -0.3362521891418564,
-      "delta_volume": -0.662885288966725,
+      "delta_volume": -0.6627189141856392,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 3.62
@@ -699,7 +699,7 @@
       "daily_delta": 0.7165991902834008,
       "monthly_delta": -0.1519999999999999,
       "yearly_delta": 0.034146341463414887,
-      "delta_volume": 1.7594553706505298,
+      "delta_volume": 2.6217851739788203,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 2.47
@@ -764,7 +764,7 @@
       "daily_delta": -0.01632653061224487,
       "monthly_delta": -0.33333333333333337,
       "yearly_delta": 0.0126050420168069,
-      "delta_volume": 1.5306197253611789,
+      "delta_volume": 1.530977327993134,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 4.9
@@ -816,7 +816,7 @@
       "daily_delta": -0.002672775868652222,
       "monthly_delta": -0.2223876153617148,
       "yearly_delta": 0.16815742397137745,
-      "delta_volume": -0.6400154791456267,
+      "delta_volume": -0.6399210941113177,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 26.19
@@ -907,7 +907,7 @@
       "daily_delta": -0.005017921146953319,
       "monthly_delta": -0.2288888888888888,
       "yearly_delta": -0.22240896358543416,
-      "delta_volume": -0.5962199312714777,
+      "delta_volume": -0.5951460481099656,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 13.95
@@ -920,7 +920,7 @@
       "daily_delta": 0.0026954177897575704,
       "monthly_delta": -0.2388746803069054,
       "yearly_delta": -0.2522613065326632,
-      "delta_volume": -0.6192655885756506,
+      "delta_volume": -0.6188021887916464,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 14.84
@@ -933,7 +933,7 @@
       "daily_delta": -0.0401785714285714,
       "monthly_delta": -0.48906844106463876,
       "yearly_delta": -0.3578255675029868,
-      "delta_volume": -0.3325515526190287,
+      "delta_volume": -0.3325262522722874,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 11.2
@@ -972,7 +972,7 @@
       "daily_delta": -0.012195121951219412,
       "monthly_delta": -0.6,
       "yearly_delta": -0.7946768060836502,
-      "delta_volume": -0.2999170376475564,
+      "delta_volume": -0.2993025017035298,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 1.64
@@ -1024,7 +1024,7 @@
       "daily_delta": -0.013570822731127974,
       "monthly_delta": -0.3585217870932156,
       "yearly_delta": -0.2001375515818431,
-      "delta_volume": -0.616022945166852,
+      "delta_volume": -0.6144760799858204,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 11.79
@@ -1154,7 +1154,7 @@
       "daily_delta": 0.006968641114982521,
       "monthly_delta": 0.030303030303030276,
       "yearly_delta": 0.6167832167832168,
-      "delta_volume": -0.35835732683554267,
+      "delta_volume": -0.3541122545684937,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 11.48
@@ -1193,7 +1193,7 @@
       "daily_delta": -0.007204610951008772,
       "monthly_delta": -0.5025270758122744,
       "yearly_delta": -0.46003134796238243,
-      "delta_volume": -0.37183199420965607,
+      "delta_volume": -0.37179435546855155,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 6.94
@@ -1219,7 +1219,7 @@
       "daily_delta": 0.0008635578583764403,
       "monthly_delta": -0.07131410256410264,
       "yearly_delta": -0.04648292883587002,
-      "delta_volume": 0.3857998289136013,
+      "delta_volume": 0.437125748502994,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 23.16
@@ -1362,7 +1362,7 @@
       "daily_delta": -0.022493887530562362,
       "monthly_delta": -0.212992125984252,
       "yearly_delta": -0.2574294205052007,
-      "delta_volume": 4.1692307692307695,
+      "delta_volume": 4.3538461538461535,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 20.45
@@ -1414,7 +1414,7 @@
       "daily_delta": 0.010594467333725932,
       "monthly_delta": -0.026643990929705152,
       "yearly_delta": 0.23259152907394132,
-      "delta_volume": -0.6675695641467618,
+      "delta_volume": -0.6421242715258968,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 16.99
@@ -1427,7 +1427,7 @@
       "daily_delta": 0.0018365472910926162,
       "monthly_delta": -0.0675213675213675,
       "yearly_delta": 0.039047619047619,
-      "delta_volume": -0.5703309437819457,
+      "delta_volume": -0.570320095744776,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 10.89
@@ -1440,7 +1440,7 @@
       "daily_delta": 0.0,
       "monthly_delta": -0.010080645161290258,
       "yearly_delta": -0.059386973180076574,
-      "delta_volume": -0.6856121418234902,
+      "delta_volume": -0.6849788316059797,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 4.91
@@ -1479,7 +1479,7 @@
       "daily_delta": -0.005847953216374324,
       "monthly_delta": -0.4370860927152318,
       "yearly_delta": -0.4585987261146497,
-      "delta_volume": -0.6223112862570866,
+      "delta_volume": -0.6223024460568773,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 1.71
@@ -1531,7 +1531,7 @@
       "daily_delta": 0.007299270072992803,
       "monthly_delta": -0.3727272727272727,
       "yearly_delta": -0.6164535853251806,
-      "delta_volume": -0.7069597069597069,
+      "delta_volume": -0.652014652014652,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 6.85
@@ -1557,7 +1557,7 @@
       "daily_delta": 0.0,
       "monthly_delta": -0.36345776031434174,
       "yearly_delta": -0.39097744360902253,
-      "delta_volume": -0.6814659501774558,
+      "delta_volume": -0.6811709261565757,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 3.24
@@ -1583,7 +1583,7 @@
       "daily_delta": 0.002293577981651529,
       "monthly_delta": -0.09825396825396826,
       "yearly_delta": 0.31901555607151155,
-      "delta_volume": -0.6407534342979394,
+      "delta_volume": -0.6405774969035019,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 56.68
@@ -1596,7 +1596,7 @@
       "daily_delta": -0.0031250000000000444,
       "monthly_delta": -0.4413309982486865,
       "yearly_delta": -0.6431767337807606,
-      "delta_volume": -0.4988355442013812,
+      "delta_volume": -0.4987471772274774,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 3.2
@@ -1687,7 +1687,7 @@
       "daily_delta": 0.0063933809702896305,
       "monthly_delta": -0.17305315203955496,
       "yearly_delta": -0.12748614281056403,
-      "delta_volume": -0.632232453223451,
+      "delta_volume": -0.6321149180535001,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 26.59
@@ -1713,7 +1713,7 @@
       "daily_delta": -0.0051948051948053076,
       "monthly_delta": -0.1043030869971937,
       "yearly_delta": 0.2205226258763544,
-      "delta_volume": -0.730451273175851,
+      "delta_volume": -0.7304222019154085,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 19.25
@@ -1791,7 +1791,7 @@
       "daily_delta": 0.001519756838905817,
       "monthly_delta": -0.1731493099121706,
       "yearly_delta": -0.17625000000000002,
-      "delta_volume": -0.7912087912087912,
+      "delta_volume": -0.7751479289940828,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 6.58
@@ -1804,7 +1804,7 @@
       "daily_delta": 0.007936507936507908,
       "monthly_delta": -0.22425828970331585,
       "yearly_delta": -0.3703966005665722,
-      "delta_volume": -0.4793847781938092,
+      "delta_volume": -0.47937821330695995,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 8.82
@@ -1882,7 +1882,7 @@
       "daily_delta": -0.004761904761904856,
       "monthly_delta": -0.49759615384615385,
       "yearly_delta": -0.16400000000000003,
-      "delta_volume": 0.1805596154015563,
+      "delta_volume": 0.18063970003499707,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 4.2
@@ -1908,7 +1908,7 @@
       "daily_delta": 0.0,
       "monthly_delta": -0.08612040133779275,
       "yearly_delta": -0.18065967016491757,
-      "delta_volume": -0.4323323735088441,
+      "delta_volume": -0.4076511723570547,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 10.93
@@ -1947,7 +1947,7 @@
       "daily_delta": 0.0030464584920029125,
       "monthly_delta": -0.15305466237942122,
       "yearly_delta": -0.13155291790306622,
-      "delta_volume": -0.6126802583404538,
+      "delta_volume": -0.6126484351754172,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 26.26
@@ -1986,7 +1986,7 @@
       "daily_delta": 0.004104445026635206,
       "monthly_delta": 0.25209626483719916,
       "yearly_delta": 0.3054041780199819,
-      "delta_volume": -0.5084782292393675,
+      "delta_volume": -0.5084315450972703,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 114.51
@@ -2025,7 +2025,7 @@
       "daily_delta": 0.028169014084507005,
       "monthly_delta": -0.24080000000000001,
       "yearly_delta": 0.10606060606060597,
-      "delta_volume": -0.8969555035128806,
+      "delta_volume": -0.8875878220140515,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 9.23
@@ -2155,7 +2155,7 @@
       "daily_delta": -0.003444316877152853,
       "monthly_delta": -0.2860374254575365,
       "yearly_delta": -0.09818181818181826,
-      "delta_volume": -0.7082305495724563,
+      "delta_volume": -0.7081799807522429,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 34.84
@@ -2246,7 +2246,7 @@
       "daily_delta": -0.03333333333333344,
       "monthly_delta": -0.5561224489795918,
       "yearly_delta": -0.6556728232189974,
-      "delta_volume": -0.4060550621895288,
+      "delta_volume": -0.4053563034391635,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 2.7
@@ -2259,7 +2259,7 @@
       "daily_delta": 0.009513742071881603,
       "monthly_delta": -0.5023449713392392,
       "yearly_delta": -0.2925925925925925,
-      "delta_volume": -0.6921629183956433,
+      "delta_volume": -0.6917624799155075,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 9.46
@@ -2467,7 +2467,7 @@
       "daily_delta": 0.011820330969267046,
       "monthly_delta": -0.21033210332103314,
       "yearly_delta": -0.05099778270509969,
-      "delta_volume": -0.8300998599914715,
+      "delta_volume": -0.830087898562296,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 4.23
@@ -2571,7 +2571,7 @@
       "daily_delta": -0.020952380952381056,
       "monthly_delta": -0.41189931350114417,
       "yearly_delta": -0.651052274270197,
-      "delta_volume": -0.4712726816248577,
+      "delta_volume": -0.4712641420574124,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 5.25
@@ -2753,7 +2753,7 @@
       "daily_delta": 0.012987012987013102,
       "monthly_delta": -0.3389830508474576,
       "yearly_delta": -0.35,
-      "delta_volume": -0.9436069840581282,
+      "delta_volume": -0.928424248996855,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 0.77
@@ -2844,7 +2844,7 @@
       "daily_delta": 0.0031007751937983663,
       "monthly_delta": -0.17632081476766404,
       "yearly_delta": 0.1360842844600525,
-      "delta_volume": -0.6502105492680661,
+      "delta_volume": -0.6501822815849279,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 12.9
@@ -2857,7 +2857,7 @@
       "daily_delta": -0.011902088479676665,
       "monthly_delta": -0.17463890452072783,
       "yearly_delta": 0.23630233211576268,
-      "delta_volume": 0.41371171787657746,
+      "delta_volume": 0.41423474980549746,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 44.53
@@ -2870,7 +2870,7 @@
       "daily_delta": 0.0038148524923702354,
       "monthly_delta": -0.19284253578732102,
       "yearly_delta": 0.027864583333333304,
-      "delta_volume": -0.6584886381007806,
+      "delta_volume": -0.6584457275879733,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 39.32
@@ -2909,7 +2909,7 @@
       "daily_delta": 0.006198347107438051,
       "monthly_delta": -0.3174491941135248,
       "yearly_delta": 0.31266846361185996,
-      "delta_volume": -0.5114675423388035,
+      "delta_volume": -0.5114198131162291,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 9.68
@@ -2974,7 +2974,7 @@
       "daily_delta": -0.010489510489510412,
       "monthly_delta": -0.23306233062330617,
       "yearly_delta": -0.2572178477690289,
-      "delta_volume": -0.08323347672190529,
+      "delta_volume": -0.06556299801759313,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 2.86
@@ -2987,7 +2987,7 @@
       "daily_delta": -0.0035211267605632646,
       "monthly_delta": -0.21823204419889508,
       "yearly_delta": -0.24734042553191482,
-      "delta_volume": -0.021080410433327534,
+      "delta_volume": -0.01496765492731078,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 2.84
@@ -3052,7 +3052,7 @@
       "daily_delta": -0.03418803418803418,
       "monthly_delta": -0.38586956521739135,
       "yearly_delta": -0.5221987315010572,
-      "delta_volume": 0.12415721355009524,
+      "delta_volume": 0.12420920731604279,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 2.34
@@ -3117,7 +3117,7 @@
       "daily_delta": 0.0,
       "monthly_delta": -0.41830508474576267,
       "yearly_delta": -0.32863849765258213,
-      "delta_volume": -0.45293351023528305,
+      "delta_volume": -0.45286584541758723,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 8.58
@@ -3208,7 +3208,7 @@
       "daily_delta": 0.07928802588996775,
       "monthly_delta": 0.06379585326953774,
       "yearly_delta": 0.0015015015015016342,
-      "delta_volume": -0.09181650823245802,
+      "delta_volume": -0.08983902331078064,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 18.54
@@ -3234,7 +3234,7 @@
       "daily_delta": -0.001245330012453305,
       "monthly_delta": -0.47547416612164817,
       "yearly_delta": -0.31188331188331186,
-      "delta_volume": -0.3245498532144331,
+      "delta_volume": -0.3244972890006754,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 16.06
@@ -3286,7 +3286,7 @@
       "daily_delta": 0.025990099009900902,
       "monthly_delta": -0.36426380368098166,
       "yearly_delta": -0.06433408577878108,
-      "delta_volume": -0.147907643873459,
+      "delta_volume": -0.14576091839519167,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 8.08
@@ -3312,7 +3312,7 @@
       "daily_delta": 0.023474178403755985,
       "monthly_delta": -0.1583011583011582,
       "yearly_delta": 0.6641221374045803,
-      "delta_volume": -0.26028580129601286,
+      "delta_volume": -0.26005450809718944,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 2.13
@@ -3390,7 +3390,7 @@
       "daily_delta": 0.012727272727272698,
       "monthly_delta": -0.7056025369978858,
       "yearly_delta": -0.4293032786885246,
-      "delta_volume": -0.5118422751734002,
+      "delta_volume": -0.5118323800175244,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 5.5
@@ -3403,7 +3403,7 @@
       "daily_delta": 0.012958963282937441,
       "monthly_delta": -0.4301336573511543,
       "yearly_delta": -0.39794608472400506,
-      "delta_volume": -0.6258457808261506,
+      "delta_volume": -0.6257865647288468,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 4.63
@@ -3520,7 +3520,7 @@
       "daily_delta": 0.0009746588693957392,
       "monthly_delta": -0.12297181895815557,
       "yearly_delta": 0.01783944499504453,
-      "delta_volume": -0.35475258841491397,
+      "delta_volume": -0.35466915844186186,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 10.26
@@ -3533,7 +3533,7 @@
       "daily_delta": 0.005221932114882533,
       "monthly_delta": -0.4954128440366973,
       "yearly_delta": -0.4832214765100671,
-      "delta_volume": -0.5627695935760235,
+      "delta_volume": -0.562500932849744,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 3.83
@@ -3624,7 +3624,7 @@
       "daily_delta": 0.1333333333333333,
       "monthly_delta": -0.5142857142857142,
       "yearly_delta": -0.8118081180811808,
-      "delta_volume": 0.1304988321900058,
+      "delta_volume": 0.13051282212704396,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 0.45
@@ -3637,7 +3637,7 @@
       "daily_delta": 0.008383233532934131,
       "monthly_delta": -0.13729508196721307,
       "yearly_delta": 0.005973715651135025,
-      "delta_volume": -0.8002721343780791,
+      "delta_volume": -0.8002345986017924,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 8.35
@@ -3702,7 +3702,7 @@
       "daily_delta": -0.011904761904761862,
       "monthly_delta": 0.3651315789473686,
       "yearly_delta": 0.09210526315789491,
-      "delta_volume": 0.003159046295005963,
+      "delta_volume": 0.0034662824751385823,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 4.2
@@ -3780,7 +3780,7 @@
       "daily_delta": -0.0073616718119212665,
       "monthly_delta": -0.2761904761904762,
       "yearly_delta": 0.4423740510697032,
-      "delta_volume": -0.5083438500004862,
+      "delta_volume": -0.5082769281314546,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 42.11
@@ -3793,7 +3793,7 @@
       "daily_delta": 0.03426395939086291,
       "monthly_delta": -0.12927350427350415,
       "yearly_delta": -0.07491486946651538,
-      "delta_volume": -0.21894038065627497,
+      "delta_volume": -0.21641947817318596,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 7.88
@@ -3806,7 +3806,7 @@
       "daily_delta": 0.0,
       "monthly_delta": -0.5767857142857142,
       "yearly_delta": -0.6108374384236452,
-      "delta_volume": -0.729725131007114,
+      "delta_volume": -0.7293619017303048,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 2.37
@@ -3858,7 +3858,7 @@
       "daily_delta": -0.00919540229885063,
       "monthly_delta": -0.4652605459057073,
       "yearly_delta": -0.6854014598540146,
-      "delta_volume": -0.7477488192761531,
+      "delta_volume": -0.7477240401817795,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 4.35
@@ -3871,7 +3871,7 @@
       "daily_delta": 0.0,
       "monthly_delta": -0.7105263157894737,
       "yearly_delta": -0.8382352941176471,
-      "delta_volume": 0.42385491319965185,
+      "delta_volume": 0.42392540665028156,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 0.11
@@ -3897,7 +3897,7 @@
       "daily_delta": 0.0034364261168384758,
       "monthly_delta": -0.3318077803203662,
       "yearly_delta": -0.46812386156648456,
-      "delta_volume": -0.4285641609381061,
+      "delta_volume": -0.42822500471639124,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 2.91
@@ -3910,7 +3910,7 @@
       "daily_delta": 0.006493506493506551,
       "monthly_delta": -0.3376068376068375,
       "yearly_delta": -0.458041958041958,
-      "delta_volume": -0.7004069454099526,
+      "delta_volume": -0.7003288368859694,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 3.08
@@ -3949,7 +3949,7 @@
       "daily_delta": -0.0006672226855714003,
       "monthly_delta": -0.15986537652503163,
       "yearly_delta": 0.44640270400772564,
-      "delta_volume": -0.2543876504072188,
+      "delta_volume": -0.25430342183825694,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 59.95
@@ -3988,7 +3988,7 @@
       "daily_delta": 0.05128205128205132,
       "monthly_delta": -0.5607142857142857,
       "yearly_delta": -0.6095238095238096,
-      "delta_volume": -0.6783879833541759,
+      "delta_volume": -0.6782466775472138,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 1.17
@@ -4066,7 +4066,7 @@
       "daily_delta": 0.012345679012345734,
       "monthly_delta": -0.6221198156682028,
       "yearly_delta": -0.2991452991452992,
-      "delta_volume": -0.8940809968847352,
+      "delta_volume": -0.8909657320872274,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 4.05
@@ -4079,7 +4079,7 @@
       "daily_delta": 0.024193548387096753,
       "monthly_delta": -0.5249376558603491,
       "yearly_delta": -0.3256637168141593,
-      "delta_volume": -0.7716515166421702,
+      "delta_volume": -0.7716316412410598,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 3.72
@@ -4105,7 +4105,7 @@
       "daily_delta": 0.023255813953488413,
       "monthly_delta": -0.5463917525773196,
       "yearly_delta": -0.9344262295081968,
-      "delta_volume": -0.49542983571435717,
+      "delta_volume": -0.4952296094586883,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 0.43
@@ -4157,7 +4157,7 @@
       "daily_delta": -0.0056597099398655315,
       "monthly_delta": -0.4649790635706129,
       "yearly_delta": -0.329277022190408,
-      "delta_volume": -0.6910209143948183,
+      "delta_volume": -0.691014837631934,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 28.27
@@ -4196,7 +4196,7 @@
       "daily_delta": 0.015873015873015817,
       "monthly_delta": -0.3786407766990292,
       "yearly_delta": -0.31914893617021267,
-      "delta_volume": -0.5652173913043479,
+      "delta_volume": -0.5607656922392046,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 0.63
@@ -4391,7 +4391,7 @@
       "daily_delta": 0.018867924528301883,
       "monthly_delta": -0.671304347826087,
       "yearly_delta": -0.6946688206785138,
-      "delta_volume": -0.6236177457975862,
+      "delta_volume": -0.623600556253642,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 3.71
@@ -4404,7 +4404,7 @@
       "daily_delta": 0.0058160668847691,
       "monthly_delta": -0.13612238526381515,
       "yearly_delta": 0.04454511136277861,
-      "delta_volume": -0.568232325627411,
+      "delta_volume": -0.5682077966251363,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 27.51
@@ -4417,7 +4417,7 @@
       "daily_delta": 0.01851851851851838,
       "monthly_delta": -0.2114695340501792,
       "yearly_delta": -0.21033740129217515,
-      "delta_volume": 1.843040473840079,
+      "delta_volume": 1.87857847976308,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 10.8
@@ -4469,7 +4469,7 @@
       "daily_delta": -0.01558441558441559,
       "monthly_delta": -0.26120857699805067,
       "yearly_delta": -0.21041666666666659,
-      "delta_volume": 0.02379649890590807,
+      "delta_volume": 0.023933260393873113,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 3.85
@@ -4521,7 +4521,7 @@
       "daily_delta": -0.0005948839976203102,
       "monthly_delta": -0.19424460431654678,
       "yearly_delta": 0.12676056338028174,
-      "delta_volume": -0.6282586660116158,
+      "delta_volume": -0.6275245573465924,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 16.81
@@ -4651,7 +4651,7 @@
       "daily_delta": 0.011627906976744207,
       "monthly_delta": -0.12416107382550334,
       "yearly_delta": -0.011363636363636243,
-      "delta_volume": -0.4934836861077734,
+      "delta_volume": -0.49071078657916634,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 12.9
@@ -4729,7 +4729,7 @@
       "daily_delta": -0.004629629629629761,
       "monthly_delta": -0.14851485148514854,
       "yearly_delta": 0.225071225071225,
-      "delta_volume": -0.6903930793747155,
+      "delta_volume": -0.6478980118379116,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 8.64
@@ -4768,7 +4768,7 @@
       "daily_delta": 0.009937888198757738,
       "monthly_delta": -0.4314685314685315,
       "yearly_delta": -0.32531120331950203,
-      "delta_volume": -0.7363557671928327,
+      "delta_volume": -0.7363359592114047,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 16.1
@@ -4820,7 +4820,7 @@
       "daily_delta": -0.0020661157024792765,
       "monthly_delta": -0.5,
       "yearly_delta": -0.9254629629629629,
-      "delta_volume": 0.2815533980582525,
+      "delta_volume": 0.30097087378640786,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 4.84
@@ -4833,7 +4833,7 @@
       "daily_delta": 0.006683640992998008,
       "monthly_delta": -0.2685013876040704,
       "yearly_delta": -0.23654356746319094,
-      "delta_volume": -0.6314871813119363,
+      "delta_volume": -0.6313982244204459,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 31.42
@@ -4937,7 +4937,7 @@
       "daily_delta": -0.002110340669279509,
       "monthly_delta": -0.17312015988008989,
       "yearly_delta": 0.6305418719211824,
-      "delta_volume": -0.7260882163712533,
+      "delta_volume": -0.7260391035935819,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 33.17
@@ -5028,7 +5028,7 @@
       "daily_delta": -0.01422319474835887,
       "monthly_delta": -0.15570826175230357,
       "yearly_delta": -0.22771428571428565,
-      "delta_volume": -0.5195086389290732,
+      "delta_volume": -0.5190866250102177,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 54.84
@@ -5041,7 +5041,7 @@
       "daily_delta": 0.010909090909090757,
       "monthly_delta": -0.565625,
       "yearly_delta": -0.13931888544891646,
-      "delta_volume": -0.691092219112793,
+      "delta_volume": -0.6910892432659561,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 2.75
@@ -5054,7 +5054,7 @@
       "daily_delta": -0.0038598574821853138,
       "monthly_delta": -0.08905783328808037,
       "yearly_delta": 0.3744367062679228,
-      "delta_volume": -0.46863123532371154,
+      "delta_volume": -0.4685995541829877,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 33.68
@@ -5080,7 +5080,7 @@
       "daily_delta": 0.004964539007092261,
       "monthly_delta": -0.4805718475073314,
       "yearly_delta": -0.5737063778580025,
-      "delta_volume": -0.48882205461530037,
+      "delta_volume": -0.4884311262385914,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 14.1
@@ -5106,7 +5106,7 @@
       "daily_delta": -0.0030743432084963107,
       "monthly_delta": 0.09283088235294112,
       "yearly_delta": 0.14916237113402064,
-      "delta_volume": -0.7188282333292668,
+      "delta_volume": -0.7187938686547777,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 35.78
@@ -5158,7 +5158,7 @@
       "daily_delta": -0.002339181286549863,
       "monthly_delta": -0.4662077596996246,
       "yearly_delta": -0.5745635910224439,
-      "delta_volume": -0.44174492296072776,
+      "delta_volume": -0.4416733334407176,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 8.55
@@ -5171,7 +5171,7 @@
       "daily_delta": -0.02127659574468077,
       "monthly_delta": -0.54,
       "yearly_delta": -0.676056338028169,
-      "delta_volume": -0.500432977276489,
+      "delta_volume": -0.4995694214895857,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 0.47
@@ -5197,7 +5197,7 @@
       "daily_delta": -0.00042292239374064344,
       "monthly_delta": 0.04556514045565141,
       "yearly_delta": -0.01909109773811979,
-      "delta_volume": -0.6710976439923833,
+      "delta_volume": -0.6710372490265626,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 47.29
@@ -5249,7 +5249,7 @@
       "daily_delta": 0.019163763066202044,
       "monthly_delta": -0.16189111747851015,
       "yearly_delta": -0.32055749128919864,
-      "delta_volume": -0.37919795825106273,
+      "delta_volume": -0.37902551323946576,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 5.74
@@ -5303,7 +5303,7 @@
       "daily_delta": 0.7165991902834008,
       "monthly_delta": -0.1519999999999999,
       "yearly_delta": 0.034146341463414887,
-      "delta_volume": 1.7594553706505298,
+      "delta_volume": 2.6217851739788203,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 2.47
@@ -5316,7 +5316,7 @@
       "daily_delta": 0.1333333333333333,
       "monthly_delta": -0.5142857142857142,
       "yearly_delta": -0.8118081180811808,
-      "delta_volume": 0.1304988321900058,
+      "delta_volume": 0.13051282212704396,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 0.45
@@ -5355,7 +5355,7 @@
       "daily_delta": 0.07928802588996775,
       "monthly_delta": 0.06379585326953774,
       "yearly_delta": 0.0015015015015016342,
-      "delta_volume": -0.09181650823245802,
+      "delta_volume": -0.08983902331078064,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 18.54
@@ -5530,7 +5530,7 @@
       "daily_delta": 0.0,
       "monthly_delta": -0.7105263157894737,
       "yearly_delta": -0.8382352941176471,
-      "delta_volume": 0.42385491319965185,
+      "delta_volume": 0.42392540665028156,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 0.11
@@ -5543,7 +5543,7 @@
       "daily_delta": 0.012727272727272698,
       "monthly_delta": -0.7056025369978858,
       "yearly_delta": -0.4293032786885246,
-      "delta_volume": -0.5118422751734002,
+      "delta_volume": -0.5118323800175244,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 5.5
@@ -5556,7 +5556,7 @@
       "daily_delta": 0.018867924528301883,
       "monthly_delta": -0.671304347826087,
       "yearly_delta": -0.6946688206785138,
-      "delta_volume": -0.6236177457975862,
+      "delta_volume": -0.623600556253642,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 3.71
@@ -5664,7 +5664,7 @@
       "daily_delta": 0.023255813953488413,
       "monthly_delta": -0.5463917525773196,
       "yearly_delta": -0.9344262295081968,
-      "delta_volume": -0.49542983571435717,
+      "delta_volume": -0.4952296094586883,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 0.43
@@ -5677,7 +5677,7 @@
       "daily_delta": -0.0020661157024792765,
       "monthly_delta": -0.5,
       "yearly_delta": -0.9254629629629629,
-      "delta_volume": 0.2815533980582525,
+      "delta_volume": 0.30097087378640786,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 4.84
@@ -5705,7 +5705,7 @@
       "daily_delta": 0.7165991902834008,
       "monthly_delta": -0.1519999999999999,
       "yearly_delta": 0.034146341463414887,
-      "delta_volume": 1.7594553706505298,
+      "delta_volume": 2.6217851739788203,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 2.47
@@ -5718,7 +5718,7 @@
       "daily_delta": 0.1333333333333333,
       "monthly_delta": -0.5142857142857142,
       "yearly_delta": -0.8118081180811808,
-      "delta_volume": 0.1304988321900058,
+      "delta_volume": 0.13051282212704396,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 0.45
@@ -5757,7 +5757,7 @@
       "daily_delta": 0.07928802588996775,
       "monthly_delta": 0.06379585326953774,
       "yearly_delta": 0.0015015015015016342,
-      "delta_volume": -0.09181650823245802,
+      "delta_volume": -0.08983902331078064,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 18.54
@@ -5932,7 +5932,7 @@
       "daily_delta": 0.0,
       "monthly_delta": -0.7105263157894737,
       "yearly_delta": -0.8382352941176471,
-      "delta_volume": 0.42385491319965185,
+      "delta_volume": 0.42392540665028156,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 0.11
@@ -5945,7 +5945,7 @@
       "daily_delta": 0.012727272727272698,
       "monthly_delta": -0.7056025369978858,
       "yearly_delta": -0.4293032786885246,
-      "delta_volume": -0.5118422751734002,
+      "delta_volume": -0.5118323800175244,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 5.5
@@ -5958,7 +5958,7 @@
       "daily_delta": 0.018867924528301883,
       "monthly_delta": -0.671304347826087,
       "yearly_delta": -0.6946688206785138,
-      "delta_volume": -0.6236177457975862,
+      "delta_volume": -0.623600556253642,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 3.71
@@ -6066,7 +6066,7 @@
       "daily_delta": 0.023255813953488413,
       "monthly_delta": -0.5463917525773196,
       "yearly_delta": -0.9344262295081968,
-      "delta_volume": -0.49542983571435717,
+      "delta_volume": -0.4952296094586883,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 0.43
@@ -6079,7 +6079,7 @@
       "daily_delta": -0.0020661157024792765,
       "monthly_delta": -0.5,
       "yearly_delta": -0.9254629629629629,
-      "delta_volume": 0.2815533980582525,
+      "delta_volume": 0.30097087378640786,
       "is_liquid": true,
       "is_ibov": false,
       "prev_close": 4.84
@@ -6107,7 +6107,7 @@
       "daily_delta": 0.046961325966850875,
       "monthly_delta": -0.1165501165501166,
       "yearly_delta": -0.3362521891418564,
-      "delta_volume": -0.662885288966725,
+      "delta_volume": -0.6627189141856392,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 3.62
@@ -6120,7 +6120,7 @@
       "daily_delta": 0.025990099009900902,
       "monthly_delta": -0.36426380368098166,
       "yearly_delta": -0.06433408577878108,
-      "delta_volume": -0.147907643873459,
+      "delta_volume": -0.14576091839519167,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 8.08
@@ -6159,7 +6159,7 @@
       "daily_delta": 0.012958963282937441,
       "monthly_delta": -0.4301336573511543,
       "yearly_delta": -0.39794608472400506,
-      "delta_volume": -0.6258457808261506,
+      "delta_volume": -0.6257865647288468,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 4.63
@@ -6174,7 +6174,7 @@
       "daily_delta": -0.020952380952381056,
       "monthly_delta": -0.41189931350114417,
       "yearly_delta": -0.651052274270197,
-      "delta_volume": -0.4712726816248577,
+      "delta_volume": -0.4712641420574124,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 5.25
@@ -6187,7 +6187,7 @@
       "daily_delta": -0.01422319474835887,
       "monthly_delta": -0.15570826175230357,
       "yearly_delta": -0.22771428571428565,
-      "delta_volume": -0.5195086389290732,
+      "delta_volume": -0.5190866250102177,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 54.84
@@ -6200,7 +6200,7 @@
       "daily_delta": -0.012195121951219412,
       "monthly_delta": -0.6,
       "yearly_delta": -0.7946768060836502,
-      "delta_volume": -0.2999170376475564,
+      "delta_volume": -0.2993025017035298,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 1.64
@@ -6213,7 +6213,7 @@
       "daily_delta": -0.011904761904761862,
       "monthly_delta": 0.3651315789473686,
       "yearly_delta": 0.09210526315789491,
-      "delta_volume": 0.003159046295005963,
+      "delta_volume": 0.0034662824751385823,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 4.2
@@ -6226,7 +6226,7 @@
       "daily_delta": -0.011902088479676665,
       "monthly_delta": -0.17463890452072783,
       "yearly_delta": 0.23630233211576268,
-      "delta_volume": 0.41371171787657746,
+      "delta_volume": 0.41423474980549746,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 44.53
@@ -6241,7 +6241,7 @@
       "daily_delta": -0.011904761904761862,
       "monthly_delta": 0.3651315789473686,
       "yearly_delta": 0.09210526315789491,
-      "delta_volume": 0.003159046295005963,
+      "delta_volume": 0.0034662824751385823,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 4.2
@@ -6280,7 +6280,7 @@
       "daily_delta": -0.0030743432084963107,
       "monthly_delta": 0.09283088235294112,
       "yearly_delta": 0.14916237113402064,
-      "delta_volume": -0.7188282333292668,
+      "delta_volume": -0.7187938686547777,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 35.78
@@ -6293,7 +6293,7 @@
       "daily_delta": -0.00042292239374064344,
       "monthly_delta": 0.04556514045565141,
       "yearly_delta": -0.01909109773811979,
-      "delta_volume": -0.6710976439923833,
+      "delta_volume": -0.6710372490265626,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 47.29
@@ -6308,7 +6308,7 @@
       "daily_delta": -0.012195121951219412,
       "monthly_delta": -0.6,
       "yearly_delta": -0.7946768060836502,
-      "delta_volume": -0.2999170376475564,
+      "delta_volume": -0.2993025017035298,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 1.64
@@ -6321,7 +6321,7 @@
       "daily_delta": 0.009513742071881603,
       "monthly_delta": -0.5023449713392392,
       "yearly_delta": -0.2925925925925925,
-      "delta_volume": -0.6921629183956433,
+      "delta_volume": -0.6917624799155075,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 9.46
@@ -6334,7 +6334,7 @@
       "daily_delta": -0.004761904761904856,
       "monthly_delta": -0.49759615384615385,
       "yearly_delta": -0.16400000000000003,
-      "delta_volume": 0.1805596154015563,
+      "delta_volume": 0.18063970003499707,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 4.2
@@ -6347,7 +6347,7 @@
       "daily_delta": 0.004964539007092261,
       "monthly_delta": -0.4805718475073314,
       "yearly_delta": -0.5737063778580025,
-      "delta_volume": -0.48882205461530037,
+      "delta_volume": -0.4884311262385914,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 14.1
@@ -6375,7 +6375,7 @@
       "daily_delta": -0.002110340669279509,
       "monthly_delta": -0.17312015988008989,
       "yearly_delta": 0.6305418719211824,
-      "delta_volume": -0.7260882163712533,
+      "delta_volume": -0.7260391035935819,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 33.17
@@ -6414,7 +6414,7 @@
       "daily_delta": -0.0006672226855714003,
       "monthly_delta": -0.15986537652503163,
       "yearly_delta": 0.44640270400772564,
-      "delta_volume": -0.2543876504072188,
+      "delta_volume": -0.25430342183825694,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 59.95
@@ -6427,7 +6427,7 @@
       "daily_delta": 0.008754863813229541,
       "monthly_delta": -0.25072254335260125,
       "yearly_delta": 0.4442896935933147,
-      "delta_volume": -0.23373706009466388,
+      "delta_volume": -0.23363416938003645,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 10.28
@@ -6442,7 +6442,7 @@
       "daily_delta": -0.012195121951219412,
       "monthly_delta": -0.6,
       "yearly_delta": -0.7946768060836502,
-      "delta_volume": -0.2999170376475564,
+      "delta_volume": -0.2993025017035298,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 1.64
@@ -6455,7 +6455,7 @@
       "daily_delta": -0.020952380952381056,
       "monthly_delta": -0.41189931350114417,
       "yearly_delta": -0.651052274270197,
-      "delta_volume": -0.4712726816248577,
+      "delta_volume": -0.4712641420574124,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 5.25
@@ -6468,7 +6468,7 @@
       "daily_delta": -0.0031250000000000444,
       "monthly_delta": -0.4413309982486865,
       "yearly_delta": -0.6431767337807606,
-      "delta_volume": -0.4988355442013812,
+      "delta_volume": -0.4987471772274774,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 3.2
@@ -6481,7 +6481,7 @@
       "daily_delta": 0.004964539007092261,
       "monthly_delta": -0.4805718475073314,
       "yearly_delta": -0.5737063778580025,
-      "delta_volume": -0.48882205461530037,
+      "delta_volume": -0.4884311262385914,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 14.1
@@ -6494,7 +6494,7 @@
       "daily_delta": -0.005847953216374324,
       "monthly_delta": -0.4370860927152318,
       "yearly_delta": -0.4585987261146497,
-      "delta_volume": -0.6223112862570866,
+      "delta_volume": -0.6223024460568773,
       "is_liquid": true,
       "is_ibov": true,
       "prev_close": 1.71
